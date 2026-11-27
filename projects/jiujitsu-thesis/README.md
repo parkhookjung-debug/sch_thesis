@@ -2,13 +2,20 @@
 
 단일 카메라 주짓수 영상에서 고관절·무릎·발목의 위치 오류와 선수 소유권 오류를 평가한 연구의 원고, 코드, 실험 결과 및 작업 이력이다. 소속은 **순천향대학교 AI빅데이터학과**, 저자는 **박상현**이다.
 
+## 핵심 연구·실험 코드
+
+**[핵심 연구·실험 코드 바로가기](project/tools/two_athlete/)**
+
+포즈 추정, 선수 추적, 상대 혼입 평가와 후속 실험에 사용한 코드다. 추가 실험·분석 코드는 [codex/](codex/)에서 확인할 수 있다. 방법과 코드의 연결은 [METHODS.md](METHODS.md), 실행 환경은 [REPRODUCIBILITY.md](REPRODUCIBILITY.md)를 참고한다.
+
 ## 최종 원고
 
-2026-11-24에 사용자가 제공한 최종 양식으로 편집한 **11쪽 원고**를 현재 확인 가능한 최종본으로 둔다. 최소 6페이지 분량 기준을 충족한다.
+2026-11-24 최종 양식 원고에 GitHub 전체 안내 주소를 추가한 **2026-11-27 수정본(11쪽)**을 현재 최종본으로 둔다. 최소 6페이지 분량 기준을 충족한다.
 
-- [PDF](project/docs/paper_final_format_20261124/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%B5%9C%EC%A2%85%EC%96%91%EC%8B%9D_%EC%88%98%EC%A0%95%EB%B3%B8.pdf)
-- [한글 HWP](project/docs/paper_final_format_20261124/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%B5%9C%EC%A2%85%EC%96%91%EC%8B%9D_%EC%88%98%EC%A0%95%EB%B3%B8.hwp) · [HWPX](project/docs/paper_final_format_20261124/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%B5%9C%EC%A2%85%EC%96%91%EC%8B%9D_%EC%88%98%EC%A0%95%EB%B3%B8.hwpx)
-- [최종 서식 편집·검수 내역](project/docs/paper_final_format_20261124/%ED%8E%B8%EC%A7%91_%EA%B2%80%EC%88%98%EB%82%B4%EC%97%AD.txt)
+- [최신 PDF](project/docs/paper_github_link_20261127/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%B5%9C%EC%A2%85%EC%96%91%EC%8B%9D_GitHub%EC%B6%94%EA%B0%80%EB%B3%B8.pdf)
+- [최신 한글 HWP](project/docs/paper_github_link_20261127/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%B5%9C%EC%A2%85%EC%96%91%EC%8B%9D_GitHub%EC%B6%94%EA%B0%80%EB%B3%B8.hwp) · [HWPX](project/docs/paper_github_link_20261127/%EC%A1%B8%EC%97%85%EB%85%BC%EB%AC%B8_%EC%B5%9C%EC%A2%85%EC%96%91%EC%8B%9D_GitHub%EC%B6%94%EA%B0%80%EB%B3%B8.hwpx)
+- [이번 수정·검수 내역](project/docs/paper_github_link_20261127/%ED%8E%B8%EC%A7%91_%EA%B2%80%EC%88%98%EB%82%B4%EC%97%AD.txt)
+- [이전 2026-11-24 양식 편집본](project/docs/paper_final_format_20261124/)
 - [내용 검토를 반영한 서식 변경 전 Markdown](project/docs/paper_template_v7_revised.md)
 
 ## 읽는 순서

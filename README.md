@@ -4,6 +4,8 @@
 
 [논문·코드·방법·실험 결과·업데이트 이력 보기](projects/jiujitsu-thesis/README.md)
 
+**[핵심 연구·실험 코드](projects/jiujitsu-thesis/project/tools/two_athlete/)** — 포즈 추정, 선수 추적, 상대 혼입 평가와 후속 실험에 사용한 코드입니다.
+
 2026-11-27 정리: 최종 한글/PDF 원고, 연구 코드, 구조화된 실험 산출물, Codex 검토 및 Claude 작업 기록을 `projects/jiujitsu-thesis/`에 모았습니다.
 
 GitHub 계정 `parkhookjung-debug`의 프로젝트 파일들을 한 저장소 안에 정리한 모음입니다.
