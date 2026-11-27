@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "upper_indices": [
+      0,
+      5,
+      6
+    ],
+    "minimum_common_upper": 2,
+    "rtmo_threshold": 0.3,
+    "presence_threshold": 0.5,
+    "visibility_threshold": 0.5,
+    "upper_normalized_distance": 0.75,
+    "assignment_margin": 0.15,
+    "minimum_shoulder_span_px": 16.0,
+    "lower_agreement_px": 12.0,
+    "duplicate_named_joint_px": 6.0,
+    "temporal_residual_px": 12.0,
+    "flow_forward_backward_px": 1.5,
+    "max_gap_s": 0.25,
+    "units": "640x360 analysis image pixels; no angle, torque or clinical thresholds",
+    "temporal": "previous cross-model candidates, current image, no future frames",
+    "cross_coordinates": "current PMPose coordinate, no averaging or flow-only fill",
+    "automatic_deployment": false,
+    "independent_accuracy": null
+  },
+  "selection": "first overlapping raw fraction sample (25%), +80 native frames, stride4; before outputs",
+  "comparison": [
+    "BUCTD_independent80",
+    "RTMO",
+    "PMPose_no_mask",
+    "cross_model",
+    "cross_model_temporal"
+  ],
+  "expert_frame_keys": [
+    "new_002",
+    "new_010",
+    "new_018"
+  ],
+  "optimizer_updates": 0,
+  "expert_labels": 0,
+  "certified_independent_test": false,
+  "permission": "unverified; public access is not training or republication permission",
+  "participant_overlap_unresolved": true,
+  "clinical_warning": null,
+  "operating_pipeline_changed": false
+}

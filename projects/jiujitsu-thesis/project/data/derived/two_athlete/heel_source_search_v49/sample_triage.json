@@ -1,0 +1,27 @@
+{
+  "schema": "heel-source-sampled-visual-triage-v49",
+  "basis": "AI inspection of 3 sampled frames per acquired file; not full-video expert review",
+  "purpose": "Prioritize future source/scene audit, NOT create motion labels",
+  "human_truth": false,
+  "verified_single_camera_sources": 0,
+  "verified_independent_groups": 0,
+  "heel_control_labels_created": 0,
+  "training_used": false,
+  "records": [
+    {"video_id":"Yg3-k-tEaxI","status":"priority_scene_review","observation":"Two foreground athletes, instructional leg-control views with relatively clear lower limbs; heel-hook label not established."},
+    {"video_id":"Hxnxl1YruU8","status":"priority_scene_review","observation":"Two foreground athletes and visible leg/foot interaction, but some upper-body cropping and camera/view changes."},
+    {"video_id":"xnsPymfgZu4","status":"priority_scene_review","observation":"Two foreground athletes, gi-clad transitions from standing to ground; technique labels remain pending."},
+    {"video_id":"EQxraY_GIkQ","status":"priority_scene_review","observation":"Two foreground athletes against light background; sampled views include discussion and positional movement."},
+    {"video_id":"EfBYDWe4SRE","status":"priority_scene_review","observation":"Two main athletes in cage/gym, sampled standing and grappling movement; potentially useful non-target context, not a non-target annotation."},
+    {"video_id":"otCtiQDiP1c","status":"priority_challenging_scene_review","observation":"Two main athletes and apparently stable framing in samples, but dark lighting; heel-control visibility not established."},
+    {"video_id":"ImJGnT6x9yE","status":"reserve_scene_review","observation":"Two main athletes standing and moving to ground; low visual quality and lower limbs not consistently clear."},
+    {"video_id":"hdlYYIxTCQs","status":"domain_and_scene_audit_first","observation":"Two main athletes in samples with rapid leg interaction; publisher identifies catch-wrestling/jiu-jitsu mixture, so BJJ scope must be checked."},
+    {"video_id":"2hcDou2ih54","status":"source_domain_audit_first","observation":"Two main athletes with moving/tilted framing; already-known publisher, no independent new group claim and BJJ domain not established by title."},
+    {"video_id":"8OC1Z3vIs0Q","status":"rights_and_edit_audit_first","observation":"Portrait instructional samples, changing presentation; original footage provenance and session continuity pending."},
+    {"video_id":"ckztcGLl8LQ","status":"rights_and_edit_audit_first","observation":"Different backdrops/presentation and large technique text across samples; likely edited multi-segment material, cannot treat upload as one independent session."},
+    {"video_id":"sX41q3V4dqE","status":"mirror_and_scene_audit_first","observation":"Two foreground athletes but large mirror reflections; detector may see additional reflected people."},
+    {"video_id":"voSFZSQ64to","status":"edit_and_visibility_audit_first","observation":"Dark clothing/background and different action poses; cuts/session continuity and foot-control visibility need full review."},
+    {"video_id":"ApC4E2Y_MGE","status":"exclude_two_people_only_primary_cohort_pending_full_audit","observation":"Referee and spectators are visible in samples; unsuitable for the current strict no-referee/two-person-only primary cohort."},
+    {"video_id":"Nws-6of2xiw","status":"auxiliary_domain_audit_not_primary_BJJ","observation":"One Championship presentation and additional personnel in sampled views; BJJ-only and no-referee requirements not established."}
+  ]
+}

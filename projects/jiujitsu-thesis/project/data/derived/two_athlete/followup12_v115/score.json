@@ -1,0 +1,182 @@
+{
+ "stats": {
+  "B0": {
+   "n": 1223,
+   "accuracy": 0.6353229762878169,
+   "swap": 0.1856091578086672,
+   "drift": 0.1553556827473426,
+   "missing": 0.023712183156173343,
+   "n_swap": 227,
+   "L2_swap": 0.22435897435897437
+  },
+  "P1_T1": {
+   "n": 1223,
+   "accuracy": 0.6361406377759607,
+   "swap": 0.15290269828291086,
+   "drift": 0.12919051512673754,
+   "missing": 0.08176614881439084,
+   "n_swap": 187,
+   "L2_swap": 0.1794871794871795
+  },
+  "P1_T1c": {
+   "n": 1223,
+   "accuracy": 0.678659035159444,
+   "swap": 0.09893704006541292,
+   "drift": 0.12837285363859363,
+   "missing": 0.09403107113654947,
+   "n_swap": 121,
+   "L2_swap": 0.11538461538461539
+  },
+  "P1_T1a": {
+   "n": 1223,
+   "accuracy": 0.38675388389206866,
+   "swap": 0.19051512673753065,
+   "drift": 0.15862632869991825,
+   "missing": 0.26410466067048244,
+   "n_swap": 233,
+   "L2_swap": 0.23717948717948717
+  }
+ },
+ "v115_vs_B0": {
+  "acc_diff": -0.2485690923957482,
+  "acc_ci": [
+   -0.37608867775138566,
+   -0.13672391017173047
+  ],
+  "swap_diff": 0.004905968928863441,
+  "swap_ci": [
+   -0.07740916271721959,
+   0.09800664451827243
+  ]
+ },
+ "v115_vs_v111": {
+  "acc_diff": -0.2493867538838921,
+  "acc_ci": [
+   -0.4028708133971292,
+   -0.10890233362143475
+  ],
+  "swap_diff": 0.03761242845461979,
+  "swap_ci": [
+   -0.07017543859649122,
+   0.1784841075794621
+  ]
+ },
+ "v115_vs_v113": {
+  "acc_diff": -0.2919051512673754,
+  "acc_ci": [
+   -0.44597069597069594,
+   -0.1449704142011835
+  ],
+  "swap_diff": 0.09157808667211774,
+  "swap_ci": [
+   -0.014821272885789008,
+   0.2233088834555827
+  ]
+ },
+ "v113_vs_B0": {
+  "acc_diff": 0.04333605887162717,
+  "acc_ci": [
+   -0.020909090909090877,
+   0.11908783783783783
+  ],
+  "swap_diff": -0.0866721177432543,
+  "swap_ci": [
+   -0.15146147032772364,
+   -0.031175059952038384
+  ]
+ },
+ "preservation": {
+  "P1_T1": {
+   "rate": 0.7361647361647362,
+   "table": {
+    "correct->correct": 572,
+    "correct->missing": 38,
+    "correct->opponent_swap": 102,
+    "correct->position_drift": 65,
+    "missing->correct": 15,
+    "missing->opponent_swap": 5,
+    "missing->position_drift": 9,
+    "opponent_swap->correct": 133,
+    "opponent_swap->missing": 19,
+    "opponent_swap->opponent_swap": 49,
+    "opponent_swap->position_drift": 26,
+    "position_drift->correct": 58,
+    "position_drift->missing": 43,
+    "position_drift->opponent_swap": 31,
+    "position_drift->position_drift": 58
+   }
+  },
+  "P1_T1c": {
+   "rate": 0.7824967824967825,
+   "table": {
+    "correct->correct": 608,
+    "correct->missing": 46,
+    "correct->opponent_swap": 56,
+    "correct->position_drift": 67,
+    "missing->correct": 14,
+    "missing->missing": 3,
+    "missing->opponent_swap": 5,
+    "missing->position_drift": 7,
+    "opponent_swap->correct": 139,
+    "opponent_swap->missing": 20,
+    "opponent_swap->opponent_swap": 42,
+    "opponent_swap->position_drift": 26,
+    "position_drift->correct": 69,
+    "position_drift->missing": 46,
+    "position_drift->opponent_swap": 18,
+    "position_drift->position_drift": 57
+   }
+  },
+  "P1_T1a": {
+   "rate": 0.4980694980694981,
+   "table": {
+    "correct->correct": 387,
+    "correct->missing": 182,
+    "correct->opponent_swap": 113,
+    "correct->position_drift": 95,
+    "missing->correct": 3,
+    "missing->missing": 14,
+    "missing->opponent_swap": 4,
+    "missing->position_drift": 8,
+    "opponent_swap->correct": 45,
+    "opponent_swap->missing": 69,
+    "opponent_swap->opponent_swap": 80,
+    "opponent_swap->position_drift": 33,
+    "position_drift->correct": 38,
+    "position_drift->missing": 58,
+    "position_drift->opponent_swap": 36,
+    "position_drift->position_drift": 58
+   }
+  }
+ },
+ "criterion": {
+  "swap_ci_below_0": false,
+  "noninferior_0_02": false
+ },
+ "pass": false,
+ "naming": {
+  "groups": 35,
+  "failed": [
+   "G05",
+   "G15",
+   "G32",
+   "G36",
+   "G72",
+   "G78"
+  ],
+  "swapped": 15,
+  "k0_quality": {
+   "두 사람 혼합": 10,
+   "양호": 5,
+   "n/a": 6,
+   "미확정": 2,
+   "상대 선택": 4,
+   "자기 일부 누락": 8
+  }
+ },
+ "clicks": {
+  "targets": 70,
+  "with_clicks": 45,
+  "total": 214
+ }
+}

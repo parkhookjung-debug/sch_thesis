@@ -1,0 +1,58 @@
+{
+  "phase": "upper_robust_v1",
+  "status": "complete_research_experiment_not_operational",
+  "tests": {"staging": 284, "project_D": 284, "skipped": 0},
+  "training": {
+    "arms": ["fusion_clean", "fusion_robust"],
+    "main_updates_per_arm": 80,
+    "main_updates_total": 160,
+    "trainable_parameters_per_arm": 14366,
+    "full_RGB_backward": true,
+    "frozen_backbone_and_BN_unchanged": true,
+    "conditional_weights_and_adapter_changed": true,
+    "disposable_resume_audit_updates_C": 40,
+    "disposable_resume_audit_updates_D": 40,
+    "all_gradient_training_forwards_including_audits": 240,
+    "completed_D_rerun_additional_updates": 0
+  },
+  "verification": {
+    "input_tensors": 140,
+    "training_condition_tensors_reconstructed": 108,
+    "target_changes": 0,
+    "lower_prompt_leakage": false,
+    "same_initial_model": true,
+    "exact_20_to_40_weights_optimizer_history_C_and_D": true,
+    "previous_common_start_predictions_exact": true,
+    "report_recomputed_exactly_C_and_D": true,
+    "full_RGB_report_forwards_main": 312,
+    "full_RGB_report_forwards_audits": 624,
+    "all_full_RGB_report_forwards": 936,
+    "preview_images_equal_C_and_D": 20,
+    "preview_manifest_equal_C_and_D": true,
+    "protected_originals_unchanged": true,
+    "summary_sha256": "beb8d9fdbf13e66171a216791de3b27df1a77a42ef82719222743e1eb97b0f7a",
+    "audit_sha256_C_and_D": "616dbe3b32e37f59f5062f33b78c2c34132e0e95ceb76c5c16760a9bb2e9a999",
+    "preview_manifest_sha256_C_and_D": "e38a8d6578d746175c1283b90cbfe4a961252b5e2543b98e226081ff56f05618"
+  },
+  "visual_inspection": {
+    "comparison_images_seen": 16,
+    "corrected_model_input_panel_seen": "inputs_028.jpg",
+    "remaining_errors": ["face_as_knee_or_ankle", "wrist_or_upper_body_as_lower_joint", "athlete_ownership_confusion"],
+    "independent_ground_truth": false,
+    "condition_preview_scale_corrected_without_changing_training": true
+  },
+  "conclusion": {
+    "robust_vs_clean_stress_MSE_relative_change_percent_old": -0.22,
+    "robust_vs_clean_stress_MSE_relative_change_percent_new": -0.58,
+    "robust_vs_clean_clean_MSE_relative_change_percent_old": 0.44,
+    "robust_vs_clean_clean_MSE_relative_change_percent_new": -0.62,
+    "metrics_are_training_fit_not_accuracy": true,
+    "stress_is_synthetic_conditions_on_training_images": true,
+    "new_training_videos": 0,
+    "new_expert_labels": 0,
+    "independent_accuracy": null,
+    "risk_warning": null,
+    "default_pipeline_changed": false,
+    "promotion": false
+  }
+}

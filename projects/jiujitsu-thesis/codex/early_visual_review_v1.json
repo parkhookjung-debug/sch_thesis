@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-03",
+  "role": "developer visual observations, not independent expert annotation",
+  "reviewed_comparison_indices": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20],
+  "independent_ground_truth": false,
+  "accuracy": null,
+  "observations": [
+    {"indices": [0,1], "note": "Early conditions separate some outputs; hidden athlete lower limbs still not convincingly recovered."},
+    {"indices": [2,3,4,5], "note": "Cropped upper/lower bodies; later two frames withheld. Sparse display is not success."},
+    {"indices": [6,7,8], "note": "Arm/hip/lower ownership ambiguity and duplicated skeletons remain."},
+    {"indices": [9,10,11], "note": "Withholding or substantial score-threshold display loss; cannot claim recovered coverage."},
+    {"indices": [12,14,15,16,17,18], "note": "New broadcast view still has merged or duplicated limbs and arm-leg ambiguity."},
+    {"indices": [13], "note": "Upper-pair proposal missing even though grappling athletes are present."},
+    {"indices": [19], "note": "Early-conditioned outputs visibly differ, but limb ownership/locations unverified and arm-link ambiguity persists."},
+    {"indices": [20], "note": "Post-bout people/referee scene, not evidence of leg-lock tracking."}
+  ],
+  "automatic_coordinate_edits": 0,
+  "training_label_changes": 0,
+  "risk_labels_created": 0
+}

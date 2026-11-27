@@ -1,0 +1,23 @@
+{
+  "models": 3,
+  "input_conditions": 2,
+  "frames": 6,
+  "total_pose_outputs": 72,
+  "new_masked_pose_outputs": 36,
+  "reused_no_mask_pose_outputs": 36,
+  "delta_conditioned_vs_control": {
+    "no_mask": {
+      "median_px": 0.08095292488685112,
+      "max_px": 3.004767455573082
+    },
+    "masked": {
+      "median_px": 0.07974307914899413,
+      "max_px": 240.48234494332067
+    }
+  },
+  "accuracy": null,
+  "independent_validation": false,
+  "automatic_deployment": false,
+  "training_masks": "automatic publisher-prompt distributed masks",
+  "evaluation_masks": "prior AI developer positive region prompts"
+}

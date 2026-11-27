@@ -1,0 +1,15 @@
+{
+  "reviewer": "assistant_visual_review",
+  "reviewed": "All 84 raw observations in four contact sheets; all 84 paired results in twelve contact sheets.",
+  "ground_truth": false,
+  "correction_to_scene_review": "observed_people describes foreground participants only. The competition_referee window also contains spectators, several detected by RTMO. It is not a total-person ground-truth count.",
+  "findings": [
+    {"clip": "gym_seated", "finding": "Grouped T1/T2 stay around the same two visible upper bodies through 21 observations. Conflicting lower hypotheses remain, and stable lower dots are not verified ownership."},
+    {"clip": "gym_inverted", "finding": "T1/T2 visually follow the two upper bodies; an extra upper hypothesis appears around frames 11954/11957. Dense lower-body ownership is still unverified."},
+    {"clip": "competition_referee", "finding": "IDs fragment around the moving referee and crowd detections. Around frames 955-976 the stable pair is referee plus a merged/partial athlete hypothesis, not both competitors."},
+    {"clip": "competition_merged", "finding": "Before the cut, stable T1/T2 represent merged athletes and referee. After the cut before sampled frame 3762, a single mixed athlete hypothesis predominates. No two-athlete recovery demonstrated."}
+  ],
+  "conclusion": "Upper grouping improves short-window association consistency in the two educational scenes but cannot recover a missing second athlete or establish lower-limb ownership.",
+  "next_candidate": "Evaluate explicitly separated athlete body-part hypotheses and role exclusion; use these competition failures as fixed regression cases. Do not optimize only continuity or candidate count.",
+  "training_eligible": false
+}

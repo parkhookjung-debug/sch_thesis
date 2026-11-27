@@ -1,0 +1,631 @@
+{
+  "source_frame_index": 120,
+  "decoded_pts_s": 4.004,
+  "raw_image_sha256": "ed7dbb8f53192f01d924e7bc9054c525f389faef857d8298e8735ca73d28bc58",
+  "variants": [
+    {
+      "condition": "no_mask",
+      "athletes": [
+        {
+          "target_athlete_id": "A",
+          "athlete_id": null,
+          "identity_verified": false,
+          "body_candidates": {
+            "left_hip": {
+              "raw_xy": [
+                708.0732777270865,
+                346.4291654219519
+              ],
+              "model_score": 0.4857555627822876,
+              "candidate_xy": [
+                708.0732777270865,
+                346.4291654219519
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_hip": {
+              "raw_xy": [
+                655.6515164070942,
+                346.33004888596884
+              ],
+              "model_score": 0.4508650302886963,
+              "candidate_xy": [
+                655.6515164070942,
+                346.33004888596884
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_knee": {
+              "raw_xy": [
+                699.3450360602521,
+                368.9898535615232
+              ],
+              "model_score": 0.2575662136077881,
+              "candidate_xy": [
+                699.3450360602521,
+                368.9898535615232
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_knee": {
+              "raw_xy": [
+                646.7136173045382,
+                353.84050436518964
+              ],
+              "model_score": 0.3415239453315735,
+              "candidate_xy": [
+                646.7136173045382,
+                353.84050436518964
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_ankle": {
+              "raw_xy": [
+                689.012849888903,
+                416.5038020004563
+              ],
+              "model_score": 0.24740010499954224,
+              "candidate_xy": [
+                689.012849888903,
+                416.5038020004563
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_ankle": {
+              "raw_xy": [
+                639.2375665015362,
+                401.1793097524519
+              ],
+              "model_score": 0.2807421386241913,
+              "candidate_xy": [
+                639.2375665015362,
+                401.1793097524519
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            }
+          },
+          "joint_measurements": null,
+          "foot_candidates": null,
+          "foot_reason": "Model has no toe or heel landmarks",
+          "association_decision": "abstain"
+        },
+        {
+          "target_athlete_id": "B",
+          "athlete_id": null,
+          "identity_verified": false,
+          "body_candidates": {
+            "left_hip": {
+              "raw_xy": [
+                736.0814497318675,
+                460.8284344748845
+              ],
+              "model_score": 0.4784390926361084,
+              "candidate_xy": [
+                736.0814497318675,
+                460.8284344748845
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_hip": {
+              "raw_xy": [
+                753.292633320423,
+                393.37198469373914
+              ],
+              "model_score": 0.5814734697341919,
+              "candidate_xy": [
+                753.292633320423,
+                393.37198469373914
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_knee": {
+              "raw_xy": [
+                787.9332676339657,
+                427.2170157659622
+              ],
+              "model_score": 0.0950242280960083,
+              "candidate_xy": [
+                787.9332676339657,
+                427.2170157659622
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_knee": {
+              "raw_xy": [
+                708.4814048320688,
+                351.28198502555733
+              ],
+              "model_score": 0.08007429540157318,
+              "candidate_xy": [
+                708.4814048320688,
+                351.28198502555733
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_ankle": {
+              "raw_xy": [
+                802.3381757736206,
+                408.59803850688627
+              ],
+              "model_score": 0.0533207431435585,
+              "candidate_xy": [
+                802.3381757736206,
+                408.59803850688627
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_ankle": {
+              "raw_xy": [
+                811.6560177092856,
+                400.28555582440094
+              ],
+              "model_score": 0.0771879255771637,
+              "candidate_xy": [
+                811.6560177092856,
+                400.28555582440094
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            }
+          },
+          "joint_measurements": null,
+          "foot_candidates": null,
+          "foot_reason": "Model has no toe or heel landmarks",
+          "association_decision": "abstain"
+        }
+      ],
+      "inference_seconds": 0.15522349999810103,
+      "raw_mask_area": [
+        921600,
+        921600
+      ]
+    },
+    {
+      "condition": "sam2_unverified",
+      "athletes": [
+        {
+          "target_athlete_id": "A",
+          "athlete_id": null,
+          "identity_verified": false,
+          "body_candidates": {
+            "left_hip": {
+              "raw_xy": [
+                690.401630503066,
+                364.3348529926974
+              ],
+              "model_score": 0.48107612133026123,
+              "candidate_xy": [
+                690.401630503066,
+                364.3348529926974
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_hip": {
+              "raw_xy": [
+                632.7037459231437,
+                364.81990741051754
+              ],
+              "model_score": 0.5065463781356812,
+              "candidate_xy": [
+                632.7037459231437,
+                364.81990741051754
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_knee": {
+              "raw_xy": [
+                691.8460197144366,
+                371.3981033203206
+              ],
+              "model_score": 0.3213224411010742,
+              "candidate_xy": [
+                691.8460197144366,
+                371.3981033203206
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_knee": {
+              "raw_xy": [
+                621.0550225034673,
+                353.6399098138754
+              ],
+              "model_score": 0.3439570367336273,
+              "candidate_xy": [
+                621.0550225034673,
+                353.6399098138754
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_ankle": {
+              "raw_xy": [
+                682.8921617852881,
+                422.368273575539
+              ],
+              "model_score": 0.41537612676620483,
+              "candidate_xy": [
+                682.8921617852881,
+                422.368273575539
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_ankle": {
+              "raw_xy": [
+                626.0237899739692,
+                409.0402809232843
+              ],
+              "model_score": 0.3632204532623291,
+              "candidate_xy": [
+                626.0237899739692,
+                409.0402809232843
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            }
+          },
+          "joint_measurements": null,
+          "foot_candidates": null,
+          "foot_reason": "Model has no toe or heel landmarks",
+          "association_decision": "abstain"
+        },
+        {
+          "target_athlete_id": "B",
+          "athlete_id": null,
+          "identity_verified": false,
+          "body_candidates": {
+            "left_hip": {
+              "raw_xy": [
+                731.5921166602602,
+                459.03427790081696
+              ],
+              "model_score": 0.4373666048049927,
+              "candidate_xy": [
+                731.5921166602602,
+                459.03427790081696
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_hip": {
+              "raw_xy": [
+                750.526952439166,
+                391.91091401236395
+              ],
+              "model_score": 0.5453518033027649,
+              "candidate_xy": [
+                750.526952439166,
+                391.91091401236395
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_knee": {
+              "raw_xy": [
+                797.2519846165433,
+                417.68856048583984
+              ],
+              "model_score": 0.3582513928413391,
+              "candidate_xy": [
+                797.2519846165433,
+                417.68856048583984
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_knee": {
+              "raw_xy": [
+                700.2326419505666,
+                322.1652674296546
+              ],
+              "model_score": 0.17179985344409943,
+              "candidate_xy": [
+                700.2326419505666,
+                322.1652674296546
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_ankle": {
+              "raw_xy": [
+                788.8424413762193,
+                418.8970399281336
+              ],
+              "model_score": 0.2586313486099243,
+              "candidate_xy": [
+                788.8424413762193,
+                418.8970399281336
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_ankle": {
+              "raw_xy": [
+                801.9743084400259,
+                394.58799513559484
+              ],
+              "model_score": 0.16746504604816437,
+              "candidate_xy": [
+                801.9743084400259,
+                394.58799513559484
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            }
+          },
+          "joint_measurements": null,
+          "foot_candidates": null,
+          "foot_reason": "Model has no toe or heel landmarks",
+          "association_decision": "abstain"
+        }
+      ],
+      "inference_seconds": 0.16385119999904418,
+      "raw_mask_area": [
+        8219,
+        51105
+      ]
+    },
+    {
+      "condition": "developer_coarse",
+      "athletes": [
+        {
+          "target_athlete_id": "A",
+          "athlete_id": null,
+          "identity_verified": false,
+          "body_candidates": {
+            "left_hip": {
+              "raw_xy": [
+                696.4912087866601,
+                373.0135191862272
+              ],
+              "model_score": 0.48836755752563477,
+              "candidate_xy": [
+                696.4912087866601,
+                373.0135191862272
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_hip": {
+              "raw_xy": [
+                637.2142741527963,
+                369.36119618905445
+              ],
+              "model_score": 0.48280781507492065,
+              "candidate_xy": [
+                637.2142741527963,
+                369.36119618905445
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_knee": {
+              "raw_xy": [
+                803.4098734754198,
+                414.8448627582263
+              ],
+              "model_score": 0.2978745698928833,
+              "candidate_xy": [
+                803.4098734754198,
+                414.8448627582263
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_knee": {
+              "raw_xy": [
+                626.5688300640026,
+                369.068667934775
+              ],
+              "model_score": 0.26824718713760376,
+              "candidate_xy": [
+                626.5688300640026,
+                369.068667934775
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_ankle": {
+              "raw_xy": [
+                691.6124570116083,
+                432.7152593320435
+              ],
+              "model_score": 0.3215528130531311,
+              "candidate_xy": [
+                691.6124570116083,
+                432.7152593320435
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_ankle": {
+              "raw_xy": [
+                628.6905131948755,
+                418.9233015844827
+              ],
+              "model_score": 0.3624080419540405,
+              "candidate_xy": [
+                628.6905131948755,
+                418.9233015844827
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            }
+          },
+          "joint_measurements": null,
+          "foot_candidates": null,
+          "foot_reason": "Model has no toe or heel landmarks",
+          "association_decision": "abstain"
+        },
+        {
+          "target_athlete_id": "B",
+          "athlete_id": null,
+          "identity_verified": false,
+          "body_candidates": {
+            "left_hip": {
+              "raw_xy": [
+                733.8305627538803,
+                460.7343537466867
+              ],
+              "model_score": 0.5506287813186646,
+              "candidate_xy": [
+                733.8305627538803,
+                460.7343537466867
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_hip": {
+              "raw_xy": [
+                748.42170370386,
+                386.24678869096056
+              ],
+              "model_score": 0.6481436491012573,
+              "candidate_xy": [
+                748.42170370386,
+                386.24678869096056
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_knee": {
+              "raw_xy": [
+                640.4979639357709,
+                434.02708295791876
+              ],
+              "model_score": 0.21285778284072876,
+              "candidate_xy": [
+                640.4979639357709,
+                434.02708295791876
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_knee": {
+              "raw_xy": [
+                699.5548039801577,
+                329.9034262460375
+              ],
+              "model_score": 0.2521037459373474,
+              "candidate_xy": [
+                699.5548039801577,
+                329.9034262460375
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "left_ankle": {
+              "raw_xy": [
+                778.5444327618213,
+                422.25605495392324
+              ],
+              "model_score": 0.2268965095281601,
+              "candidate_xy": [
+                778.5444327618213,
+                422.25605495392324
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            },
+            "right_ankle": {
+              "raw_xy": [
+                785.6081158049562,
+                378.44533541845897
+              ],
+              "model_score": 0.172920823097229,
+              "candidate_xy": [
+                785.6081158049562,
+                378.44533541845897
+              ],
+              "owner_verified": false,
+              "visibility": "unverified",
+              "measurement_eligible": false
+            }
+          },
+          "joint_measurements": null,
+          "foot_candidates": null,
+          "foot_reason": "Model has no toe or heel landmarks",
+          "association_decision": "abstain"
+        }
+      ],
+      "inference_seconds": 0.16622260000076494,
+      "raw_mask_area": [
+        22244,
+        43476
+      ]
+    }
+  ],
+  "files": {
+    "mask_00120_no_mask_A.png": "30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449",
+    "input_00120_no_mask_A.png": "08c7350d2b147f787a99e4bcc0a72f55b64ab5d034fda9572c6d689b38a982d2",
+    "mask_00120_no_mask_B.png": "30adc2977689c91b34d683da6336add64025386f01246b12d5826df3d5700449",
+    "input_00120_no_mask_B.png": "5bd5858355ec103ee775de623a60cf993fbb2e5cd11c3a7d7fe4b30a8408ea42",
+    "inputs_00120_no_mask.jpg": "937ebdfd5ef7cd218bac383cabe54764c0b4137b3317a4acbf76bb3cba27adfd",
+    "pose_00120_no_mask.jpg": "7be7e5db8cde967c551b5dac341ff221abbfa69f9686e3c59b1820c80df713cf",
+    "mask_00120_sam2_unverified_A.png": "1bb86afef97963fc00b797e17dc6b2efe9779c6097ed8fae00ce14d4eff1e429",
+    "input_00120_sam2_unverified_A.png": "1365f69269185c9d5273e1c159d80e2a4c87756e25d799a1925b5674c4b8527c",
+    "mask_00120_sam2_unverified_B.png": "d7c4a379d371d1d70f0323b7d9fb4963c5ae4fd8583fbc6da05fb05ceced9b23",
+    "input_00120_sam2_unverified_B.png": "54b704f1861ad91b500f417e2bb620752222f03d98f46bf525f4496845a3fe3d",
+    "inputs_00120_sam2_unverified.jpg": "eaaaad1b7b9579d60c6e8092acb113bc683e496f47529e58e5debc2956d6c9d2",
+    "pose_00120_sam2_unverified.jpg": "54d7cc0bfc028e6e65331270f005265cec0c5445e923bd51bdddf409253ac140",
+    "mask_00120_developer_coarse_A.png": "bcdd28f6794053a63d9e9f0628f38872486fcecfd3fea5d6e386140fbc1867dc",
+    "input_00120_developer_coarse_A.png": "a0b9218ace072817b4ac3980dee9b32d423bf9878fc15c9690b8daeee914c408",
+    "mask_00120_developer_coarse_B.png": "78f2b71e8d7d228aba043d631ff416d6ebfbd3ae964114085d90e2c6b6b5fc10",
+    "input_00120_developer_coarse_B.png": "7b0bf943268067ba35fd8b3e7d35366b9d1355bab1439ddbfbd40f39520118b7",
+    "inputs_00120_developer_coarse.jpg": "c6ff456621bc676a758335aa2f2c490724d5779fb38e71124ff27159a623cbdf",
+    "pose_00120_developer_coarse.jpg": "8a6914dfa2c2864cc021c778a649e608f0b0ddc0b229991fb3c55eb4088c908d",
+    "frame_00120.npz": "6ea0463d46638c8e3a9fa55890a3ac3cdaf619b1068c63ef6cbe706e2ec36721",
+    "frame_00120.jpg": "d30932365ae3fc25349a87f8423322cd42ca02e2ed0997df4d1c91032921d15f"
+  },
+  "preview_sha256": "d30932365ae3fc25349a87f8423322cd42ca02e2ed0997df4d1c91032921d15f",
+  "not_ground_truth": true
+}

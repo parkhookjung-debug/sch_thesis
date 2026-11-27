@@ -1,0 +1,53 @@
+{
+  "vendor_commit": "3e55cd8560809cd0a0281f168710280dbd898e2f",
+  "attempts": [
+    {
+      "mode": "existing_mmcv2",
+      "command": [
+        "D:\\Assign\\JIUJITSU\\.venv-maskpose\\Scripts\\python.exe",
+        "-B",
+        "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\demo\\video_inference.py",
+        "--help"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\demo\\video_inference.py\", line 7, in <module>\n    from mmcv.runner import load_checkpoint\nModuleNotFoundError: No module named 'mmcv.runner'\n"
+    },
+    {
+      "mode": "author_vendored_mmcv1",
+      "command": [
+        "D:\\Assign\\JIUJITSU\\.venv-maskpose\\Scripts\\python.exe",
+        "-B",
+        "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\demo\\video_inference.py",
+        "--help"
+      ],
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "Traceback (most recent call last):\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\demo\\video_inference.py\", line 8, in <module>\n    from opera.models import build_model\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\opera\\models\\__init__.py\", line 7, in <module>\n    from .dense_heads import *\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\opera\\models\\dense_heads\\__init__.py\", line 2, in <module>\n    from .dkdetr_head import DKDETRHead\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\opera\\models\\dense_heads\\dkdetr_head.py\", line 5, in <module>\n    from mmdet.core import bbox_cxcywh_to_xyxy\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\third_party\\mmdetection\\mmdet\\core\\__init__.py\", line 3, in <module>\n    from .bbox import *  # noqa: F401, F403\n    ^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\third_party\\mmdetection\\mmdet\\core\\bbox\\__init__.py\", line 8, in <module>\n    from .samplers import (BaseSampler, CombinedSampler,\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\third_party\\mmdetection\\mmdet\\core\\bbox\\samplers\\__init__.py\", line 12, in <module>\n    from .score_hlr_sampler import ScoreHLRSampler\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\third_party\\mmdetection\\mmdet\\core\\bbox\\samplers\\score_hlr_sampler.py\", line 3, in <module>\n    from mmcv.ops import nms_match\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\third_party\\mmcv\\mmcv\\ops\\__init__.py\", line 2, in <module>\n    from .active_rotated_filter import active_rotated_filter\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\third_party\\mmcv\\mmcv\\ops\\active_rotated_filter.py\", line 10, in <module>\n    ext_module = ext_loader.load_ext(\n                 ^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\third_party\\mmcv\\mmcv\\utils\\ext_loader.py\", line 13, in load_ext\n    ext = importlib.import_module('mmcv.' + name)\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"D:\\Python311\\Lib\\importlib\\__init__.py\", line 126, in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nModuleNotFoundError: No module named 'mmcv._ext'\n"
+    }
+  ],
+  "base_config_paths": [
+    {
+      "declared": "../../_base_/datasets/posetrack17_video_keypoint.py",
+      "resolved": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\_base_\\datasets\\posetrack17_video_keypoint.py",
+      "exists": false
+    },
+    {
+      "declared": "../../_base_/default_runtime.py",
+      "resolved": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\vendor\\PAVENet\\_base_\\default_runtime.py",
+      "exists": false
+    }
+  ],
+  "compiler_on_path": {
+    "cl": null,
+    "nvcc": null
+  },
+  "inferences": 0,
+  "checkpoint_downloaded": false,
+  "decision": "defer_legacy_extension_build_and_run_detrpose_comparator",
+  "not_claimed": [
+    "PAVE accuracy failure",
+    "PAVE impossible on Windows",
+    "global compiler absence"
+  ]
+}

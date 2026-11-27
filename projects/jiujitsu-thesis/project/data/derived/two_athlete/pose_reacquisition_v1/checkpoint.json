@@ -1,0 +1,62 @@
+{
+  "provenance": {
+    "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+    "model_sha256": "013c43543b0751b8918486ba96e01ee44a59040683a07f96cc22bcc2cb7785f8",
+    "reference_tracks_sha256": "182b9ae6043e980725a8f478bf1d64174e7d050f701dec98b157cbaf37fd259b",
+    "planned_frames": [
+      0,
+      30,
+      60,
+      90,
+      120,
+      150,
+      180
+    ],
+    "pair_roi": [
+      240,
+      0,
+      1180,
+      720
+    ],
+    "settings": {
+      "imgsz": 960,
+      "conf": 0.2,
+      "iou": 0.6,
+      "device": 0,
+      "half": false,
+      "max_det": 30,
+      "verbose": false
+    },
+    "roi_origin": "developer fixed pair ROI from inspected development clip; not automatic",
+    "code_hashes": {
+      "pose_reacquisition_probe.py": "a9ad5e94d343cb2dcd32305410f8eab811c09d24e34d64b924c6c18fc5d5d27f",
+      "landmark_review.py": "5ec9da7cfc7c00b5993623c1ba6709ef6ebb4b3f1e612ee16265aa31797d987c",
+      "tracking_review.py": "b1ea6250c872a111ca594f690a0a2582f0f56b60b59ce01303ae9b0059ada966",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    },
+    "packages": {
+      "ultralytics": "8.4.147",
+      "torch": "2.11.0+cu128",
+      "numpy": "2.4.6",
+      "opencv-python": "5.0.0.93",
+      "Pillow": "12.3.0"
+    }
+  },
+  "completed": {
+    "0": "f4b04e3aa7ac07935e4f432dabc5fce923b7b8aefedb23adeedaf79ef74229b9",
+    "30": "ec397a620c8aeefd704dff5c63df4e9a4122abf833ed5aa74870b0430acab74c",
+    "60": "f3396c239bef638d36ddb2373febdc4c60f6750ec2e504720d0007428c413792",
+    "90": "0799fbf1176bbf7da04857401c2dc811bb1d196d1fca6a9ec1c641239515daf7",
+    "120": "7cd6bca44cf59b954f86cd1927402c9cf01e1f84f3be12194d10e9006839e4b7",
+    "150": "3f660ab217d39a81f0be82471be2262228e7ee28c750e4e31d76af7415803714",
+    "180": "1418074f37b96b4b4298989c8b07cec842c9e303b7bd3d3d3d62f68d96f969d9"
+  },
+  "status": "complete",
+  "artifacts": {
+    "raw_review/manifest.json": "708027c7791cf2a65e5fb820ee5c2314bac382010b968449b2a92468a5d5e1c8",
+    "raw_review/review_template.json": "ec5523cb85e52cad3ab5c821cf63da2384b361484076efcb0df9e26c008ffcfd",
+    "candidate_review_template.json": "75ed11938cdef1a9f268aca289bb8aba273dc234f5b23c4dd6fad8fe2f22ae90",
+    "summary.json": "a8b03a36c27eaea17cd1c1402093eca270e7d4fef7ab4484f1b52d50d06c0a7c",
+    "comparison_sheet.jpg": "2e57f61eee34d179e896cf0feb5aae0a314da388a1d064e042e2fb04041f75d6"
+  }
+}

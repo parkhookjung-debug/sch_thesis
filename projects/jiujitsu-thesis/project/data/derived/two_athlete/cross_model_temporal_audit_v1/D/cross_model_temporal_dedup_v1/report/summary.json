@@ -1,0 +1,99 @@
+{
+  "settings": {
+    "upper_indices": [
+      0,
+      5,
+      6
+    ],
+    "minimum_common_upper": 2,
+    "rtmo_threshold": 0.3,
+    "presence_threshold": 0.5,
+    "visibility_threshold": 0.5,
+    "upper_normalized_distance": 0.75,
+    "assignment_margin": 0.15,
+    "minimum_shoulder_span_px": 16.0,
+    "lower_agreement_px": 12.0,
+    "duplicate_named_joint_px": 6.0,
+    "temporal_residual_px": 12.0,
+    "flow_forward_backward_px": 1.5,
+    "max_gap_s": 0.25,
+    "units": "640x360 analysis image pixels; no angle, torque or clinical thresholds",
+    "temporal": "previous cross-model candidates, current image, no future frames",
+    "cross_coordinates": "current PMPose coordinate, no averaging or flow-only fill",
+    "automatic_deployment": false,
+    "independent_accuracy": null
+  },
+  "cohorts": {
+    "reused_development": {
+      "frames": 42,
+      "exactly_two_detector_frames": 38,
+      "upper_matches": 37,
+      "candidate_counts": {
+        "BUCTD_independent80": 304,
+        "RTMO": 304,
+        "PMPose_no_mask": 252,
+        "cross_model": 100,
+        "cross_model_temporal": 69
+      },
+      "candidate_frame_counts": {
+        "BUCTD_independent80": 38,
+        "RTMO": 38,
+        "PMPose_no_mask": 38,
+        "cross_model": 37,
+        "cross_model_temporal": 32
+      }
+    },
+    "new_source_development": {
+      "frames": 21,
+      "exactly_two_detector_frames": 21,
+      "upper_matches": 18,
+      "candidate_counts": {
+        "BUCTD_independent80": 168,
+        "RTMO": 168,
+        "PMPose_no_mask": 168,
+        "cross_model": 100,
+        "cross_model_temporal": 87
+      },
+      "candidate_frame_counts": {
+        "BUCTD_independent80": 21,
+        "RTMO": 21,
+        "PMPose_no_mask": 21,
+        "cross_model": 18,
+        "cross_model_temporal": 16
+      }
+    }
+  },
+  "withholding_reasons": {
+    "pmpose_unavailable": 52,
+    "models_disagree": 188
+  },
+  "all_observations": 63,
+  "fresh_full_RGB_forwards": {
+    "rtmo": 0,
+    "pmpose": 22,
+    "flow": 0,
+    "buctd": 22
+  },
+  "optimizer_updates": 0,
+  "new_human_labels": 0,
+  "independent_accuracy": null,
+  "identity_switches": null,
+  "clinical_warning": null,
+  "operating_pipeline_changed": false,
+  "examples": [
+    "old_002.jpg",
+    "old_010.jpg",
+    "old_018.jpg",
+    "old_023.jpg",
+    "old_031.jpg",
+    "old_039.jpg",
+    "new_002.jpg",
+    "new_010.jpg",
+    "new_018.jpg"
+  ],
+  "interpretation": "Counts measure candidate coverage only, not recall, precision, athlete recognition or correctness.",
+  "automatic_agreement_is_not_ground_truth": true,
+  "source_participant_overlap_unresolved": true,
+  "no_future_frame_support": true,
+  "flow_only_filled_points": 0
+}

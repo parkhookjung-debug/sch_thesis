@@ -1,0 +1,31 @@
+{
+  "schema": 2,
+  "task": "offline_single_camera_visual_event_localization",
+  "default_workflow": "video_in_automatic_candidates_out_no_user_landmark_entry",
+  "events": {
+    "heel_hook_entry": {"kind": "interval", "requires": ["rgb_leg_entanglement_context", "rgb_heel_access_attempt"], "notification": "힐훅 진입 시도 추정"},
+    "heel_hook_grip_visible": {"kind": "interval", "requires": ["rgb_heel_grip_evidence", "rgb_leg_control_context"], "notification": "힐훅 그립 관찰 추정"},
+    "visual_tap": {"kind": "short_event", "requires": ["rgb_contact_gesture_sequence"], "notification": "시각적 탭 동작 추정"},
+    "release_or_stoppage": {"kind": "context", "requires": ["rgb_release_or_stoppage_context"], "notification": "해제 또는 경기 중단 추정"}
+  },
+  "force_entry_grip_tap_order": false,
+  "tap_requires_heel_hook": false,
+  "referee_entry_is_tap": false,
+  "proximity_is_grip": false,
+  "grip_is_injury": false,
+  "absent_pose_is_no_event": false,
+  "clinical_warning_enabled": false,
+  "injury_probability": null,
+  "verbal_tap_supported": false,
+  "pose_proxy": "hand_ankle_leg_proximity_not_heel_grip",
+  "candidate_max_gap_s": 0.35,
+  "pose_cache_max_age_s": 0.24,
+  "rgb_model_status": "not_trained_for_bjj_events",
+  "threshold_status": "not_calibrated_on_independent_validation",
+  "human_annotation_policy": "not required for routine analysis; small independent expert event-level reference required for scientific evaluation",
+  "pseudo_label_policy": "training candidates only after rights and source split checks; never independent ground truth",
+  "evaluation_split": "group by connected bout, athlete identities, source and repost/duplicate relationships",
+  "primary_metrics": ["event_precision_recall_f1", "temporal_map", "false_notifications_per_video_minute", "boundary_error_on_uncensored_reference", "coverage_vs_error"],
+  "current_ready_components": ["native_pts_rgb_input", "cached_pose_with_missingness", "automatic_geometry_candidates", "immutable_provenance"],
+  "planned_components": ["rgb_event_encoder", "rgb_pose_temporal_fusion", "grip_event_head", "visual_tap_head", "independent_event_evaluation"]
+}

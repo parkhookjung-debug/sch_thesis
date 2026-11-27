@@ -1,0 +1,45 @@
+{
+  "version": 2,
+  "purpose": "Rights-aware training candidates and source-held-out diagnostics",
+  "prior_registry_unchanged": "instructional_sources_v1.json",
+  "training_used_this_phase": {
+    "source": "existing ViCoS BJJ licensed weak-label pool",
+    "frames": 18,
+    "license": "CC BY-NC-SA 4.0",
+    "scope": "local noncommercial exploratory research only",
+    "labels": "AI approximate visible owned knee/ankle regions; NOT independent GT"
+  },
+  "new_sources": [
+    {
+      "title": "Brazilian Jiu-Jitsu Demonstration",
+      "author": "Ahbeall",
+      "date": "2015-05-04",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Brazilian_Jiu-Jitsu_Demonstration.ogv",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "published_bytes": 6868513,
+      "published_sha1": "2d2885ee98ae1acf3b84fa62fd00f73095c9fbdf",
+      "downloaded": true,
+      "used_for_training": false,
+      "split": "source-held-out development only; whole video excluded from optimizer",
+      "heel_hook_confirmed": false,
+      "raw_samples": 8,
+      "screened_two_person_samples": 4,
+      "automatic_two_upper_condition_samples": 2,
+      "correct_two_athlete_recognition_verified": false,
+      "verified_independent_athlete_groups": 0,
+      "limitations": "edited class demonstration, gi, changing shot/scale, hidden limbs; not continuous realtime tracking benchmark"
+    },
+    {
+      "title": "BJJ Globetrotters free class video library",
+      "source_page": "https://www.bjjglobetrotters.com/inaction",
+      "training_reuse_license": "unverified; free viewing is not reuse authorization",
+      "downloaded": false,
+      "used_for_training": false,
+      "next_action": "obtain explicit dataset/training permission before acquisition"
+    }
+  ],
+  "unverified_YouTube_training": false,
+  "independent_accuracy": null,
+  "risk_warning": null
+}

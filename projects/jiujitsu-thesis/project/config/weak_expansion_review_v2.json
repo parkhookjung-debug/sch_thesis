@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source_progress_sha256": "2f1d93f0f7c72e63b794e2cbb51f0fa3331c1039265da5669944450a0a7494b5",
+  "reviewer_kind": "AI_developer_nonblind_exclusion_only_not_expert_GT",
+  "all_24_previews_inspected": true,
+  "independent_ground_truth": false,
+  "coordinates_edited": false,
+  "excluded_images": {
+    "0303966": "Top athlete lower chain overlaps opponent trousers; ownership unresolved in developer inspection.",
+    "0406388": "Folded/occluded lower limbs make owner attribution uncertain; do not certify automatically selected points.",
+    "0401994": "Deep contact and rear view obscure lower-body attribution despite passing geometry.",
+    "0504409": "Intertwined knees and feet remain difficult to assign in this view.",
+    "0502246": "Rear-view lower chains near opponent clothing; reject uncertain owner association.",
+    "0503106": "Overlapping lower limbs under top athlete; high publisher confidence does not resolve ownership.",
+    "0404316": "Enlarged actual input reveals retained pose1 knee near opponent white trousers; ownership suspect.",
+    "0403685": "Enlarged actual input reveals retained top-person lower chain near bottom athlete upper body; ownership suspect."
+  },
+  "retained_policy": "Retain automatic weak targets only, without asserting anatomical correctness, visibility or persistent identity. No coordinates edited and no user annotation.",
+  "supersedes_review": "weak_expansion_review_v1.json",
+  "prior_trial": "expanded_weak_v1 stopped after 24 steps; do not deploy or resume. New run starts from original base weights."
+}

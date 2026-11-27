@@ -1,0 +1,153 @@
+{
+  "independent_accuracy": null,
+  "training_updates": 0,
+  "risk_warning": null,
+  "models": {
+    "coam": {
+      "conditions": {
+        "gym_seated": {
+          "rtmo_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 0,
+            "knee_near_head": 29,
+            "median_own_upper_px": 101.18557501278733,
+            "own_upper_preference": 37,
+            "median_gpu_model_seconds": 0.40197219999390654
+          },
+          "rtmo_upper": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 1,
+            "knee_near_head": 16,
+            "median_own_upper_px": 21.369733083009308,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.40121670000371523
+          },
+          "pmpose_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 4,
+            "knee_near_head": 10,
+            "median_own_upper_px": 160.92587800433466,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.4010273000021698
+          },
+          "rtmo_iter3": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 1,
+            "knee_near_head": 20,
+            "median_own_upper_px": 91.48774755256065,
+            "own_upper_preference": 30,
+            "median_gpu_model_seconds": 1.2082515999936732
+          }
+        },
+        "gym_inverted": {
+          "rtmo_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 5,
+            "knee_near_head": 6,
+            "median_own_upper_px": 26.12528318220307,
+            "own_upper_preference": 37,
+            "median_gpu_model_seconds": 0.40153219999046996
+          },
+          "rtmo_upper": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 7,
+            "knee_near_head": 5,
+            "median_own_upper_px": 18.078862095732763,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.40146729999105446
+          },
+          "pmpose_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 5,
+            "knee_near_head": 6,
+            "median_own_upper_px": 38.483302896627954,
+            "own_upper_preference": 37,
+            "median_gpu_model_seconds": 0.4022981999878539
+          },
+          "rtmo_iter3": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 9,
+            "knee_near_head": 8,
+            "median_own_upper_px": 25.49026377052389,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 1.2070667999942088
+          }
+        }
+      },
+      "checkpoint_sha256": "44b0bba5b4710ff8a5afdd7c799a31b6c5e4c89f41878d2692153c2bf05f0319",
+      "actual_model_forwards": 380
+    },
+    "prenet": {
+      "conditions": {
+        "gym_seated": {
+          "rtmo_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 0,
+            "knee_near_head": 12,
+            "median_own_upper_px": 4.739753919524028,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.3848599000048125
+          },
+          "rtmo_upper": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 0,
+            "knee_near_head": 14,
+            "median_own_upper_px": 4.847087746044242,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.3849719999998342
+          },
+          "pmpose_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 0,
+            "knee_near_head": 1,
+            "median_own_upper_px": 4.816517460446466,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.3849687000038102
+          }
+        },
+        "gym_inverted": {
+          "rtmo_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 6,
+            "knee_near_head": 1,
+            "median_own_upper_px": 6.102451261084323,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.38495249999687076
+          },
+          "rtmo_upper": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 5,
+            "knee_near_head": 2,
+            "median_own_upper_px": 6.0876295358462595,
+            "own_upper_preference": 38,
+            "median_gpu_model_seconds": 0.3848899000004167
+          },
+          "pmpose_all": {
+            "target_slots": 38,
+            "in_image_lower": 152,
+            "near_same_named_lower": 7,
+            "knee_near_head": 1,
+            "median_own_upper_px": 5.716614266484941,
+            "own_upper_preference": 37,
+            "median_gpu_model_seconds": 0.38470769999548793
+          }
+        }
+      },
+      "checkpoint_sha256": "e6068495bd9668d3d56b4ae399222f787b1766b8c0fbc8a68271c476c13fec68",
+      "actual_model_forwards": 228
+    }
+  }
+}

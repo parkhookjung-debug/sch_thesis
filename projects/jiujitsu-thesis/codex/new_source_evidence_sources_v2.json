@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "created": "2026-10-04",
+  "purpose": "two-person new-source inference development; not training or certified independent evaluation",
+  "selection_before_model_outputs": true,
+  "fractions": [0.10, 0.25, 0.40, 0.55, 0.70, 0.85],
+  "sources": [{
+    "video_id": "-j_IZ7OVQGM",
+    "url": "https://www.youtube.com/watch?v=-j_IZ7OVQGM",
+    "title": "The Small Change That Will Transform Your Heel Hook",
+    "channel": "Brian Glick",
+    "duration_s": 306,
+    "candidate_environment": "gym instruction; two-person and camera continuity to be screened",
+    "known_participants": ["Brian Glick"],
+    "leakage_group": "glick_instruction_partner_unresolved",
+    "permission": "unverified; public access is not training or republication permission",
+    "discovery": "YouTube ytsearch3:Brian Glick heel hook, first result",
+    "independent_athletes_verified": false
+  }],
+  "excluded_candidate": {
+    "video_id": "qWsxhvpHZ5Q",
+    "reason": "Raw six-sample screen shows a third person; do not crop away the third person to claim two-only compliance.",
+    "excluded_before_pose_inference": true
+  }
+}

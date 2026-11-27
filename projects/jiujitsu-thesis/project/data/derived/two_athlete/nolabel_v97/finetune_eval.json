@@ -1,0 +1,801 @@
+{
+ "dev": {
+  "rtmo_rtmw": {
+   "summary": {
+    "n": 1364,
+    "accuracy": 0.6319648093841642,
+    "opponent": 293,
+    "opponent_rate": 0.21480938416422288,
+    "drift": 189,
+    "missing": 20,
+    "acc10": 0.7206744868035191,
+    "by_occ": {
+     "L0": {
+      "n": 1025,
+      "accuracy": 0.6790243902439025
+     },
+     "L1": {
+      "n": 145,
+      "accuracy": 0.5586206896551724
+     },
+     "L2": {
+      "n": 194,
+      "accuracy": 0.4381443298969072
+     }
+    },
+    "swap_by_cat": {
+     "ok": 293
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 952,
+     "accuracy": 0.6407563025210085,
+     "opponent": 217,
+     "opponent_rate": 0.22794117647058823
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     0.019992513790386093,
+     0.09593813190829466
+    ],
+    "opp_rate_diff": [
+     -0.060782396887741334,
+     0.012555058255186113
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     0.0,
+     0.0
+    ],
+    "opp_rate_diff": [
+     0.0,
+     0.0
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     0.010428134146913204,
+     0.12329726689166826
+    ],
+    "opp_rate_diff": [
+     -0.08467641143921921,
+     0.021025138526774508
+    ]
+   }
+  },
+  "vitpose_b": {
+   "summary": {
+    "n": 1364,
+    "accuracy": 0.5703812316715543,
+    "opponent": 326,
+    "opponent_rate": 0.23900293255131966,
+    "drift": 193,
+    "missing": 67,
+    "acc10": 0.6708211143695014,
+    "by_occ": {
+     "L0": {
+      "n": 1025,
+      "accuracy": 0.6214634146341463
+     },
+     "L1": {
+      "n": 145,
+      "accuracy": 0.4689655172413793
+     },
+     "L2": {
+      "n": 194,
+      "accuracy": 0.37628865979381443
+     }
+    },
+    "swap_by_cat": {
+     "ok": 326
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 952,
+     "accuracy": 0.5724789915966386,
+     "opponent": 246,
+     "opponent_rate": 0.25840336134453784
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     0.0,
+     0.0
+    ],
+    "opp_rate_diff": [
+     0.0,
+     0.0
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     -0.09593813190829466,
+     -0.0199925137903861
+    ],
+    "opp_rate_diff": [
+     -0.012555058255186123,
+     0.060782396887741334
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     0.0,
+     0.0
+    ],
+    "opp_rate_diff": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "vitpose_ft25": {
+   "summary": {
+    "n": 1364,
+    "accuracy": 0.4875366568914956,
+    "opponent": 314,
+    "opponent_rate": 0.23020527859237536,
+    "drift": 229,
+    "missing": 156,
+    "acc10": 0.6136363636363636,
+    "by_occ": {
+     "L0": {
+      "n": 1025,
+      "accuracy": 0.5385365853658537
+     },
+     "L1": {
+      "n": 145,
+      "accuracy": 0.4689655172413793
+     },
+     "L2": {
+      "n": 194,
+      "accuracy": 0.23195876288659795
+     }
+    },
+    "swap_by_cat": {
+     "ok": 314
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 952,
+     "accuracy": 0.5031512605042017,
+     "opponent": 238,
+     "opponent_rate": 0.25
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     -0.11070826238564284,
+     -0.054724990962144324
+    ],
+    "opp_rate_diff": [
+     -0.035365324924553916,
+     0.016713060505281468
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     -0.17994145916655918,
+     -0.10010046554233515
+    ],
+    "opp_rate_diff": [
+     -0.02483572475667684,
+     0.059946235171882335
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     -0.09718351314324859,
+     -0.043258260833564995
+    ],
+    "opp_rate_diff": [
+     -0.04133574150523976,
+     0.024633236935969933
+    ]
+   }
+  },
+  "vitpose_ft50": {
+   "summary": {
+    "n": 1364,
+    "accuracy": 0.4662756598240469,
+    "opponent": 334,
+    "opponent_rate": 0.24486803519061584,
+    "drift": 260,
+    "missing": 134,
+    "acc10": 0.6180351906158358,
+    "by_occ": {
+     "L0": {
+      "n": 1025,
+      "accuracy": 0.5219512195121951
+     },
+     "L1": {
+      "n": 145,
+      "accuracy": 0.3931034482758621
+     },
+     "L2": {
+      "n": 194,
+      "accuracy": 0.2268041237113402
+     }
+    },
+    "swap_by_cat": {
+     "ok": 334
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 952,
+     "accuracy": 0.4842436974789916,
+     "opponent": 243,
+     "opponent_rate": 0.2552521008403361
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     -0.13265630267354722,
+     -0.06823989165423568
+    ],
+    "opp_rate_diff": [
+     -0.024451906420121582,
+     0.03661020293328851
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     -0.21589140268796583,
+     -0.10335232023411368
+    ],
+    "opp_rate_diff": [
+     -0.020287992714615587,
+     0.08854732745759454
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     -0.11038341386508624,
+     -0.06208760278304871
+    ],
+    "opp_rate_diff": [
+     -0.03770288248337028,
+     0.03055743869753248
+    ]
+   }
+  },
+  "vitpose_ft100": {
+   "summary": {
+    "n": 1364,
+    "accuracy": 0.47873900293255134,
+    "opponent": 310,
+    "opponent_rate": 0.22727272727272727,
+    "drift": 244,
+    "missing": 157,
+    "acc10": 0.6202346041055719,
+    "by_occ": {
+     "L0": {
+      "n": 1025,
+      "accuracy": 0.5326829268292683
+     },
+     "L1": {
+      "n": 145,
+      "accuracy": 0.35172413793103446
+     },
+     "L2": {
+      "n": 194,
+      "accuracy": 0.28865979381443296
+     }
+    },
+    "swap_by_cat": {
+     "ok": 310
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 952,
+     "accuracy": 0.5,
+     "opponent": 231,
+     "opponent_rate": 0.2426470588235294
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     -0.11918136255004332,
+     -0.06589069142285572
+    ],
+    "opp_rate_diff": [
+     -0.04137636472542132,
+     0.01569729251156677
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     -0.18382683467577904,
+     -0.11433214752652865
+    ],
+    "opp_rate_diff": [
+     -0.02922324152451339,
+     0.05151639179942264
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     -0.10872923396152227,
+     -0.041567937800814525
+    ],
+    "opp_rate_diff": [
+     -0.050432644822103245,
+     0.017821040531518544
+    ]
+   }
+  }
+ },
+ "harmony": {
+  "rtmo_rtmw": {
+   "summary": {
+    "n": 3000,
+    "accuracy": 0.802,
+    "opponent": 109,
+    "opponent_rate": 0.036333333333333336,
+    "drift": 343,
+    "missing": 142,
+    "acc10": 0.9143333333333333,
+    "by_occ": {
+     "L0": {
+      "n": 3000,
+      "accuracy": 0.802
+     },
+     "L1": {
+      "n": 0,
+      "accuracy": null
+     },
+     "L2": {
+      "n": 0,
+      "accuracy": null
+     }
+    },
+    "swap_by_cat": {
+     "ok": 109
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 2000,
+     "accuracy": 0.888,
+     "opponent": 64,
+     "opponent_rate": 0.032
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     -0.05300000000000005,
+     -0.018000000000000016
+    ],
+    "opp_rate_diff": [
+     -0.014666666666666668,
+     0.0020000000000000018
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     0.0,
+     0.0
+    ],
+    "opp_rate_diff": [
+     0.0,
+     0.0
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     0.004987500000000007,
+     0.02851250000000007
+    ],
+    "opp_rate_diff": [
+     -0.022,
+     -0.0015000000000000013
+    ]
+   }
+  },
+  "vitpose_b": {
+   "summary": {
+    "n": 3000,
+    "accuracy": 0.8383333333333334,
+    "opponent": 125,
+    "opponent_rate": 0.041666666666666664,
+    "drift": 193,
+    "missing": 167,
+    "acc10": 0.9023333333333333,
+    "by_occ": {
+     "L0": {
+      "n": 3000,
+      "accuracy": 0.8383333333333334
+     },
+     "L1": {
+      "n": 0,
+      "accuracy": null
+     },
+     "L2": {
+      "n": 0,
+      "accuracy": null
+     }
+    },
+    "swap_by_cat": {
+     "ok": 125
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 2000,
+     "accuracy": 0.8715,
+     "opponent": 86,
+     "opponent_rate": 0.043
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     0.0,
+     0.0
+    ],
+    "opp_rate_diff": [
+     0.0,
+     0.0
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     0.018000000000000016,
+     0.05300000000000005
+    ],
+    "opp_rate_diff": [
+     -0.0020000000000000018,
+     0.014666666666666668
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     0.0,
+     0.0
+    ],
+    "opp_rate_diff": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "vitpose_ft25": {
+   "summary": {
+    "n": 3000,
+    "accuracy": 0.8736666666666667,
+    "opponent": 92,
+    "opponent_rate": 0.030666666666666665,
+    "drift": 132,
+    "missing": 155,
+    "acc10": 0.9163333333333333,
+    "by_occ": {
+     "L0": {
+      "n": 3000,
+      "accuracy": 0.8736666666666667
+     },
+     "L1": {
+      "n": 0,
+      "accuracy": null
+     },
+     "L2": {
+      "n": 0,
+      "accuracy": null
+     }
+    },
+    "swap_by_cat": {
+     "ok": 92
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 2000,
+     "accuracy": 0.8975,
+     "opponent": 55,
+     "opponent_rate": 0.0275
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     0.02199999999999991,
+     0.050341666666666667
+    ],
+    "opp_rate_diff": [
+     -0.02533333333333333,
+     0.0006749999999999952
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     0.05666666666666664,
+     0.0870083333333334
+    ],
+    "opp_rate_diff": [
+     -0.014008333333333334,
+     0.002999999999999999
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     0.015499999999999958,
+     0.039000000000000035
+    ],
+    "opp_rate_diff": [
+     -0.03,
+     -0.0045000000000000005
+    ]
+   }
+  },
+  "vitpose_ft50": {
+   "summary": {
+    "n": 3000,
+    "accuracy": 0.8806666666666667,
+    "opponent": 75,
+    "opponent_rate": 0.025,
+    "drift": 121,
+    "missing": 162,
+    "acc10": 0.9213333333333333,
+    "by_occ": {
+     "L0": {
+      "n": 3000,
+      "accuracy": 0.8806666666666667
+     },
+     "L1": {
+      "n": 0,
+      "accuracy": null
+     },
+     "L2": {
+      "n": 0,
+      "accuracy": null
+     }
+    },
+    "swap_by_cat": {
+     "ok": 75
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 2000,
+     "accuracy": 0.8995,
+     "opponent": 47,
+     "opponent_rate": 0.0235
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     0.027324999999999988,
+     0.06068333333333341
+    ],
+    "opp_rate_diff": [
+     -0.03166666666666667,
+     -0.0030000000000000027
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     0.06164166666666665,
+     0.09566666666666668
+    ],
+    "opp_rate_diff": [
+     -0.019341666666666667,
+     -0.0029916666666666733
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     0.013499999999999956,
+     0.04499999999999993
+    ],
+    "opp_rate_diff": [
+     -0.037,
+     -0.0045000000000000005
+    ]
+   }
+  },
+  "vitpose_ft100": {
+   "summary": {
+    "n": 3000,
+    "accuracy": 0.8813333333333333,
+    "opponent": 77,
+    "opponent_rate": 0.025666666666666667,
+    "drift": 99,
+    "missing": 180,
+    "acc10": 0.9143333333333333,
+    "by_occ": {
+     "L0": {
+      "n": 3000,
+      "accuracy": 0.8813333333333333
+     },
+     "L1": {
+      "n": 0,
+      "accuracy": null
+     },
+     "L2": {
+      "n": 0,
+      "accuracy": null
+     }
+    },
+    "swap_by_cat": {
+     "ok": 77
+    },
+    "knee": {
+     "n": 0,
+     "available": 0,
+     "median_err": null,
+     "opp_share": null
+    },
+    "oks": {
+     "n": 0,
+     "mean": null,
+     "pass50": null,
+     "pass75": null
+    },
+    "knee_ankle": {
+     "n": 2000,
+     "accuracy": 0.896,
+     "opponent": 50,
+     "opponent_rate": 0.025
+    }
+   },
+   "vs_vitpose_b": {
+    "acc_diff": [
+     0.029333333333333322,
+     0.05900000000000005
+    ],
+    "opp_rate_diff": [
+     -0.029666666666666668,
+     -0.0036666666666666653
+    ]
+   },
+   "vs_rtmw": {
+    "acc_diff": [
+     0.06099166666666661,
+     0.09666666666666657
+    ],
+    "opp_rate_diff": [
+     -0.02033333333333333,
+     -0.001991666666666674
+    ]
+   },
+   "vs_vitpose_b_knee_ankle": {
+    "acc_diff": [
+     0.010499999999999954,
+     0.03949999999999998
+    ],
+    "opp_rate_diff": [
+     -0.0340125,
+     -0.004
+    ]
+   }
+  }
+ },
+ "training": {
+  "25": {
+   "pct": 25,
+   "crops": 3060,
+   "sequences": 51,
+   "steps": 288,
+   "sec": 92,
+   "lr": 5e-05,
+   "wd": 0.1,
+   "batch": 32,
+   "epochs": 3
+  },
+  "50": {
+   "pct": 50,
+   "crops": 6120,
+   "sequences": 51,
+   "steps": 576,
+   "sec": 185,
+   "lr": 5e-05,
+   "wd": 0.1,
+   "batch": 32,
+   "epochs": 3
+  },
+  "100": {
+   "pct": 100,
+   "crops": 12240,
+   "sequences": 51,
+   "steps": 1149,
+   "sec": 421,
+   "lr": 5e-05,
+   "wd": 0.1,
+   "batch": 32,
+   "epochs": 3
+  }
+ }
+}

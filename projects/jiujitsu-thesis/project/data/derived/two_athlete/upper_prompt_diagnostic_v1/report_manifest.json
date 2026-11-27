@@ -1,0 +1,273 @@
+{
+  "contract": {
+    "prior": {
+      "settings": {
+        "seed": 10031,
+        "steps": 80,
+        "checkpoints": [
+          20,
+          40,
+          80
+        ],
+        "trainable": "cond_preNet[0] Conv only and residual head adapter; all other parameters and BN frozen",
+        "cond_lr": 1e-05,
+        "head_lr": 0.0001,
+        "grad_clip": 1.0,
+        "common_start": "heatmap_focus_v1/mse/state_080.pt, official conditional preNet unchanged",
+        "schedule": "same expanded18 order; robust odd zero-based updates use jitter+partial upper miss",
+        "train_jitter_px": 8.0,
+        "stress_jitter_px": 12.0,
+        "minimum_upper_per_owner": 2,
+        "corruption": "upper 0..10 only; no lower coordinates, identity swaps, or invented missing athlete",
+        "independent_accuracy": null,
+        "automatic_deployment": false,
+        "reference": "https://arxiv.org/html/2306.07879#S3",
+        "paper_scope": "B.5 jitter/miss motivation, NOT empirical error-distribution or full paper reproduction"
+      },
+      "prior_contract": {
+        "settings": {
+          "seed": 10031,
+          "steps": 80,
+          "checkpoint_steps": [
+            20,
+            40,
+            80
+          ],
+          "arms": [
+            "mse",
+            "weighted_mse",
+            "weighted_awing"
+          ],
+          "alpha": 2.1,
+          "omega": 14.0,
+          "epsilon": 1.0,
+          "theta": 0.5,
+          "foreground_dilation": 3,
+          "foreground_threshold": 0.2,
+          "foreground_extra_weight": 10.0,
+          "weighted_reduction": "sum(mask*weight*loss)/sum(mask*weight)",
+          "awing_scale": "divide by omega=14, explicitly NOT the original full loss scale",
+          "anchor_weight": 0.1,
+          "ownership_weight": 0.1,
+          "grad_clip": 1.0,
+          "initial_checkpoint": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+          "scope": "last stage4 module Conv and residual head; BN frozen",
+          "input_order": "same expanded18 80-step order in every arm",
+          "ground_truth": false,
+          "automatic_deployment": false,
+          "paper": "https://arxiv.org/html/1904.07399v3",
+          "implementation": "Equation 3 loss and Equations 4/5 weighting, partial-mask and normalized-reduction adaptation; NOT full paper reproduction"
+        },
+        "prior_contract": {
+          "settings": {
+            "seed": 10031,
+            "steps": 80,
+            "checkpoint_steps": [
+              20,
+              40,
+              80
+            ],
+            "common_start": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+            "optimizer": "fresh AdamW in BOTH arms; previous optimizer state not reused",
+            "new_data_budget": "expanded18 replaces every fourth old input (step%4==2) with a new-frame input; 20/80 updates",
+            "head_lr": 0.0001,
+            "module_lr": 1e-05,
+            "independent_accuracy": null,
+            "automatic_deployment": false
+          },
+          "base_contract": {
+            "settings": {
+              "seed": 10031,
+              "steps": 80,
+              "checkpoint_steps": [
+                20,
+                40,
+                80
+              ],
+              "head_lr": 0.0001,
+              "module_lr": 1e-05,
+              "grad_clip": 1.0,
+              "scope": "all Conv2d parameters in stage4[-1]; previous stages and all BN frozen",
+              "angles_deg": [
+                -25.0,
+                25.0,
+                -90.0,
+                90.0
+              ],
+              "augmentation": "expanded RGB rotation plus procedural rectangular occlusion",
+              "augmented_arm_schedule": "same base input order; odd zero-based steps use augmented RGB",
+              "hidden_labels": "dropped; no hidden-point target or teacher anchor in occluder region",
+              "independent_accuracy": null,
+              "automatic_deployment": false
+            },
+            "base_contract": {
+              "settings": {
+                "seed": 10031,
+                "steps": 80,
+                "checkpoint_every": 20,
+                "head_lr": 0.0001,
+                "feature_lr": 1e-05,
+                "grad_clip": 1.0,
+                "feature_scope": "stage4[-1].branches[0] convolution weights only",
+                "batch_norm": "all statistics and affine parameters frozen",
+                "external_indices": [
+                  2,
+                  11,
+                  20,
+                  23,
+                  32,
+                  41
+                ],
+                "independent_accuracy": null,
+                "automatic_deployment": false
+              },
+              "code": {
+                "contact_feature_v2.py": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+                "hard_contact_acquire.py": "b68b8a9a1fa1a20f87618bce49427cf5ea53e2c154c736cd0c7398a3f606438c",
+                "contact_feature_labels_v1.json": "6037e1216e7aa9f57e869abc5a4c7cc229cd7f45b019174b4795629211fbf69a",
+                "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+                "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+                "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+                "buctd_core.py": "4ea3c9303390b83f089f4d3358416a9981d5e0976b8e9a1311e0ff7e59bcef8b",
+                "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+                "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+                "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+                "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+                "two_only_refine.py": "fc688214b44dcd52b494c0defc18aa63453c456d5d305f8372149987d3c0e6f5",
+                "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19"
+              },
+              "intake_sha256": "d626436b6767f1a1435335858adf926527810bac4cc1db0660f8155e20e4348f",
+              "previous_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+              "domain_pairs_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+              "packet_sha256": "af81917a7d5e6f598daad1970d8bee909819a91117e2f7303d4ae84d645e5921",
+              "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+              "official_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+              "vendor": {
+                "lib/models/pose_hrnet.py": "7fc6760014096970f63ea29bc5d83ddede975e851711a1599e2f3c1b6f77fbdc",
+                "lib/config/default.py": "64f9c450f4dd70784c0c6f9ee56ff24513bb8a236b603e0e8a31d83efb7253d1",
+                "lib/dataset/JointsDataset.py": "25d8cb1192167094c7eca81a910ca9437088e38d1a9a22367386ecf9bc496b2c",
+                "lib/utils/transforms.py": "8905da86a267e9ddd358c72d96797c9ecfa4acf3bf449aadaeedf15e14acc645",
+                "lib/core/inference.py": "d8e21ef46916ac8e20db900ba063121846e2473a4c605123571b49ec60959519",
+                "experiments/coco/hrnet/w48_384x288_adam_lr1e-3.yaml": "75f2ce37f43289fe4056dab4d58a053ddc280a50748f43534310f81e557d940c"
+              },
+              "independent_ground_truth": false,
+              "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+              "external_role": "previously used gym development; NOT blind evaluation"
+            },
+            "old_cache_sha256": "14881b2684703299b5c78cec28957de7211e7ee9f7cc9efce52e8e49c0d9baa5",
+            "old_prepared_sha256": "a632fea10ccb9f6d02f72aa4d5939f2c9d19e312cc82bf7279e1f7fd9b103b7e",
+            "new_code_sha256": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1",
+            "sources_sha256": "5d36f03e494b129b63b5c5267cf8ccc444098d308c7390bf437374da0026c70d",
+            "packages": {
+              "torch": "2.11.0+cu128",
+              "numpy": "2.4.6",
+              "opencv-python": "5.0.0.93"
+            },
+            "weak_origin": "AI approximate visible regions, not human ground truth",
+            "local_only": true,
+            "independent_accuracy": null
+          },
+          "common_checkpoint_sha256": "22d86b43d63479531b893a0fdb90abf6818c84a4ca0dcc275bb3b1b3b1a9d06a",
+          "intake_sha256": "b3c0451ef20f7d7d5b565860276aa98922293b348436b58338880466d0dbda75",
+          "labels_sha256": "74337254c01eace729eec1ecfcc263b3d38fd906218ae06c53e3859e34234262",
+          "training_code_sha256": "479e34dd6d6ad28b49aaf4e804d15cd0d2bee617bf71a1c7e4a53271185642aa",
+          "acquire_code_sha256": "3b4ce2c97655fa232e2a9b6e43e4b71bc52df8ff41d6bf87626584f75b06a9ff",
+          "packages": {
+            "torch": "2.11.0+cu128",
+            "numpy": "2.4.6",
+            "opencv-python": "5.0.0.93"
+          },
+          "new_independent_athlete_groups": 0,
+          "independent_accuracy": null
+        },
+        "code": {
+          "heatmap_focus_v1.py": "e29f5ef930319456591904ecf34ed4840076b6157b4ced5a39cd49c7dcccc5dc",
+          "open_guard_training_v1.py": "479e34dd6d6ad28b49aaf4e804d15cd0d2bee617bf71a1c7e4a53271185642aa",
+          "rotation_occlusion_v1.py": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1",
+          "demo_acquire_v1.py": "e6e405dc6574eb27a85318dc82ba9a47b8f161bae5abbe2eb8e95074a512a1fe",
+          "demo_upper_probe_v1.py": "513fbc49e45e1109bc10e403dc325825b140254ca4491696a387d87cd67b945f",
+          "rotation_occlusion_review_v1.py": "63f4a59cc229b74eeafbb0dc40c12b0fda9edaf291c05e9c9556722802257b2e"
+        },
+        "prepared_sha256": "bc17c6bc26f4e910e2047446f897ed67f515b7e30af61b2e024023270aa2ce87",
+        "demo_intake_sha256": "5562b52fe8cb425566b7351fcfaf5c09707c02e8b36b8bdba52007e1b1884527",
+        "demo_upper_sha256": "7f142463e6fc13bf51a5350deeba23890ce64e6c47dd3fdb882122f359c5f4b1",
+        "packages": {
+          "torch": "2.11.0+cu128",
+          "numpy": "2.4.6",
+          "opencv-python": "5.0.0.93"
+        }
+      },
+      "common_checkpoint_sha256": "3aba537c1d89bc82343908748f34e0e274ba9171097f79132232485e25256fa0",
+      "code_sha256": "599513152809c58526834fd61de2b4d5d47b63c1a2155edd702466f7f11d5397",
+      "packages": {
+        "torch": "2.11.0+cu128",
+        "numpy": "2.4.6",
+        "opencv-python": "5.0.0.93"
+      }
+    },
+    "input_manifest_sha256": "8b17e8b0ba6d86f713d5305e3f3feb359415e312ca0ef4c7ee746bcd5c97188d",
+    "robust_checkpoint_sha256": "a68d2b5149575f885313bbf930d43330cca0989b7eb3fd418ae5bf91e6a424d6",
+    "settings": {
+      "core_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimum_core_per_owner": 2,
+      "fusion": "0.5 full + 0.5 head_shoulders, fixed before evaluation",
+      "zero": "negative control, no person-specific condition, NOT a detection mode",
+      "optimizer_updates": 0,
+      "new_labels": 0,
+      "independent_accuracy": null,
+      "operating_pipeline_changed": false,
+      "reference": "https://arxiv.org/abs/2306.07879"
+    },
+    "code_sha256": "396fb4c47614706d6a18abc6c76f5e709a71dd87674c0ff56542ae908ca63d3e",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.4.6",
+      "opencv-python": "5.0.0.93"
+    }
+  },
+  "files": {
+    "summary.json": "0cdc0ead32d7135af8fcf00eac17ebe0e640515dd0c8227571730e0a47666441",
+    "preregistration.json": "767bd9fcb54d102f2f8eaf553bd929521a34405410efc5e0a44820827f25b0c2",
+    "evidence_maps.pt": "cebcf72601685eb665eaa9b7b9e261b7127413617d7313909925232bb440d52c",
+    "common_start_demo_000300.json": "0341006c72bb7f6a62b8ba91db7277eb7942347e2e35cf3ba52764374a4da3f3",
+    "common_start_demo_001379.json": "f72f4c3a82291c1992a3adaf92c080c34c46d6581f5c395e08f3c755f986b1e5",
+    "common_start_old_002.json": "a97a8589d110c7399bc9b6a9e388d0bcffdaff43eface56bf9cb8ddf3aedb4ac",
+    "common_start_old_011.json": "ed06ef0b3a0b5b949b9a5db27f9ca33fb6b6fc1464667f44b7595070cb97cb87",
+    "common_start_old_020.json": "77fcb61d051a8ac1d8af913fddeac672d5d6c85446a65681a541698c140b0873",
+    "common_start_old_023.json": "eb2e044c18bff7e78553aebf854578eac6756d43bc8461b665a4812315ebec33",
+    "common_start_old_032.json": "564edcf0ca4c3e074737072e8602f734cd3d17d8032a23cf9a7cc12dc46f3c51",
+    "common_start_old_041.json": "8d90f4df1722b484305ee9f789a4da0754c73ccedf3d79891a8ea65e40da934a",
+    "fusion_robust_demo_000300.json": "00e35870eb6b5d4a64b439896fcb30bb845cfb38375a605e9f400465e7e85676",
+    "fusion_robust_demo_001379.json": "8b76dc7ee2893dbc6d2a74503e7837495f4c0337bc7cc186aa8fa883ec50913c",
+    "fusion_robust_old_002.json": "be85312ab284040cd5e56f3f52d8125387520ec8c3275d062fe29a9dbd4bf300",
+    "fusion_robust_old_011.json": "dce64a1603bcae111258a4bf6c593e259a41151baea6f1ad71a372b90244cfba",
+    "fusion_robust_old_020.json": "b68d53cd91c68240e5c1f85c994187826abc5ef445bbcbd7635dec937c1bc95a",
+    "fusion_robust_old_023.json": "5afe2e3e4767b2f2901d506bcce7980de32ba2ff4e8d10bd97fefc410b9dd49b",
+    "fusion_robust_old_032.json": "7e488c55d5bd3b1b9c61c82b4cf923cc16660dc06bec8484afe06b23853f956b",
+    "fusion_robust_old_041.json": "cf69c64975b168de34906a8c5ea8e0350f373dffaf6d9e02453c94f39cde8ef8",
+    "common_start_demo_000300.jpg": "a9a9417d666ae9163b2e78224603cc9c1b2b3b6dd3fecb233620da8ef99de962",
+    "common_start_demo_001379.jpg": "128f0a186c657e57019c8c549f5a606b29723a445143ff58e49d6e81304bf9d3",
+    "common_start_old_002.jpg": "793f67beaaa17243b96b7ebc131bcd2d9878d87d4715a2c72aa5159e19bc26c5",
+    "common_start_old_011.jpg": "7fd5b9c788fe6e5bb2d14b9b6d11d5f6808b03592d8dd13e9eabea00964e9ef5",
+    "common_start_old_020.jpg": "e21f35817d33ce3c3727e3d2ae3375eaf47bd63ba650d79343c7c5b41a4356ed",
+    "common_start_old_023.jpg": "ae0c53e1d5c678c50411012e150da828e63183113614129103b946603f76f4f7",
+    "common_start_old_032.jpg": "bd81a7dab11d6e28712fd9ef510cd617332500a9c4b05edb61398e0dc619d6dc",
+    "common_start_old_041.jpg": "975d2fa163da182f5d87b0b018f13d50ff243e72ea6fc4d856b4d7b449838923",
+    "fusion_robust_demo_000300.jpg": "57d6089b8c6b9fa906be65126bf8427fda03be1c8b7061cfaa1684eee2e08c91",
+    "fusion_robust_demo_001379.jpg": "93fdc04e2d4a7f10c637b60bf08960d1b4219fe46ffbc4ef98347c1df89eea43",
+    "fusion_robust_old_002.jpg": "b72db66179e827859a8fd628281c9d0313b31f139a2740a01f865594b57d371d",
+    "fusion_robust_old_011.jpg": "7be19f761d73ba7de3e4db7e3c17aea29d5ce249debcc3767b283479f82384af",
+    "fusion_robust_old_020.jpg": "72da83d271d4cd9476d42eb62da7f03b51d433a8cd1f583af50f65ec5ec2c549",
+    "fusion_robust_old_023.jpg": "ae0c53e1d5c678c50411012e150da828e63183113614129103b946603f76f4f7",
+    "fusion_robust_old_032.jpg": "967f1f796ef7e77f2e3afa312e73471b4426a40df245adac22346e01df30a264",
+    "fusion_robust_old_041.jpg": "6d8f02f765b54c7882315be29c52a18b79a06eb0d65cfbb0fc4832f4861edfd2"
+  }
+}

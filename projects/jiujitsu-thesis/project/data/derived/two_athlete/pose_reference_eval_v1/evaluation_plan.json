@@ -1,0 +1,1320 @@
+{
+  "dataset_kind": "locked_pose_reference_evaluation",
+  "dataset_role": "development_only",
+  "identity_policy": "fixed_input_target_A_B_no_rematching",
+  "initial_review_revisions": {
+    "1": "8cedcac0629dea33b163123248b3d0cfaab56f45541d5a25f9877d96aa2ed9b9",
+    "2": "1c37e2be19bb82d08cc8a6558132f692be50abec0d7fa7f3d2209073798927e3"
+  },
+  "landmarks": [
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle"
+  ],
+  "manifest_sha256": "708027c7791cf2a65e5fb820ee5c2314bac382010b968449b2a92468a5d5e1c8",
+  "models": [
+    {
+      "checkpoint_sha256": "bd0e3174daacaa6398eed16d50cd80349d404bd3f901e7e723d80bea17e936f7",
+      "condition": null,
+      "format": "topdown",
+      "input_box_sha256": "181c2fc84437ad9c0f28dd6b2818cefdd1b4771deb2f17b4d57c3a4911ecbd57",
+      "method_id": "rtmpose_wholebody",
+      "model_sha256": "370c6d5777f4b496f718468ef718fe7d4d0f9acbeb7bc6757e0ba80dd692b2d1",
+      "record_sha256": {
+        "120": "659b9935e6be762e4aa826ebe918c613aa0d5bdc77864d86008bfcc38d6eee64",
+        "180": "ba47d1b2b2ccd9c1f4dca57184c2c30272d71f0f4b48482efd28b25e74cbe832",
+        "30": "f8b7e04319f5566438bca1d4ce06db037fc1c6903048908557e39a666a5185c2"
+      },
+      "records": [
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.9220772981643677,
+              "xy": [
+                397.63671875,
+                407.5065104166667
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.9207466840744019,
+              "xy": [
+                463.42447916666674,
+                90.80729166666669
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.9460711479187012,
+              "xy": [
+                480.25390625,
+                305.00000000000006
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.9132184982299805,
+              "xy": [
+                619.4791666666666,
+                554.3815104166667
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.7819485664367676,
+              "xy": [
+                550.6315104166667,
+                109.16666666666669
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.8894570469856262,
+              "xy": [
+                627.12890625,
+                340.1888020833333
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.7157547473907471,
+              "xy": [
+                752.1744791666667,
+                542.265625
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.878614068031311,
+              "xy": [
+                916.4322916666667,
+                498.8411458333333
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.9193671941757202,
+              "xy": [
+                918.3203125,
+                481.8489583333333
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.9047156572341919,
+              "xy": [
+                684.2057291666667,
+                527.1614583333333
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.9042172431945801,
+              "xy": [
+                848.4635416666665,
+                468.63281249999994
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.9238349795341492,
+              "xy": [
+                761.6145833333333,
+                393.1119791666667
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.38516512513160706,
+              "xy": [
+                754.4401041666667,
+                466.3802083333333
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.477664053440094,
+              "xy": [
+                720.5859375,
+                390.2083333333333
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.32900726795196533,
+              "xy": [
+                737.5130208333333,
+                460.0325520833333
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.327284038066864,
+              "xy": [
+                623.2552083333334,
+                458.97460937499994
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.3808474540710449,
+              "xy": [
+                658.1673177083334,
+                387.0345052083333
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.2567775249481201,
+              "xy": [
+                659.2252604166666,
+                453.6848958333333
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.2700951099395752,
+              "xy": [
+                770.087890625,
+                459.521484375
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.45356786251068115,
+              "xy": [
+                734.6875,
+                448.53515625
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.22201326489448547,
+              "xy": [
+                706.611328125,
+                476.611328125
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.2352072298526764,
+              "xy": [
+                738.349609375,
+                455.859375
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.31108224391937256,
+              "xy": [
+                720.0390625,
+                443.65234375
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.20519095659255981,
+              "xy": [
+                712.71484375,
+                471.728515625
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.27995574474334717,
+              "xy": [
+                950.7845052083333,
+                516.4322916666667
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.3278651237487793,
+              "xy": [
+                985.6477864583333,
+                208.47330729166669
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.250928670167923,
+              "xy": [
+                1016.6373697916667,
+                355.67382812499994
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.5983080863952637,
+              "xy": [
+                662.1940104166667,
+                499.0006510416667
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.30236145853996277,
+              "xy": [
+                869.4368489583333,
+                183.29427083333331
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.4991210699081421,
+              "xy": [
+                784.2154947916665,
+                344.05273437499994
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.4124404788017273,
+              "xy": [
+                642.890625,
+                501.9140625
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.3917773365974426,
+              "xy": [
+                395.8203125,
+                415.9765625
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.3567918837070465,
+              "xy": [
+                640.7421875,
+                312.8515625
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.5934607982635498,
+              "xy": [
+                647.1875,
+                519.1015625
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.4770168662071228,
+              "xy": [
+                402.265625,
+                439.609375
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.4672534167766571,
+              "xy": [
+                642.890625,
+                297.8125
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "checkpoint_sha256": "580d88a05ba60bca5ded707f330fa69da597b3bb27f2722c53f011a36e469c9a",
+      "condition": "no_mask",
+      "format": "maskpose",
+      "input_box_sha256": "181c2fc84437ad9c0f28dd6b2818cefdd1b4771deb2f17b4d57c3a4911ecbd57",
+      "method_id": "maskpose_no_mask",
+      "model_sha256": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+      "record_sha256": {
+        "120": "979da9a6f0df5a416c03c38373be4667a9f132830f0dcb72cb1b98d6ab060aad",
+        "180": "ba3d2f269c615d14e48aa00209e9e58faf7e54246ff1e7aa71a14928faea83b7",
+        "30": "27b18f5a0305067932cc55a4d0ab27dc286af524810b64cc0b2884a5f46baa25"
+      },
+      "records": [
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.930655837059021,
+              "xy": [
+                416.99065685272217,
+                374.0468664250026
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.7497953176498413,
+              "xy": [
+                473.5654067993164,
+                93.03204425957449
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.8916618824005127,
+              "xy": [
+                490.0598955154419,
+                311.35728062663804
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.8820420503616333,
+              "xy": [
+                619.7600555419922,
+                552.4013844574173
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.7512563467025757,
+              "xy": [
+                553.8789939880371,
+                102.62076822761907
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.9124910831451416,
+              "xy": [
+                628.5561990737915,
+                340.67108384587823
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.919241189956665,
+              "xy": [
+                755.2093349619115,
+                549.3582908379778
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.6828017234802246,
+              "xy": [
+                923.6483478546143,
+                514.9331662023906
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.8994979858398438,
+              "xy": [
+                917.6164237489093,
+                482.49129464350904
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.9487038850784302,
+              "xy": [
+                680.3919245334382,
+                528.6269951742808
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.7732701897621155,
+              "xy": [
+                844.3633887108335,
+                484.1029255561797
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.9705386161804199,
+              "xy": [
+                753.3656872079728,
+                389.9177786347823
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.24740010499954224,
+              "xy": [
+                689.012849888903,
+                416.5038020004563
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.4857555627822876,
+              "xy": [
+                708.0732777270865,
+                346.4291654219519
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.2575662136077881,
+              "xy": [
+                699.3450360602521,
+                368.9898535615232
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.2807421386241913,
+              "xy": [
+                639.2375665015362,
+                401.1793097524519
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.4508650302886963,
+              "xy": [
+                655.6515164070942,
+                346.33004888596884
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.3415239453315735,
+              "xy": [
+                646.7136173045382,
+                353.84050436518964
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.0533207431435585,
+              "xy": [
+                802.3381757736206,
+                408.59803850688627
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.4784390926361084,
+              "xy": [
+                736.0814497318675,
+                460.8284344748845
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.0950242280960083,
+              "xy": [
+                787.9332676339657,
+                427.2170157659622
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.0771879255771637,
+              "xy": [
+                811.6560177092856,
+                400.28555582440094
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.5814734697341919,
+              "xy": [
+                753.292633320423,
+                393.37198469373914
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.08007429540157318,
+              "xy": [
+                708.4814048320688,
+                351.28198502555733
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.4799289107322693,
+              "xy": [
+                846.5274668247141,
+                469.6914626881296
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.5487483739852905,
+              "xy": [
+                805.2318734818316,
+                338.4111578764083
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.5404312610626221,
+              "xy": [
+                886.2110282005149,
+                357.75394809981515
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.5152397155761719,
+              "xy": [
+                803.9992993943233,
+                473.22181673055616
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.5804812908172607,
+              "xy": [
+                742.8709651054219,
+                350.8889304565761
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.6546834111213684,
+              "xy": [
+                853.4556215874691,
+                368.0590103579914
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.544399619102478,
+              "xy": [
+                638.2257149067332,
+                500.9783838665676
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.255234956741333,
+              "xy": [
+                434.3896436691284,
+                398.61069209991945
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.48032355308532715,
+              "xy": [
+                626.7498566241975,
+                312.2340931968083
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.31637105345726013,
+              "xy": [
+                628.4591808724911,
+                500.22473895360554
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.3849402368068695,
+              "xy": [
+                383.32842380442514,
+                429.2489720904638
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.44796115159988403,
+              "xy": [
+                624.1192951608211,
+                320.0313041323708
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "checkpoint_sha256": "580d88a05ba60bca5ded707f330fa69da597b3bb27f2722c53f011a36e469c9a",
+      "condition": "sam2_unverified",
+      "format": "maskpose",
+      "input_box_sha256": "181c2fc84437ad9c0f28dd6b2818cefdd1b4771deb2f17b4d57c3a4911ecbd57",
+      "method_id": "maskpose_sam2",
+      "model_sha256": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+      "record_sha256": {
+        "120": "979da9a6f0df5a416c03c38373be4667a9f132830f0dcb72cb1b98d6ab060aad",
+        "180": "ba3d2f269c615d14e48aa00209e9e58faf7e54246ff1e7aa71a14928faea83b7",
+        "30": "27b18f5a0305067932cc55a4d0ab27dc286af524810b64cc0b2884a5f46baa25"
+      },
+      "records": [
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.9330796003341675,
+              "xy": [
+                413.5466170310974,
+                376.62002094891955
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.7605465650558472,
+              "xy": [
+                473.0245542526245,
+                96.53018261663732
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.9153399467468262,
+              "xy": [
+                489.21472549438477,
+                312.9618855583267
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.9006144404411316,
+              "xy": [
+                620.0208854675293,
+                551.3262564649082
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.759405255317688,
+              "xy": [
+                553.3568572998047,
+                106.12067340506934
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.9246058464050293,
+              "xy": [
+                628.5949182510376,
+                341.0712627346945
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.9127322435379028,
+              "xy": [
+                754.4891317854535,
+                548.8220170520444
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.7071366310119629,
+              "xy": [
+                922.6819572042912,
+                514.9547061230654
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.8956621885299683,
+              "xy": [
+                915.5353562375333,
+                481.1332260579137
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.9572813510894775,
+              "xy": [
+                679.443819573585,
+                532.5160629715705
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.790228009223938,
+              "xy": [
+                842.3631430686787,
+                484.6069479934937
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.9909276366233826,
+              "xy": [
+                754.1876459121704,
+                388.7925226428945
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.41537612676620483,
+              "xy": [
+                682.8921617852881,
+                422.368273575539
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.48107612133026123,
+              "xy": [
+                690.401630503066,
+                364.3348529926974
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.3213224411010742,
+              "xy": [
+                691.8460197144366,
+                371.3981033203206
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.3632204532623291,
+              "xy": [
+                626.0237899739692,
+                409.0402809232843
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.5065463781356812,
+              "xy": [
+                632.7037459231437,
+                364.81990741051754
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.3439570367336273,
+              "xy": [
+                621.0550225034673,
+                353.6399098138754
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.2586313486099243,
+              "xy": [
+                788.8424413762193,
+                418.8970399281336
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.4373666048049927,
+              "xy": [
+                731.5921166602602,
+                459.03427790081696
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.3582513928413391,
+              "xy": [
+                797.2519846165433,
+                417.68856048583984
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.16746504604816437,
+              "xy": [
+                801.9743084400259,
+                394.58799513559484
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.5453518033027649,
+              "xy": [
+                750.526952439166,
+                391.91091401236395
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.17179985344409943,
+              "xy": [
+                700.2326419505666,
+                322.1652674296546
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.4259985387325287,
+              "xy": [
+                1077.0162254698732,
+                547.2015704003807
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.28671324253082275,
+              "xy": [
+                1044.1988536144825,
+                149.24791419857536
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.3637484908103943,
+              "xy": [
+                1050.88977174556,
+                357.3751769105845
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.46580374240875244,
+              "xy": [
+                659.6384849446886,
+                492.9331102495097
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.28143197298049927,
+              "xy": [
+                890.302092420294,
+                187.72114139384894
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.457624614238739,
+              "xy": [
+                776.9770811973735,
+                323.9303053816011
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.4918785095214844,
+              "xy": [
+                362.68195974065907,
+                477.9891168503534
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.5123799443244934,
+              "xy": [
+                393.4204342010173,
+                408.9007592579675
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.6760697364807129,
+              "xy": [
+                629.3094403693017,
+                303.2164304218595
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.6727739572525024,
+              "xy": [
+                643.2412616242755,
+                509.6394723559183
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.7374411821365356,
+              "xy": [
+                397.29866342341643,
+                445.75129796588226
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.6307927370071411,
+              "xy": [
+                630.2229771715529,
+                315.92592088003005
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        }
+      ]
+    },
+    {
+      "checkpoint_sha256": "580d88a05ba60bca5ded707f330fa69da597b3bb27f2722c53f011a36e469c9a",
+      "condition": "developer_coarse",
+      "format": "maskpose",
+      "input_box_sha256": "181c2fc84437ad9c0f28dd6b2818cefdd1b4771deb2f17b4d57c3a4911ecbd57",
+      "method_id": "maskpose_developer_coarse",
+      "model_sha256": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+      "record_sha256": {
+        "120": "979da9a6f0df5a416c03c38373be4667a9f132830f0dcb72cb1b98d6ab060aad",
+        "180": "ba3d2f269c615d14e48aa00209e9e58faf7e54246ff1e7aa71a14928faea83b7",
+        "30": "27b18f5a0305067932cc55a4d0ab27dc286af524810b64cc0b2884a5f46baa25"
+      },
+      "records": [
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.9250614643096924,
+              "xy": [
+                415.21634578704834,
+                375.7466187848015
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.7593994736671448,
+              "xy": [
+                474.2091131210327,
+                95.43853663218425
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.90462327003479,
+              "xy": [
+                487.9591178894043,
+                312.1889431413358
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.8924151659011841,
+              "xy": [
+                620.200343132019,
+                551.6251218410408
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.7606955766677856,
+              "xy": [
+                552.8465938568115,
+                105.58616873539154
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.9335139989852905,
+              "xy": [
+                628.3254098892212,
+                340.1509034649787
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.9188030958175659,
+              "xy": [
+                754.2944472901365,
+                546.9817586117756
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.7069543600082397,
+              "xy": [
+                922.5468519900708,
+                517.6740040434856
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.9043015241622925,
+              "xy": [
+                917.6787686855234,
+                480.4975642684316
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.9537327289581299,
+              "xy": [
+                681.5808768982583,
+                528.7913541342132
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.7925335168838501,
+              "xy": [
+                842.4682379783467,
+                485.326018443198
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.9885231852531433,
+              "xy": [
+                754.9470243048161,
+                383.9726141975261
+              ]
+            }
+          },
+          "source_frame_index": 30,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.3215528130531311,
+              "xy": [
+                691.6124570116083,
+                432.7152593320435
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.48836755752563477,
+              "xy": [
+                696.4912087866601,
+                373.0135191862272
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.2978745698928833,
+              "xy": [
+                803.4098734754198,
+                414.8448627582263
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.3624080419540405,
+              "xy": [
+                628.6905131948755,
+                418.9233015844827
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.48280781507492065,
+              "xy": [
+                637.2142741527963,
+                369.36119618905445
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.26824718713760376,
+              "xy": [
+                626.5688300640026,
+                369.068667934775
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.2268965095281601,
+              "xy": [
+                778.5444327618213,
+                422.25605495392324
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.5506287813186646,
+              "xy": [
+                733.8305627538803,
+                460.7343537466867
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.21285778284072876,
+              "xy": [
+                640.4979639357709,
+                434.02708295791876
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.172920823097229,
+              "xy": [
+                785.6081158049562,
+                378.44533541845897
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.6481436491012573,
+              "xy": [
+                748.42170370386,
+                386.24678869096056
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.2521037459373474,
+              "xy": [
+                699.5548039801577,
+                329.9034262460375
+              ]
+            }
+          },
+          "source_frame_index": 120,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "A",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.5408109426498413,
+              "xy": [
+                1062.2355381985928,
+                545.2399223374484
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.5651054382324219,
+              "xy": [
+                1041.4982194088875,
+                142.1188135353242
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.4959181547164917,
+              "xy": [
+                1048.5407668986218,
+                346.52249365593013
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.7384678721427917,
+              "xy": [
+                665.6215263934846,
+                484.773917678958
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.3516184985637665,
+              "xy": [
+                931.5880574571324,
+                93.84377096471235
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.7202458381652832,
+              "xy": [
+                779.1401299517206,
+                323.4361855153711
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        },
+        {
+          "height": 720,
+          "local_athlete_id": "B",
+          "points": {
+            "left_ankle": {
+              "raw_model_score": 0.7132396697998047,
+              "xy": [
+                357.0250858144557,
+                483.0274478972906
+              ]
+            },
+            "left_hip": {
+              "raw_model_score": 0.5056260824203491,
+              "xy": [
+                389.3592699537886,
+                412.25982423812627
+              ]
+            },
+            "left_knee": {
+              "raw_model_score": 0.5819467902183533,
+              "xy": [
+                631.8391933846981,
+                299.34956262982075
+              ]
+            },
+            "right_ankle": {
+              "raw_model_score": 0.7975891828536987,
+              "xy": [
+                641.9491658312209,
+                505.9714895581442
+              ]
+            },
+            "right_hip": {
+              "raw_model_score": 0.7395824193954468,
+              "xy": [
+                398.7630810636156,
+                444.26052638462613
+              ]
+            },
+            "right_knee": {
+              "raw_model_score": 0.7629582285881042,
+              "xy": [
+                635.3722432319155,
+                311.35942549932577
+              ]
+            }
+          },
+          "source_frame_index": 180,
+          "width": 1280
+        }
+      ]
+    }
+  ],
+  "reference_policy": "separate_complete_reviewers_not_adjudicated_ground_truth",
+  "schema_version": 1,
+  "score_policy": "raw_coordinates_no_confidence_threshold",
+  "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+  "spec": {
+    "frames": [
+      30,
+      120,
+      180
+    ],
+    "methods": [
+      {
+        "format": "topdown",
+        "method_id": "rtmpose_wholebody",
+        "run_dir": "data/derived/two_athlete/topdown_pose_v1"
+      },
+      {
+        "condition": "no_mask",
+        "format": "maskpose",
+        "method_id": "maskpose_no_mask",
+        "run_dir": "data/derived/two_athlete/maskpose_v1"
+      },
+      {
+        "condition": "sam2_unverified",
+        "format": "maskpose",
+        "method_id": "maskpose_sam2",
+        "run_dir": "data/derived/two_athlete/maskpose_v1"
+      },
+      {
+        "condition": "developer_coarse",
+        "format": "maskpose",
+        "method_id": "maskpose_developer_coarse",
+        "run_dir": "data/derived/two_athlete/maskpose_v1"
+      }
+    ],
+    "packet_dir": "data/derived/two_athlete/pose_reacquisition_v1/raw_review",
+    "radius_px": 20,
+    "schema_version": 1,
+    "store_dir": "data/annotations/landmark_review_v1"
+  }
+}

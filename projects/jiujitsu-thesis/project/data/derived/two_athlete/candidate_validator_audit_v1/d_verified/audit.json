@@ -1,0 +1,60 @@
+{
+  "sample_features_and_metadata_rebuilt_exact": true,
+  "source_frames": 14,
+  "AI_distinct_locations": 91,
+  "classes": [
+    104,
+    112,
+    148
+  ],
+  "feature_samples": 364,
+  "arms": {
+    "linear": {
+      "main_updates": 100,
+      "resume_parameter_delta": 0.0,
+      "optimizer_delta": 0.0,
+      "trainable_parameters": 147,
+      "history_reproduced": true
+    },
+    "mlp": {
+      "main_updates": 100,
+      "resume_parameter_delta": 0.0,
+      "optimizer_delta": 0.0,
+      "trainable_parameters": 1667,
+      "history_reproduced": true
+    }
+  },
+  "disposable_resume_optimizer_updates": 40,
+  "summary_sha256": "b0724e405be0b9a38085146ce3beae5e2786eecd259a30eb7c5e45186487658a",
+  "all_38_candidate_reports_reproduced": true,
+  "previous_six_raw_candidate_lists_unchanged": 6,
+  "cached_head_pair_forwards_this_audit": 76,
+  "new_full_backbone_forwards": 0,
+  "display_margin": 0.5,
+  "development_reasons": {
+    "linear": {
+      "feature_class_consistent_not_verified": 223,
+      "incomplete_feature_patch": 28,
+      "nonjoint_feature": 31,
+      "joint_kind_disagreement": 14,
+      "insufficient_logit_margin": 6
+    },
+    "mlp": {
+      "feature_class_consistent_not_verified": 216,
+      "incomplete_feature_patch": 28,
+      "nonjoint_feature": 35,
+      "joint_kind_disagreement": 20,
+      "insufficient_logit_margin": 3
+    }
+  },
+  "development_frames_with_no_retained_candidates": {
+    "linear": [],
+    "mlp": []
+  },
+  "protected_originals_unchanged": true,
+  "independent_accuracy": null,
+  "identity_verified": false,
+  "clinical_angles": null,
+  "risk_warning": null,
+  "default_pipeline_changed": false
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+  "annotation_type": "assistant visual development boxes, not human expert ground truth",
+  "not_ground_truth": true,
+  "selection": "Frame 30 relatively separated, 120 rolling overlap, 180 unfolded; selected after development inspection",
+  "frames": [
+    {"source_frame_index": 30, "athletes": [
+      {"target_athlete_id": "A", "box_xyxy": [360, 0, 830, 610]},
+      {"target_athlete_id": "B", "box_xyxy": [600, 200, 1180, 590]}
+    ]},
+    {"source_frame_index": 120, "athletes": [
+      {"target_athlete_id": "A", "box_xyxy": [520, 175, 845, 470]},
+      {"target_athlete_id": "B", "box_xyxy": [430, 270, 805, 505]}
+    ]},
+    {"source_frame_index": 180, "athletes": [
+      {"target_athlete_id": "A", "box_xyxy": [570, 5, 1165, 625]},
+      {"target_athlete_id": "B", "box_xyxy": [300, 20, 960, 610]}
+    ]}
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "contract": {
+    "plan_sha256": "20e406f433ee08801727a62385fd9279ec5e3093b4d1150642de3505e6516a66",
+    "samples_sha256": "5f7991ab748e4cd20822d0968b9f2993ea328bc6e7605eef13fd2ef66f5e1afc",
+    "fold": {
+      "held_out_source": "battlebeetle_penco_session",
+      "test_frames": [
+        "case04_sample1",
+        "case04_sample2"
+      ],
+      "train_frames": [
+        "case03_sample1",
+        "case03_sample2"
+      ]
+    },
+    "arm": "upper_route",
+    "seed": 10033,
+    "train_points": [
+      {
+        "frame": "case03_sample1",
+        "reference_index": 0
+      },
+      {
+        "frame": "case03_sample1",
+        "reference_index": 1
+      },
+      {
+        "frame": "case03_sample1",
+        "reference_index": 2
+      },
+      {
+        "frame": "case03_sample2",
+        "reference_index": 0
+      },
+      {
+        "frame": "case03_sample2",
+        "reference_index": 1
+      }
+    ],
+    "settings": {
+      "seeds": [
+        10031,
+        10032,
+        10033
+      ],
+      "steps": 100,
+      "checkpoint_every": 20,
+      "lr": 0.01,
+      "weight_decay": 0.01,
+      "grad_clip": 1.0,
+      "minimum_train_points": 2,
+      "path_samples": 9,
+      "patch_offsets": [
+        -1,
+        0,
+        1
+      ],
+      "normalization": "training fold only",
+      "main_prediction": "mean of three fixed-seed logits, no best-seed selection",
+      "joint_classes": [
+        "knee",
+        "ankle"
+      ],
+      "nonjoint_class": false,
+      "shared_rgb_crop": true,
+      "fixed_feature_extractor": true,
+      "frozen_batchnorm": true,
+      "independent_test": false,
+      "production_alerts": 0,
+      "anatomical_side": "unknown",
+      "candidate_kind_changed": false
+    }
+  },
+  "step": 100,
+  "checkpoint": "state_100.pt",
+  "checkpoint_sha256": "144090ba28d8191ac98deafcd7be68df2e08cf0a368e34e70916b67452f7f07e",
+  "status": "complete",
+  "initial_fingerprint": "58f378e4abbd3567e756578425217c94c3df9c0962320cfbd193b33efeabbec3",
+  "final_fingerprint": "f4e71749184290fe7ba0269cd4711e61c809a317763a316d9b7214b7d0f52107",
+  "trainable_parameters": 434,
+  "held_out_labels_in_optimizer": false,
+  "train_points": 5,
+  "normalization_train_points": 5
+}

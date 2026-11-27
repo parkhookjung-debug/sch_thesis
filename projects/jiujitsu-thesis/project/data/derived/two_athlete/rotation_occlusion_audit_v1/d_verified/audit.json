@@ -1,0 +1,61 @@
+{
+  "accepted_RGB_inputs": 28,
+  "augmented_visible_regions": 76,
+  "dropped_augmented_regions": 32,
+  "covered_upper_prompts_removed": 16,
+  "regenerated_original_and_augmented_targets": true,
+  "lower_prompt_leakage": false,
+  "fresh_RGB_cache_max_delta": 0.0,
+  "additional_fresh_full_model_forwards": 9,
+  "main_optimizer_updates": 240,
+  "additional_disposable_resume_updates": 60,
+  "arms": {
+    "head_clean": {
+      "trainable_parameters": 13922,
+      "actual_main_updates": 80,
+      "module_changed": false,
+      "exact_resume_20_to_40": true,
+      "augmented_updates": 0,
+      "total_visible_regions_used": 310,
+      "frozen_BN_preserved": true
+    },
+    "module_clean": {
+      "trainable_parameters": 14146658,
+      "actual_main_updates": 80,
+      "module_changed": true,
+      "exact_resume_20_to_40": true,
+      "augmented_updates": 0,
+      "total_visible_regions_used": 310,
+      "frozen_BN_preserved": true
+    },
+    "module_augmented": {
+      "trainable_parameters": 14146658,
+      "actual_main_updates": 80,
+      "module_changed": true,
+      "exact_resume_20_to_40": true,
+      "augmented_updates": 40,
+      "total_visible_regions_used": 262,
+      "frozen_BN_preserved": true
+    }
+  },
+  "fresh_assembled_models": {
+    "head_clean": {
+      "actual_full_model_forwards": 2,
+      "max_map_delta": 0.0
+    },
+    "module_clean": {
+      "actual_full_model_forwards": 2,
+      "max_map_delta": 0.0
+    },
+    "module_augmented": {
+      "actual_full_model_forwards": 2,
+      "max_map_delta": 0.0
+    }
+  },
+  "original_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+  "protected_originals_unchanged": true,
+  "default_pipeline_changed": false,
+  "independent_accuracy": null,
+  "summary_sha256": "839459c9339f62f4e8d8f46b34891604006a767eb03c8855f26b7840074861e5",
+  "audit_code_sha256": "3ac509b9da1e5c5ca46f12cde6c1a850aa2f17133c20f0cb9313d099010818c1"
+}

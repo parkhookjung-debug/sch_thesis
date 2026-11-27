@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "created": "2026-10-03",
+  "purpose": "new participant-pair development comparison only; not training or independent GT",
+  "selection_before_model_outputs": true,
+  "fractions": [0.10, 0.25, 0.40, 0.55, 0.70, 0.85],
+  "sources": [
+    {
+      "video_id": "aX0xVlO-MjU",
+      "url": "https://www.youtube.com/watch?v=aX0xVlO-MjU",
+      "title": "ONE's First-Ever Grappling SUPER-FIGHT Garry Tonon vs. Shinya Aoki",
+      "channel": "ONE Championship",
+      "duration_s": 500,
+      "candidate_environment": "broadcast grappling; ring referee; camera cuts; different athlete pair",
+      "known_participants": ["Garry Tonon", "Shinya Aoki"],
+      "leakage_group": "tonon_aoki_one_2017_bout",
+      "source_family": "ONE Championship broadcast",
+      "known_duplicate_url": "https://www.youtube.com/watch?v=dhziGnwMcLk",
+      "primary_event_page": "https://www.onefc.com/videos/ones-first-ever-grappling-super-fight-garry-tonon-vs-shinya-aoki/",
+      "permission": "unverified; public access is not training or republication permission"
+    }
+  ],
+  "selection_limitations": [
+    "Different from prior project athlete pairs, but same ONE broadcast source family as an older development clip.",
+    "Known duplicate is the same match, not another independent sample.",
+    "Six fixed fractions do not establish technique, risk, or continuous shot labels.",
+    "Single camera per frame; no camera fusion or cross-cut tracking.",
+    "Unknown rights: no training or redistribution approval inferred."
+  ]
+}

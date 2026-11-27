@@ -1,0 +1,45 @@
+{
+  "provenance": {
+    "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+    "model_sha256": "370c6d5777f4b496f718468ef718fe7d4d0f9acbeb7bc6757e0ba80dd692b2d1",
+    "box_sha256": "181c2fc84437ad9c0f28dd6b2818cefdd1b4771deb2f17b4d57c3a4911ecbd57",
+    "manifest_sha256": "708027c7791cf2a65e5fb820ee5c2314bac382010b968449b2a92468a5d5e1c8",
+    "vendor_commit": "03a1693e59e4f7cd84582c0fb30459b3bf18ad42",
+    "planned_frames": [
+      30,
+      120,
+      180
+    ],
+    "model_input_wh": [
+      192,
+      256
+    ],
+    "pipeline_sha256": "212763bd04f0f883491f32db5fbaaf75ae50c756556650468b08868fb0e0d7f0",
+    "color_order": "BGR decoded image converted to RGB before library normalization; deployment to_rgb=true",
+    "backend": "onnxruntime",
+    "device": "cpu",
+    "display_score_only": 0.3,
+    "to_openpose": false,
+    "bbox_padding": 1.25,
+    "code_hashes": {
+      "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "opencv-python": "5.0.0.93",
+      "Pillow": "12.3.0",
+      "onnxruntime": "1.30.0",
+      "tqdm": "4.70.1"
+    }
+  },
+  "completed": {
+    "30": "f8b7e04319f5566438bca1d4ce06db037fc1c6903048908557e39a666a5185c2",
+    "120": "659b9935e6be762e4aa826ebe918c613aa0d5bdc77864d86008bfcc38d6eee64",
+    "180": "ba47d1b2b2ccd9c1f4dca57184c2c30272d71f0f4b48482efd28b25e74cbe832"
+  },
+  "status": "complete",
+  "artifacts": {
+    "summary.json": "3f186c3fd1436a7e8cb42065302edf3544038e5e4a66ce176e6f9bce4c5481a5"
+  }
+}

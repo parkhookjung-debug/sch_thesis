@@ -1,0 +1,84 @@
+{
+  "protocol_version": "0.2.0",
+  "status": "design_draft_pending_expert_pilot",
+  "phase": 1,
+  "next_phase_requires_user_instruction": true,
+  "input": {
+    "camera_count_per_continuous_segment": 1,
+    "modality": "rgb",
+    "multiple_videos_allowed": true,
+    "analysis_mode": "offline",
+    "timestamp_basis": "presentation_timestamp_seconds",
+    "frame_index_base": 0,
+    "interval_convention": "start_inclusive_end_exclusive"
+  },
+  "scope": {
+    "sport": "bjj",
+    "primary_technique": "heel_hook",
+    "pilot_domain_proposal": "adult_no_gi",
+    "primary_endpoint": "athlete_specific_lower_limb_tracking",
+    "secondary_endpoint": "expert_annotated_concern_segment_detection"
+  },
+  "labels": {
+    "phase": ["background", "entry", "entanglement", "heel_control", "rotational_action", "disengagement", "unknown"],
+    "concern": ["concern_absent", "concern_present", "indeterminate"],
+    "assessability": ["assessable", "unassessable"],
+    "visibility": ["visible", "partially_occluded", "fully_occluded", "out_of_frame", "ambiguous_owner"],
+    "target_side": ["left", "right", "unknown"],
+    "subtype": ["inside_heel_hook", "outside_heel_hook", "unspecified_heel_hook", "not_heel_hook", "uncertain"],
+    "events": ["tap_visible", "release_visible", "escape_visible", "referee_stop_visible"],
+    "concern_evidence": ["relative_motion_under_control", "abrupt_change_under_control", "continued_action_during_disengagement"],
+    "model_decision": ["concern_absent", "concern_present", "abstain"]
+  },
+  "keypoints": {
+    "sides": ["left", "right"],
+    "landmarks_per_side": ["hip", "knee", "ankle", "heel", "big_toe", "small_toe"],
+    "pixel_origin": "top_left",
+    "angle_coordinates": "x_right_y_up",
+    "missing_value": null,
+    "foot_vector": "heel_to_midpoint_big_toe_small_toe"
+  },
+  "pilot_defaults": {
+    "status": "proposed_not_validated_thresholds",
+    "clip_count_range": [20, 30],
+    "clip_duration_s_range": [10, 30],
+    "independent_bout_session_groups_target_min": 5,
+    "annotator_count_min": 2,
+    "dense_block_count_target_min": 10,
+    "dense_block_duration_s_range": [2, 3],
+    "window_s": 1.0,
+    "stride_s": 0.25,
+    "interpolation_max_gap_s": 0.1,
+    "min_confirmed_label_fraction": 0.8,
+    "positive_window_min_fraction_of_total_duration": 0.5,
+    "negative_window_max_positive_fraction": 0.0,
+    "review_triggers": {
+      "foot_localizable_fraction_below": 0.5,
+      "cohen_kappa_below": 0.6,
+      "positive_agreement_below": 0.7,
+      "indeterminate_duration_fraction_above": 0.3
+    }
+  },
+  "missingness_rules": {
+    "unassessable_requires_indeterminate": true,
+    "fully_occluded_gt_coordinates": null,
+    "unknown_owner_gt_coordinates": null,
+    "unknown_target_side_excluded_from_target_limb_training": true,
+    "different_identity_or_shot_interpolation_allowed": false,
+    "primary_derivatives_allow_interpolated_points": false,
+    "abstained_score": null
+  },
+  "evaluation": {
+    "split_before_windowing": true,
+    "group_constraints": ["duplicate_source", "bout", "session", "athlete_when_identifiable_and_feasible"],
+    "pilot_in_final_holdout": false,
+    "pck_gt_box_diagonal_thresholds": [0.05, 0.1],
+    "primary_classifier_metric": "average_precision",
+    "event_iou_thresholds": [0.3, 0.5],
+    "event_matching": "one_to_one_maximum_iou",
+    "report_prediction_coverage": true,
+    "report_abstention_inclusive_event_recall": true,
+    "test_manual_correction_in_automatic_result": false,
+    "baseline_classifier_excluded_inputs": ["tap_event", "release_event", "bout_outcome", "ground_truth_phase", "injury_status"]
+  }
+}

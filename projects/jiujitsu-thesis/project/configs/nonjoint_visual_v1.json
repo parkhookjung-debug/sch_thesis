@@ -1,0 +1,19 @@
+{
+  "reviewer": "AI_development_visual_observation_not_independent_GT",
+  "training_raw_frames_reviewed": 14,
+  "external_raw_frames_reviewed": 6,
+  "external_comparisons_reviewed": [2,11,20,23,32,41],
+  "nonjoint_patch_montage_reviewed": true,
+  "before_after_002_and_020_reviewed": true,
+  "observations": [
+    {"index":2,"note":"An ankle candidate at the supporting wrist visible in control is absent in nonjoint. Facial knee candidates and ownership ambiguity persist."},
+    {"index":11,"note":"Most candidates remain visually similar; facial knee and upper-limb distractors persist."},
+    {"index":20,"note":"Right athlete facial/upper-head lower-joint candidates disappear in nonjoint, but an ankle candidate appears at the supporting hand. Local suppression is not overall correctness."},
+    {"indices":[23,32,41],"note":"Inverted contact candidates remain visually very similar. Overlapping ownership, head/arm and occasional off-body candidates remain."}
+  ],
+  "new_automatic_GT": false,
+  "independent_accuracy": null,
+  "default_pipeline_changed": false,
+  "risk_warning": null,
+  "next_direction": "Separate genuine-joint retention from false-candidate rejection and abstention; include temporal owner continuity and quantify any lost true joints using minimally independently checked data. Do not blanket-mask the upper body."
+}

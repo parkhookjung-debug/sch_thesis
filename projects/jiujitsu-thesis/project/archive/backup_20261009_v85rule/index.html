@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BJJ 다리 얽힘 정답 표시 v85</title><link rel="stylesheet" href="/style.css"><style>
+.occ{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:8px 0}.occ button[aria-pressed=true]{background:#d5eee9;border-color:#087f77;font-weight:600}
+.state.L0{color:#087f77}.state.L1{color:#9a6a00}.state.L2{color:#c0392b}.state.L3{color:#666}.boxrow{display:flex;gap:6px;align-items:center;margin:8px 0;flex-wrap:wrap}.hint{font-size:11px;color:#69707a;line-height:1.5;margin:6px 0}
+#boxMode[aria-pressed=true]{background:#fde8c8;border-color:#c77d00}.check{flex-direction:row}
+</style><script src="/lucide.js" defer></script><script src="/app.js" defer></script></head>
+<body>
+<header><div class="brand"><span class="mark">BJJ</span><h1>다리 얽힘 정답 표시 v85</h1><span class="tag">모델 출력 없음 · 단일 주석자 정답 미승인</span></div><div class="session"><label>주석자 <select id="reviewer"><option value="1">주석자 1</option><option value="2">주석자 2 (G10·G11·G15·G21)</option></select></label><label>그룹 <select id="group"></select></label><button id="nextGroup">다음 그룹 ›</button><span id="overall" class="tag"></span><label>주석자 ID <input id="reviewerId" maxlength="80" autocomplete="off"></label></div></header>
+<div id="notice" role="alert" hidden></div>
+<main>
+<section class="workspace" aria-label="원본 프레임">
+<div class="toolbar"><div class="frame-title"><strong id="frameLabel">불러오는 중</strong><span id="progress"></span></div><div class="tools">
+<button id="undo" class="icon" title="실행 취소" aria-label="실행 취소"><i data-lucide="undo-2"></i></button><button id="redo" class="icon" title="다시 실행" aria-label="다시 실행"><i data-lucide="redo-2"></i></button><span class="divider"></span>
+<button id="zoomOut" class="icon" title="축소" aria-label="축소"><i data-lucide="zoom-out"></i></button><output id="zoomValue">100%</output><button id="zoomIn" class="icon" title="확대" aria-label="확대"><i data-lucide="zoom-in"></i></button><button id="fit" class="icon" title="화면 맞춤" aria-label="화면 맞춤"><i data-lucide="maximize"></i></button>
+<button id="pan" class="icon" title="화면 이동 모드" aria-label="화면 이동 모드" aria-pressed="false"><i data-lucide="hand"></i></button><button id="context" class="icon" title="원본 영상" aria-label="원본 영상"><i data-lucide="clapperboard"></i></button></div></div>
+<div id="viewport"><canvas id="canvas" tabindex="0" aria-label="원본 좌표 입력"></canvas></div>
+<div class="filmbar"><button id="prev" class="icon" title="이전 프레임" aria-label="이전 프레임"><i data-lucide="chevron-left"></i></button><div id="filmstrip"></div><button id="next" class="icon" title="다음 프레임" aria-label="다음 프레임"><i data-lucide="chevron-right"></i></button></div>
+<div class="frame-review">
+<label>장면 전환 <select id="transition"><option value="">미검토</option><option value="false">없음</option><option value="true">있음(판단 불가)</option></select></label>
+<label>자세 <select id="position"><option value="">미검토</option><option value="ashi_garami">애시 가라미(싱글렉X 포함)</option><option value="outside_ashi">아웃사이드 애시</option><option value="saddle">새들/인사이드 산카쿠</option><option value="fifty_fifty">50/50(백사이드 포함)</option><option value="other_entanglement">기타 다리 얽힘</option><option value="non_entanglement">다리 얽힘 아님</option></select></label>
+<label>프레임 상태 <select id="frameStatus"><option value="pending">작업 중</option><option value="needs_adjudication">합의 필요</option><option value="complete">완료</option></select></label>
+<label class="notes">메모 <input id="notes" maxlength="4000"></label><button id="completeNext" class="primary">완료 후 다음 (Enter)</button></div><p class="hint">장면 전환 "없음"과 자세(그룹 기준 기본값)는 미리 채워져 있습니다. 다르면 바꾸세요. 단축키: 클릭=점 찍고 다음 관절로 · 0/1/2/3=L0/L1/L2/L3(3은 바로 다음 관절) · X=몸 박스 · J/K=이전/다음 관절 · A/S=선수 A/B · N/P=다음/이전 프레임 · Enter=완료 후 다음 · Ctrl+Z=취소</p>
+</section>
+<aside aria-label="선수와 관절">
+<div class="athletes"><button data-athlete="A" aria-pressed="true"><span class="swatch a"></span>선수 A</button><button data-athlete="B" aria-pressed="false"><span class="swatch b"></span>선수 B</button></div>
+<p class="hint">A = 구간 첫 프레임에서 화면 위쪽(머리 기준) 선수. 이후 같은 사람을 따라가고, 근거(옷 색 등)를 메모에 적습니다.</p>
+<label class="field">선수 식별 <select id="identity"><option value="unreviewed">미검토</option><option value="identifiable">식별 가능</option><option value="uncertain">불확실</option><option value="not_visible">보이지 않음</option></select></label>
+<div class="boxrow"><button id="boxMode" aria-pressed="false"><i data-lucide="square-dashed"></i>몸 영역 박스</button><button id="clearBox" class="icon" title="박스 지우기" aria-label="박스 지우기"><i data-lucide="eraser"></i></button><span id="boxState" class="hint"></span></div>
+<label class="field check"><input id="lrUncertain" type="checkbox">좌우 불확실(무릎·발목을 순서 없이 평가)</label>
+<div id="landmarks" role="listbox" aria-label="관절 선택"></div>
+<section class="point-editor"><h2 id="pointLabel">관절</h2>
+<div class="occ" id="occButtons"><button data-occ="L0">L0 보임</button><button data-occ="L1">L1 자기 가림</button><button data-occ="L2">L2 상대 가림</button><button data-occ="L3">L3 화면 밖·판단 불가</button></div>
+<p class="hint">고관절은 대퇴골 머리 위치(골반 옆, 사타구니 주름 바깥) 추정점입니다. L0은 좌표 필수. L1/L2는 위치를 합리적으로 짚을 수 있을 때만 클릭, 아니면 L3. 자기·상대 가림이 겹치면 L2.</p>
+<div class="coordinates"><label>X <input id="coordX" type="number" min="0" step="0.1"></label><label>Y <input id="coordY" type="number" min="0" step="0.1"></label><button id="clear" class="icon" title="선택 점 초기화" aria-label="선택 점 초기화"><i data-lucide="eraser"></i></button></div></section>
+<footer><div class="save-state"><span id="saveState" role="status">불러오는 중</span><span id="reviewCount"></span></div><div class="save-tools"><button id="reload" class="icon" title="저장본 다시 불러오기" aria-label="저장본 다시 불러오기"><i data-lucide="refresh-cw"></i></button><button id="export" class="icon" title="현재 주석 JSON 내보내기" aria-label="현재 주석 JSON 내보내기"><i data-lucide="download"></i></button><button id="save" class="primary"><i data-lucide="save"></i>저장</button></div></footer>
+</aside>
+</main>
+<dialog id="videoDialog"><div class="dialog-head"><strong>원본 영상</strong><button id="closeVideo" class="icon" title="닫기" aria-label="닫기"><i data-lucide="x"></i></button></div><video id="video" controls muted preload="metadata"></video></dialog>
+</body></html>

@@ -1,0 +1,17 @@
+{
+  "scope": "Selected two-athlete no-referee frames only; not whole source videos",
+  "reviewer": "developer qualitative inspection, not independent joint GT or expert agreement",
+  "reviewed_composite_indices": [2, 10, 18, 23, 31, 39],
+  "composite_conditions": ["prior PMPose no_mask", "preNet pmpose_all", "preNet rtmo_all_upright"],
+  "additional_reviewed": ["CoAM original index 2", "CoAM original index 23", "preNet original index 2"],
+  "observations": [
+    "Ownership and limb-type confusion remain in overlapping seated and inverted poses",
+    "Upright can place target-2 knee candidates near the face in seated samples",
+    "No independent quantitative improvement over prior PMPose established"
+  ],
+  "independent_accuracy": null,
+  "identity_verified": false,
+  "clinical_warning_validated": false,
+  "default_pipeline_changed": false,
+  "training_updates": 0
+}

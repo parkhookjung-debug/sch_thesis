@@ -1,0 +1,20 @@
+{
+  "reviewed_date": "2026-09-16",
+  "reviewer": "assistant_development_visual_screening",
+  "not_ground_truth": true,
+  "scope": "Only six sampled raw frames per video, not full temporal review. No technique, anatomical visibility, injury or expert labels.",
+  "definitions": {
+    "separated": "Main torsos are visually distinguishable with limited overlap; contact may still exist.",
+    "partial_overlap": "Main athletes distinguishable, with some projected limb/body overlap.",
+    "heavy_overlap": "Strong projected body/limb overlap, entanglement or inversion; individual joint ownership uncertain.",
+    "unassessable": "A foreground obstruction prevents useful athlete-pair assessment in this sample."
+  },
+  "videos": [
+    {"video_id": "msa-iDEgKUs", "sample_frames": [51,127,204,281,357,434], "screening": ["separated","separated","partial_overlap","partial_overlap","partial_overlap","heavy_overlap"], "notes": "Red and dark clothing; early separation and later entanglement. Useful within-clip easy-to-hard development comparison.", "proposed_use": "first_new_baseline", "risk_label": null},
+    {"video_id": "goucySLD3Os", "sample_frames": [42,105,169,232,296,359], "screening": ["heavy_overlap","heavy_overlap","heavy_overlap","heavy_overlap","partial_overlap","heavy_overlap"], "notes": "Tight vertical crop, inversion, limbs at borders. Occlusion stress case; not a kinematic ground-truth clip.", "proposed_use": "occlusion_stress", "risk_label": null},
+    {"video_id": "7oqDK4kk4-I", "sample_frames": [86,215,345,474,604,733], "screening": ["heavy_overlap","heavy_overlap","partial_overlap","partial_overlap","unassessable","heavy_overlap"], "notes": "Referee crosses foreground at frame604. Other bouts in background. Publisher ankle-lock title is not a heel-hook positive or safe negative label.", "proposed_use": "foreground_occlusion_and_other_technique_candidate", "risk_label": null},
+    {"video_id": "Ob6Jm8cmB_Q", "sample_frames": [57,143,229,315,401,487], "screening": ["heavy_overlap","heavy_overlap","heavy_overlap","heavy_overlap","heavy_overlap","heavy_overlap"], "notes": "Large caption, subject cropping, dense limb contact and limited joint detail. Technique wording is publisher text only.", "proposed_use": "low_detail_stress", "risk_label": null},
+    {"video_id": "hC6CdluNUy8", "sample_frames": [241,604,966,1329,1691,2054], "screening": ["separated","heavy_overlap","heavy_overlap","heavy_overlap","heavy_overlap","partial_overlap"], "notes": "Existing development source. Replays/cuts and original playback speed remain unreviewed; six samples do not establish continuous camera/time.", "proposed_use": "existing_development_reference", "risk_label": null},
+    {"video_id": "vghk73Trxtk", "sample_frames": [70,175,281,386,492,597], "screening": ["heavy_overlap","heavy_overlap","partial_overlap","heavy_overlap","partial_overlap","partial_overlap"], "notes": "Changing viewpoint and body orientation; late body separation. Nominal60fps is delivered-stream metadata, not proof of native capture speed.", "proposed_use": "orientation_transition", "risk_label": null}
+  ]
+}

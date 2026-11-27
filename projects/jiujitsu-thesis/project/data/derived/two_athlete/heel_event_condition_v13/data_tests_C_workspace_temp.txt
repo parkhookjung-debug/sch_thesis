@@ -1,0 +1,253 @@
+.......................................................................................................................................................................................................E.EEE..........................................E................................................................................................................................................................................................................................D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet_coam.py:604: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet.py:603: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet_coam.py:604: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\transpose_h.py:707: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+......D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet_coam.py:604: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+......................
+======================================================================
+ERROR: test_bad_access (test_heel_setup_video_v1.Server.test_bad_access)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Python311\Lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "D:\Python311\Lib\http\client.py", line 1303, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1349, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1058, in _send_output
+    self.send(msg)
+  File "D:\Python311\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "D:\Python311\Lib\http\client.py", line 962, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "D:\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+PermissionError: [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 152, in test_bad_access
+    with self.assertRaises(HTTPError) as e:self.get('/api/session',token='wrong')
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 142, in get
+    return urlopen(Request(self.base+path,headers={'X-Review-Slot':slot,'X-Review-Access':token or self.store.access['tokens'][slot]}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1377, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�>
+
+======================================================================
+ERROR: test_csrf_required (test_heel_setup_video_v1.Server.test_csrf_required)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Python311\Lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "D:\Python311\Lib\http\client.py", line 1303, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1349, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1058, in _send_output
+    self.send(msg)
+  File "D:\Python311\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "D:\Python311\Lib\http\client.py", line 962, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "D:\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+PermissionError: [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 162, in test_csrf_required
+    with self.assertRaises(HTTPError) as e:urlopen(request)
+                                           ^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1377, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�>
+
+======================================================================
+ERROR: test_no_prediction_route (test_heel_setup_video_v1.Server.test_no_prediction_route)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Python311\Lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "D:\Python311\Lib\http\client.py", line 1303, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1349, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1058, in _send_output
+    self.send(msg)
+  File "D:\Python311\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "D:\Python311\Lib\http\client.py", line 962, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "D:\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+PermissionError: [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 155, in test_no_prediction_route
+    with self.assertRaises(HTTPError) as e:self.get('/predictions.json')
+                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 142, in get
+    return urlopen(Request(self.base+path,headers={'X-Review-Slot':slot,'X-Review-Access':token or self.store.access['tokens'][slot]}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1377, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�>
+
+======================================================================
+ERROR: test_raw_only_status (test_heel_setup_video_v1.Server.test_raw_only_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\Python311\Lib\urllib\request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "D:\Python311\Lib\http\client.py", line 1303, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1349, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1058, in _send_output
+    self.send(msg)
+  File "D:\Python311\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "D:\Python311\Lib\http\client.py", line 962, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "D:\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+PermissionError: [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 158, in test_raw_only_status
+    with self.get('/api/evaluation') as r:data=json.load(r)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 142, in get
+    return urlopen(Request(self.base+path,headers={'X-Review-Slot':slot,'X-Review-Access':token or self.store.access['tokens'][slot]}))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 519, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 496, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1377, in http_open
+    return self.do_open(http.client.HTTPConnection, req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\urllib\request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�>
+
+======================================================================
+ERROR: test_http_access_boundaries (test_small_expert_review_v1.StoreTests.test_http_access_boundaries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 155, in test_http_access_boundaries
+    self.assertEqual(request('GET','/api/session')[0],403)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 153, in request
+    conn.request(method,path,body=body,headers=headers or {});r=conn.getresponse();data=r.read();return r.status,data
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\http\client.py", line 1303, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1349, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1298, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "D:\Python311\Lib\http\client.py", line 1058, in _send_output
+    self.send(msg)
+  File "D:\Python311\Lib\http\client.py", line 996, in send
+    self.connect()
+  File "D:\Python311\Lib\http\client.py", line 962, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "D:\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+PermissionError: [WinError 10013] �׼��� ���ѿ� ���� ������ ���Ͽ� �׼����� �õ��߽��ϴ�
+
+----------------------------------------------------------------------
+Ran 499 tests in 8.880s
+
+FAILED (errors=5)

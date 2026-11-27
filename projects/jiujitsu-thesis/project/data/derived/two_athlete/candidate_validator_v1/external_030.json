@@ -1,0 +1,1744 @@
+{
+  "index": 30,
+  "clip": "gym_inverted",
+  "frame": 11966,
+  "conditions": {
+    "raw_nonjoint_head": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.74092780219183,
+          150.1031205919054
+        ],
+        "score": 0.46302148699760437,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          388.2996639675564,
+          213.54175143771698
+        ],
+        "score": 0.06634178757667542,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          276.0620863172743,
+          252.5809088812934
+        ],
+        "score": 0.3624808192253113,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          237.0229288736979,
+          174.50259399414062
+        ],
+        "score": 0.2885638177394867,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          266.46107355753577,
+          238.59911982218424
+        ],
+        "score": 0.4472898244857788,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          354.9202639261881,
+          155.05432891845703
+        ],
+        "score": 0.10303962230682373,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          236.97467676798502,
+          174.71192677815753
+        ],
+        "score": 0.6343663334846497,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          369.6634623209635,
+          140.31113052368164
+        ],
+        "score": 0.16069521009922028,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false
+      }
+    ],
+    "linear": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.74092780219183,
+          150.1031205919054
+        ],
+        "score": 0.46302148699760437,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 9.50247573852539,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          388.2996639675564,
+          213.54175143771698
+        ],
+        "score": 0.06634178757667542,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -4.244837760925293,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          276.0620863172743,
+          252.5809088812934
+        ],
+        "score": 0.3624808192253113,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.610657215118408,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          237.0229288736979,
+          174.50259399414062
+        ],
+        "score": 0.2885638177394867,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.0589661598205566,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          266.46107355753577,
+          238.59911982218424
+        ],
+        "score": 0.4472898244857788,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 5.142426490783691,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          354.9202639261881,
+          155.05432891845703
+        ],
+        "score": 0.10303962230682373,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 0.8635381460189819,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          236.97467676798502,
+          174.71192677815753
+        ],
+        "score": 0.6343663334846497,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 9.606338500976562,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          369.6634623209635,
+          140.31113052368164
+        ],
+        "score": 0.16069521009922028,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 0.603413999080658,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      }
+    ],
+    "mlp": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.74092780219183,
+          150.1031205919054
+        ],
+        "score": 0.46302148699760437,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 20.740732192993164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          388.2996639675564,
+          213.54175143771698
+        ],
+        "score": 0.06634178757667542,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -12.868444442749023,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          276.0620863172743,
+          252.5809088812934
+        ],
+        "score": 0.3624808192253113,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 10.433218002319336,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          237.0229288736979,
+          174.50259399414062
+        ],
+        "score": 0.2885638177394867,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 4.79923152923584,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          266.46107355753577,
+          238.59911982218424
+        ],
+        "score": 0.4472898244857788,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 9.625256538391113,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          354.9202639261881,
+          155.05432891845703
+        ],
+        "score": 0.10303962230682373,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 3.181389093399048,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          236.97467676798502,
+          174.71192677815753
+        ],
+        "score": 0.6343663334846497,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 23.15247917175293,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          369.6634623209635,
+          140.31113052368164
+        ],
+        "score": 0.16069521009922028,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 1.3501572608947754,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      }
+    ]
+  },
+  "margin_sweeps": {
+    "linear": {
+      "0.0": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.50247573852539,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -4.244837760925293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.610657215118408,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.0589661598205566,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 5.142426490783691,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 0.8635381460189819,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 9.606338500976562,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 0.603413999080658,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ],
+      "0.5": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.50247573852539,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -4.244837760925293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.610657215118408,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.0589661598205566,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 5.142426490783691,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 0.8635381460189819,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 9.606338500976562,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 0.603413999080658,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ],
+      "1.0": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.50247573852539,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -4.244837760925293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.610657215118408,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.0589661598205566,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 5.142426490783691,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "insufficient_logit_margin",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 0.8635381460189819,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 9.606338500976562,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "insufficient_logit_margin",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 0.603413999080658,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ],
+      "2.0": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.50247573852539,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -4.244837760925293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.610657215118408,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 3.0589661598205566,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 5.142426490783691,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "insufficient_logit_margin",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 0.8635381460189819,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 9.606338500976562,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "insufficient_logit_margin",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 0.603413999080658,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ]
+    },
+    "mlp": {
+      "0.0": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 20.740732192993164,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -12.868444442749023,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 10.433218002319336,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 4.79923152923584,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.625256538391113,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 3.181389093399048,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 23.15247917175293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 1.3501572608947754,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ],
+      "0.5": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 20.740732192993164,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -12.868444442749023,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 10.433218002319336,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 4.79923152923584,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.625256538391113,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 3.181389093399048,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 23.15247917175293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 1.3501572608947754,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ],
+      "1.0": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 20.740732192993164,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -12.868444442749023,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 10.433218002319336,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 4.79923152923584,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.625256538391113,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 3.181389093399048,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 23.15247917175293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 1.3501572608947754,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ],
+      "2.0": [
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            329.74092780219183,
+            150.1031205919054
+          ],
+          "score": 0.46302148699760437,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 20.740732192993164,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "knee",
+          "xy": [
+            388.2996639675564,
+            213.54175143771698
+          ],
+          "score": 0.06634178757667542,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "nonjoint_feature",
+          "predicted_feature_class": "nonjoint",
+          "classifier_logit_margin": -12.868444442749023,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            276.0620863172743,
+            252.5809088812934
+          ],
+          "score": 0.3624808192253113,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 10.433218002319336,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 0,
+          "kind": "ankle",
+          "xy": [
+            237.0229288736979,
+            174.50259399414062
+          ],
+          "score": 0.2885638177394867,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 4.79923152923584,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            266.46107355753577,
+            238.59911982218424
+          ],
+          "score": 0.4472898244857788,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 9.625256538391113,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "knee",
+          "xy": [
+            354.9202639261881,
+            155.05432891845703
+          ],
+          "score": 0.10303962230682373,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "knee",
+          "classifier_logit_margin": 3.181389093399048,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            236.97467676798502,
+            174.71192677815753
+          ],
+          "score": 0.6343663334846497,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": true,
+          "reason": "feature_class_consistent_not_verified",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 23.15247917175293,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        },
+        {
+          "owner": 1,
+          "kind": "ankle",
+          "xy": [
+            369.6634623209635,
+            140.31113052368164
+          ],
+          "score": 0.16069521009922028,
+          "side": "unknown",
+          "score_is_probability": false,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "candidate_retained": false,
+          "reason": "insufficient_logit_margin",
+          "predicted_feature_class": "ankle",
+          "classifier_logit_margin": 1.3501572608947754,
+          "classifier_score_is_probability": false,
+          "clinical_angles": null,
+          "risk_warning": null
+        }
+      ]
+    }
+  },
+  "role": "development_only_not_independent_test",
+  "identity_verified": false,
+  "independent_accuracy": null,
+  "clinical_angles": null,
+  "risk_warning": null
+}

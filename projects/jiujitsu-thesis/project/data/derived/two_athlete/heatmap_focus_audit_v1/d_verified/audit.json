@@ -1,0 +1,49 @@
+{
+  "main_optimizer_updates": 240,
+  "disposable_resume_updates": 60,
+  "additional_fresh_full_model_forwards": 8,
+  "fresh_cache_max_delta": 0.0,
+  "arms": {
+    "mse": {
+      "main_updates": 80,
+      "exact_resume_20_to_40": true,
+      "trainable_parameters": 14146658,
+      "frozen_BN_unchanged": true
+    },
+    "weighted_mse": {
+      "main_updates": 80,
+      "exact_resume_20_to_40": true,
+      "trainable_parameters": 14146658,
+      "frozen_BN_unchanged": true
+    },
+    "weighted_awing": {
+      "main_updates": 80,
+      "exact_resume_20_to_40": true,
+      "trainable_parameters": 14146658,
+      "frozen_BN_unchanged": true
+    }
+  },
+  "fresh_assembled_models": {
+    "mse": {
+      "full_model_forwards": 2,
+      "max_map_delta": 0.0
+    },
+    "weighted_mse": {
+      "full_model_forwards": 2,
+      "max_map_delta": 0.0
+    },
+    "weighted_awing": {
+      "full_model_forwards": 2,
+      "max_map_delta": 0.0
+    }
+  },
+  "previous_expanded18_MSE_reproduced_exactly": true,
+  "common_initial_model_identical": true,
+  "report_recomputed_exactly": true,
+  "new_video_optimizer_frames": 0,
+  "protected_originals_unchanged": true,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "summary_sha256": "deb8ce6e0d9e3c8ed235326572145c19e565054b3935be6971f7db31a540781f",
+  "audit_code_sha256": "85ab4309a71130548664fcc3053140f83131d86a021dec803567057c607c75cc"
+}

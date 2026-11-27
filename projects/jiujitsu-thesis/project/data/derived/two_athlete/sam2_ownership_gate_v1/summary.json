@@ -1,0 +1,78 @@
+{
+  "created_at": "2026-09-12T18:07:24.226315+00:00",
+  "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+  "model_sha256": "f1a9cf2dd69d84bb463b5ad98246d03e2d47a130a9295db0ec967e6cd95e2e47",
+  "prompt_sha256": "bc89a6fafd69ae37bc87c9f098f2e7e4cb4f744116c7cf454778007ba9389eb4",
+  "code_sha256": "05c001916e8ebcfd6dff657311b86fbbef25ea8cafa45a5def10adcbdfe68386",
+  "precision": 16,
+  "frames": 2418,
+  "fps": 29.97002997002997,
+  "mode": "prompt-assisted SAM2 video object segmentation; no biometric identification",
+  "packages": {
+    "ultralytics": "8.4.147",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "numpy": "2.4.6",
+    "opencv-python": "5.0.0.93"
+  },
+  "state_counts": {
+    "A:tracked_unverified": 2370,
+    "B:tracked_unverified": 2418,
+    "A:missing": 33,
+    "A:review": 15
+  },
+  "manual_prompt_frames": [
+    0
+  ],
+  "non_overlap_memory": true,
+  "limitations": [
+    "Masks are estimates, not verified anatomical ownership",
+    "Fixed slots do not establish zero ID switches",
+    "No independent expert ground truth or injury analysis",
+    "Only configured manual resets; no automatic shot detector",
+    "Mask non-overlap is imposed, not a measured success rate"
+  ],
+  "ownership_gate": {
+    "code_sha256": "4e9561206f624cdb99a30b373b152c534e105a91b07e16864df33a0c2d287fcb",
+    "counts": {
+      "A:abstain": 2052,
+      "B:abstain": 2418,
+      "A:appearance_consistent_unverified": 366
+    },
+    "reference": {
+      "reference_frame": 0,
+      "config": {
+        "hue_bin_width": 6,
+        "min_saturation": 90,
+        "min_value": 50,
+        "reference_min_pixels": 150,
+        "reference_min_fraction": 0.01,
+        "distinctiveness_ratio": 6.0,
+        "observation_min_pixels": 80,
+        "observation_min_fraction": 0.01,
+        "consistent_frames": 3
+      },
+      "athletes": [
+        {
+          "athlete_id": "A",
+          "hue_bins": [
+            28,
+            29
+          ],
+          "reference_mask_area_px": 116239,
+          "reference_anchor_pixels": 45109
+        },
+        {
+          "athlete_id": "B",
+          "hue_bins": [],
+          "reference_mask_area_px": 68964,
+          "reference_anchor_pixels": 0
+        }
+      ],
+      "reference_type": "initial predicted masks, NOT independent human ground truth",
+      "adaptation": "frozen; manual resets do not change appearance reference"
+    },
+    "alters_model_masks": false,
+    "note": "Contradiction/observability screen only; no verified identity or joint outputs"
+  }
+}

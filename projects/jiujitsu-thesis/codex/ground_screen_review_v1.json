@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "reviewer_kind": "AI_developer_visual_screening_not_independent_expert",
+  "date": "2026-09-19",
+  "harmony_checkpoint_sha256": "9ee0cbdc5dffe63806b0e990360f509e9881278b63cd5e93b621b181fe5c09af",
+  "vicos_packet_manifest_sha256": "032358a46fa7208c81ea1cc4789c63e161c74018366b3b00e184b7350ca9f8ef",
+  "harmony": {
+    "packet": "data/external/harmony4d_v1/screen_v1",
+    "inspected_sample_indices": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41],
+    "basis": "All seven original-image sheets; no pose or action ground truth generated.",
+    "standing_or_crouched_samples": 36,
+    "floor_support_or_transition_samples": 6,
+    "floor_support_or_transition": [
+      {"index":5,"sequence":"005_grappling2","frame":420,"note":"Low knee-level close contact; transition candidate, not a leg-lock label."},
+      {"index":21,"sequence":"014_grappling2","frame":6,"note":"Close contact with hands/knees supporting on floor; useful auxiliary overlap candidate."},
+      {"index":22,"sequence":"014_grappling2","frame":27,"note":"One person hand-supported, other more upright; transition candidate."},
+      {"index":33,"sequence":"020_grappling2","frame":18,"note":"Both low/seated or kneeling but separated; not an entanglement candidate."},
+      {"index":39,"sequence":"024_grappling2","frame":14,"note":"Close rear contact with floor support and flexed knees; auxiliary overlap candidate."},
+      {"index":40,"sequence":"024_grappling2","frame":70,"note":"One person hand-supported with the other behind; transition candidate."}
+    ],
+    "auxiliary_close_floor_contact_indices": [21,39],
+    "heel_hook_like_leg_entanglement_confirmed": 0,
+    "whole_archive_negative_claim": false,
+    "action_gt": null,
+    "training_approved": false
+  },
+  "vicos": {
+    "packet": "data/derived/two_athlete/ground_candidates_v1",
+    "inspected_preview_indices": [0,1,2,3,4],
+    "basis": "All five original/COCO17 overlay pairs visually inspected.",
+    "primary_leg_entanglement_candidate": "0305648",
+    "secondary_contact_candidates": ["0400453","0502802","0005785","0108132"],
+    "position_labels_origin": "publisher_manual_position_annotations",
+    "pose_labels_origin": "publisher_automatic_pose_with_manual_selection",
+    "pose_accuracy_verified": false,
+    "person_identity_verified": false,
+    "heel_hook_labels": null,
+    "injury_labels": null,
+    "independent_test": false,
+    "training_approved": false,
+    "note": "Relevant ground contact and leg overlap, but projected skeleton ownership/occluded landmarks still need checks. Do not turn a 50/50 position label into a Heel Hook event."
+  }
+}

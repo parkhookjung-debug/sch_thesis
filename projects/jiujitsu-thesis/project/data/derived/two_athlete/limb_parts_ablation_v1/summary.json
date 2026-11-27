@@ -1,0 +1,148 @@
+{
+  "clips": {
+    "gym_seated": {
+      "baseline": {
+        "limb_opportunities": 84,
+        "full_candidate_chains": 35,
+        "partial_candidate_chains": 0,
+        "withheld_chains": 49
+      },
+      "raft_chain": {
+        "limb_opportunities": 84,
+        "status_bootstrap_tentative": 5,
+        "withheld_chains": 48,
+        "status_no_unambiguous_history": 42,
+        "status_motion_or_alternative_ambiguous": 1,
+        "status_current_chain_unverified": 36,
+        "full_candidate_chains": 36,
+        "nonrepresentative_sources": 7,
+        "gained_current_chain_when_baseline_incomplete": 3,
+        "partial_candidate_chains": 0
+      },
+      "raft_parts_chain": {
+        "limb_opportunities": 84,
+        "status_bootstrap_tentative": 11,
+        "withheld_chains": 41,
+        "status_no_unambiguous_history": 24,
+        "status_motion_or_alternative_ambiguous": 6,
+        "status_current_chain_unverified": 43,
+        "full_candidate_chains": 43,
+        "nonrepresentative_sources": 14,
+        "gained_current_chain_when_baseline_incomplete": 10,
+        "partial_candidate_chains": 0
+      }
+    },
+    "gym_inverted": {
+      "baseline": {
+        "limb_opportunities": 88,
+        "full_candidate_chains": 60,
+        "partial_candidate_chains": 1,
+        "withheld_chains": 27
+      },
+      "raft_chain": {
+        "limb_opportunities": 88,
+        "status_bootstrap_tentative": 26,
+        "withheld_chains": 53,
+        "status_no_unambiguous_history": 4,
+        "status_motion_or_alternative_ambiguous": 10,
+        "status_current_chain_unverified": 35,
+        "full_candidate_chains": 35,
+        "nonrepresentative_sources": 13,
+        "gained_current_chain_when_baseline_incomplete": 5,
+        "status_upper_unavailable": 2,
+        "status_image_correspondence_unavailable": 11,
+        "partial_candidate_chains": 0
+      },
+      "raft_parts_chain": {
+        "limb_opportunities": 88,
+        "status_bootstrap_tentative": 26,
+        "withheld_chains": 57,
+        "status_no_current_knee_ankle_chain": 5,
+        "status_motion_or_alternative_ambiguous": 11,
+        "status_current_chain_unverified": 31,
+        "full_candidate_chains": 31,
+        "nonrepresentative_sources": 10,
+        "gained_current_chain_when_baseline_incomplete": 2,
+        "status_image_correspondence_unavailable": 11,
+        "status_upper_unavailable": 2,
+        "status_no_unambiguous_history": 2,
+        "partial_candidate_chains": 0
+      }
+    },
+    "competition_referee": {
+      "baseline": {
+        "limb_opportunities": 160,
+        "full_candidate_chains": 21,
+        "partial_candidate_chains": 0,
+        "withheld_chains": 139
+      },
+      "raft_chain": {
+        "limb_opportunities": 160,
+        "status_bootstrap_tentative": 24,
+        "withheld_chains": 150,
+        "status_no_unambiguous_history": 6,
+        "status_no_current_knee_ankle_chain": 94,
+        "status_image_correspondence_unavailable": 10,
+        "status_upper_unavailable": 10,
+        "status_current_chain_unverified": 10,
+        "full_candidate_chains": 10,
+        "nonrepresentative_sources": 2,
+        "gained_current_chain_when_baseline_incomplete": 0,
+        "status_motion_or_alternative_ambiguous": 6,
+        "partial_candidate_chains": 0
+      },
+      "raft_parts_chain": {
+        "limb_opportunities": 160,
+        "status_bootstrap_tentative": 24,
+        "withheld_chains": 150,
+        "status_no_unambiguous_history": 6,
+        "status_no_current_knee_ankle_chain": 96,
+        "status_image_correspondence_unavailable": 10,
+        "status_upper_unavailable": 10,
+        "status_current_chain_unverified": 10,
+        "full_candidate_chains": 10,
+        "nonrepresentative_sources": 2,
+        "gained_current_chain_when_baseline_incomplete": 0,
+        "status_motion_or_alternative_ambiguous": 4,
+        "partial_candidate_chains": 0
+      }
+    },
+    "competition_merged": {
+      "baseline": {
+        "limb_opportunities": 72,
+        "full_candidate_chains": 13,
+        "partial_candidate_chains": 1,
+        "withheld_chains": 58
+      },
+      "raft_chain": {
+        "limb_opportunities": 72,
+        "status_upper_unavailable": 10,
+        "withheld_chains": 72,
+        "status_bootstrap_tentative": 17,
+        "status_no_current_knee_ankle_chain": 22,
+        "status_motion_or_alternative_ambiguous": 16,
+        "status_image_correspondence_unavailable": 4,
+        "status_no_unambiguous_history": 3,
+        "full_candidate_chains": 0,
+        "partial_candidate_chains": 0
+      },
+      "raft_parts_chain": {
+        "limb_opportunities": 72,
+        "status_upper_unavailable": 10,
+        "withheld_chains": 72,
+        "status_bootstrap_tentative": 17,
+        "status_no_current_knee_ankle_chain": 23,
+        "status_motion_or_alternative_ambiguous": 16,
+        "status_image_correspondence_unavailable": 4,
+        "status_no_unambiguous_history": 2,
+        "full_candidate_chains": 0,
+        "partial_candidate_chains": 0
+      }
+    }
+  },
+  "new_model_forwards": 0,
+  "training_steps": 0,
+  "new_human_labels": 0,
+  "accuracy": null,
+  "note": "Same raw poses and upper IDs. Arm-surface contradiction causes abstention, not proof of error or recovery."
+}

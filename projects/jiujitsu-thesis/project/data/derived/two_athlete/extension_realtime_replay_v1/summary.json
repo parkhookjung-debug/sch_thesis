@@ -1,0 +1,43 @@
+{
+  "clips": {
+    "gym_seated": {
+      "processed": 14,
+      "dropped": 7,
+      "pipeline_median_ms": 159.91075000056298,
+      "pipeline_p95_ms": 174.67519499932678,
+      "age_p95_ms": 259.2574400014726,
+      "shadow_events": 1,
+      "operational_events": 0
+    },
+    "gym_inverted": {
+      "processed": 14,
+      "dropped": 7,
+      "pipeline_median_ms": 160.32004999942728,
+      "pipeline_p95_ms": 199.07884000022023,
+      "age_p95_ms": 262.47536499850526,
+      "shadow_events": 1,
+      "operational_events": 0
+    },
+    "competition_referee": {
+      "processed": 18,
+      "dropped": 3,
+      "pipeline_median_ms": 141.37774999835528,
+      "pipeline_p95_ms": 177.9948700001114,
+      "age_p95_ms": 265.73648000047353,
+      "shadow_events": 0,
+      "operational_events": 0
+    },
+    "competition_merged": {
+      "processed": 17,
+      "dropped": 4,
+      "pipeline_median_ms": 151.8365999982052,
+      "pipeline_p95_ms": 191.74558000086105,
+      "age_p95_ms": 299.1782199993736,
+      "shadow_events": 0,
+      "operational_events": 0
+    }
+  },
+  "scope": "Predecoded video-paced samples; preprocess/inference/group/tracking/shadow-warning included. Camera/decode/render/audio excluded.",
+  "live_camera_tested": false,
+  "accuracy": null
+}

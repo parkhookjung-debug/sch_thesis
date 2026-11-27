@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "label_origin": "AI_visual_approximate_regions_not_expert_GT",
+  "independent_ground_truth": false,
+  "identity_verified": false,
+  "side": "unknown",
+  "local_noncommercial_only": true,
+  "no_multicamera_fusion": true,
+  "clinical_angles": null,
+  "risk_label": null,
+  "coordinate_space": "640x360 aspect-preserving letterbox",
+  "owner_mapping": "0 blue/black rashguard and black shorts; 1 black rashguard and light trousers; reviewed upper markers per image, not global athlete identity",
+  "frames": [
+    {"image_id":"0006626","two_athletes_only":true,"upper_owner_reviewed":true,"box":[235,85,430,260],
+      "points":[[0,"knee",273,183,10],[0,"knee",340,169,10],[0,"ankle",311,117,8],[0,"ankle",302,134,8],[1,"ankle",394,238,10]],
+      "withheld":"Light-trouser athlete knees and other ankle occluded; crossed feet locations approximate."},
+    {"image_id":"0106688","two_athletes_only":true,"upper_owner_reviewed":true,"box":[245,95,410,265],
+      "points":[[0,"ankle",284,121,8],[1,"knee",339,191,10],[1,"ankle",379,241,10]],
+      "withheld":"Blue athlete knees and other ankle overlap arms and white trousers; second white leg hidden."},
+    {"image_id":"0206228","two_athletes_only":true,"upper_owner_reviewed":true,"box":[180,90,470,265],
+      "points":[[0,"knee",372,175,10],[0,"ankle",421,120,10],[0,"ankle",432,143,10]],
+      "withheld":"Other blue knee and both white-trouser legs not reliably separable."},
+    {"image_id":"0305385","two_athletes_only":true,"upper_owner_reviewed":true,"box":[220,110,425,250],
+      "points":[[1,"knee",274,184,10],[1,"knee",309,188,10],[1,"ankle",296,210,10]],
+      "withheld":"Blue knees and ankles overlap hands and feet; other white ankle ownership uncertain."},
+    {"image_id":"0405632","two_athletes_only":true,"upper_owner_reviewed":true,"box":[225,110,415,250],
+      "points":[[0,"knee",334,176,10],[1,"knee",371,178,10],[1,"ankle",363,215,10]],
+      "withheld":"Blue ankle and second limbs overlap white trousers and skin; no forced ankle coordinate."},
+    {"image_id":"0505627","two_athletes_only":true,"upper_owner_reviewed":true,"box":[185,90,485,270],
+      "points":[[0,"ankle",444,214,10],[1,"knee",407,182,10],[1,"ankle",428,235,10]],
+      "withheld":"Blue knees obscured by grip and trousers; second ankle and white second leg uncertain."}
+  ]
+}

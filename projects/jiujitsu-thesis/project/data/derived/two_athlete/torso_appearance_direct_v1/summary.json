@@ -1,0 +1,80 @@
+{
+  "clips": [
+    {
+      "video": "msa-iDEgKUs",
+      "nonseed_observations": 20,
+      "arms": {
+        "narrow_control": {
+          "A": {
+            "candidate_observations": 1,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 0,
+            "final_decision": "lost"
+          }
+        },
+        "expanded_pooled": {
+          "A": {
+            "candidate_observations": 1,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 0,
+            "final_decision": "lost"
+          }
+        },
+        "distinct_parts": {
+          "A": {
+            "candidate_observations": 3,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 0,
+            "final_decision": "lost"
+          }
+        }
+      }
+    },
+    {
+      "video": "goucySLD3Os",
+      "nonseed_observations": 20,
+      "arms": {
+        "narrow_control": {
+          "A": {
+            "candidate_observations": 3,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 5,
+            "final_decision": "lost"
+          }
+        },
+        "expanded_pooled": {
+          "A": {
+            "candidate_observations": 4,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 5,
+            "final_decision": "lost"
+          }
+        },
+        "distinct_parts": {
+          "A": {
+            "candidate_observations": 4,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 5,
+            "final_decision": "lost"
+          }
+        }
+      }
+    }
+  ],
+  "accuracy": null,
+  "automatic_deployment": false,
+  "control_exact_observations": 42,
+  "note": "Counts are candidate assignments, not accuracy; assisted initial pose seeds."
+}

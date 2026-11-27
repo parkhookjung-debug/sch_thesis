@@ -1,0 +1,163 @@
+{
+  "settings": {
+    "steps": 80,
+    "checkpoints": [
+      20,
+      40,
+      80
+    ],
+    "seed": 10031,
+    "learning_rate": 0.0001,
+    "grad_clip": 1.0,
+    "evidence_sigma": 0.05,
+    "point_spread_sigma_heatmap": 3.0,
+    "point_weight_floor": 0.25,
+    "views": [
+      "clean",
+      "noisy",
+      "stress"
+    ],
+    "initialization": "paired_decoder_v1/cache/initial.pt independent decoder",
+    "final_checkpoint_fixed": 80,
+    "trainable_parameters": 28034,
+    "temporal_training": false,
+    "new_negative_labels": false,
+    "automatic_deployment": false,
+    "independent_accuracy": null
+  },
+  "weak_training_fit_only": {
+    "initial": {
+      "old": {
+        "partial_region_mse": 0.05778572455580745,
+        "teacher_anchor": 8.62952448577354e-05,
+        "weak_ownership_margin": 0.013295517310325522,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.22742048265146358,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 8.62952448577354e-05,
+        "retained_anchor_mass": 0.9916580489703587
+      },
+      "new": {
+        "partial_region_mse": 0.05953257717192173,
+        "teacher_anchor": 7.09706473571714e-05,
+        "weak_ownership_margin": 0.027374218625482172,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.21170049785252879,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 7.09706473571714e-05,
+        "retained_anchor_mass": 0.9959283545613289
+      }
+    },
+    "control": {
+      "old": {
+        "partial_region_mse": 0.05625148902514151,
+        "teacher_anchor": 0.0002032708767468908,
+        "weak_ownership_margin": 0.013365306716877967,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.21793442372498767,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.0002032708767468908,
+        "retained_anchor_mass": 0.9916580489703587
+      },
+      "new": {
+        "partial_region_mse": 0.05873117595911026,
+        "teacher_anchor": 0.00017952925009012688,
+        "weak_ownership_margin": 0.02479194614716107,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.2039673291694592,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.00017952925009012688,
+        "retained_anchor_mass": 0.9959283545613289
+      }
+    },
+    "uniform_release": {
+      "old": {
+        "partial_region_mse": 0.05625149913664375,
+        "teacher_anchor": 0.000203299818427435,
+        "weak_ownership_margin": 0.01336525657513578,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.2179352504866464,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.00020161915225409239,
+        "retained_anchor_mass": 0.9916580489703587
+      },
+      "new": {
+        "partial_region_mse": 0.05873094918206334,
+        "teacher_anchor": 0.00017955883413378615,
+        "weak_ownership_margin": 0.024791880066914018,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.2039682284435805,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.0001788227236829698,
+        "retained_anchor_mass": 0.9959283545613289
+      }
+    },
+    "selective_release": {
+      "old": {
+        "partial_region_mse": 0.05625033325382641,
+        "teacher_anchor": 0.00020334893218075325,
+        "weak_ownership_margin": 0.01336569559394515,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.21792488785992775,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.0001891949884468756,
+        "retained_anchor_mass": 0.9916580489703587
+      },
+      "new": {
+        "partial_region_mse": 0.05873162066563964,
+        "teacher_anchor": 0.00017959637261810713,
+        "weak_ownership_margin": 0.024792117579636397,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.20395382389645367,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.00017584965826245025,
+        "retained_anchor_mass": 0.9959283545613289
+      }
+    },
+    "selective_label": {
+      "old": {
+        "partial_region_mse": 0.056241090941642015,
+        "teacher_anchor": 0.00019759893465171835,
+        "weak_ownership_margin": 0.013399488014069252,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.21755415609638606,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.0001833650697205615,
+        "retained_anchor_mass": 0.9916580489703587
+      },
+      "new": {
+        "partial_region_mse": 0.05881495028734207,
+        "teacher_anchor": 0.00017346071035717614,
+        "weak_ownership_margin": 0.025000156136229634,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.20352299905875149,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true,
+        "effective_teacher_anchor": 0.0001697243278613314,
+        "retained_anchor_mass": 0.9959283545613289
+      }
+    }
+  },
+  "main_optimizer_updates": 320,
+  "preparation_full_RGB_forwards": 72,
+  "cached_report_decoder_calls": 260,
+  "point_weight_min": 0.42910540103912354,
+  "point_weight_max": 1.0,
+  "point_weight_mean": 0.934433102607727,
+  "point_exposures": 150,
+  "control_maps_exact_previous": true,
+  "new_negative_labels": 0,
+  "operating_pipeline_changed": false,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "maps_fingerprint": "81b02c880a7d689fb53f27d2c518f4eb6bc77d65449fd896ac5a5a3404ae8d14"
+}

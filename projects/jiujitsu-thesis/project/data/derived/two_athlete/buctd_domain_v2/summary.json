@@ -1,0 +1,106 @@
+{
+  "training_images": 16,
+  "training_person_samples": 32,
+  "augmented_pair_inputs": 32,
+  "optimizer_steps": {
+    "weak_pose": 120,
+    "weak_ownership": 120
+  },
+  "cache_model_forwards": 108,
+  "training_signals": "publisher automatic poses, quality-screened weak targets, not expert GT",
+  "external_pairs": 38,
+  "independent_accuracy": null,
+  "athlete_disjoint_verified": false,
+  "external_clips_previously_used_for_development": true,
+  "default_pipeline_changed": false,
+  "risk_warning": null,
+  "weak_train": {
+    "weak_pose": {
+      "supervised": {
+        "before": 0.0013049280023551546,
+        "after": 0.001261663554032566
+      },
+      "anchor": {
+        "before": 0.0,
+        "after": 2.4054481144730744e-05
+      },
+      "weak_ownership_margin_loss": {
+        "before": 0.023417384469212266,
+        "after": 0.023578604486829136
+      }
+    },
+    "weak_ownership": {
+      "supervised": {
+        "before": 0.0013049280023551546,
+        "after": 0.0012756113628711319
+      },
+      "anchor": {
+        "before": 0.0,
+        "after": 2.3468550011784828e-05
+      },
+      "weak_ownership_margin_loss": {
+        "before": 0.023417384469212266,
+        "after": 0.022941517971048597
+      }
+    }
+  },
+  "external_descriptive": {
+    "gym_seated": {
+      "frozen_prenet": {
+        "knee_near_predicted_head": 14,
+        "near_same_named_lower": 0,
+        "median_own_upper_px": 4.847087746044242,
+        "in_image_lower": 152,
+        "mean_lower_change_from_frozen_px": 0.0,
+        "independent_accuracy": null
+      },
+      "weak_pose": {
+        "knee_near_predicted_head": 13,
+        "near_same_named_lower": 0,
+        "median_own_upper_px": 4.814662405318273,
+        "in_image_lower": 152,
+        "mean_lower_change_from_frozen_px": 2.7954559879379275,
+        "independent_accuracy": null
+      },
+      "weak_ownership": {
+        "knee_near_predicted_head": 13,
+        "near_same_named_lower": 0,
+        "median_own_upper_px": 4.814662405318273,
+        "in_image_lower": 152,
+        "mean_lower_change_from_frozen_px": 0.1909129494114926,
+        "independent_accuracy": null
+      }
+    },
+    "gym_inverted": {
+      "frozen_prenet": {
+        "knee_near_predicted_head": 2,
+        "near_same_named_lower": 5,
+        "median_own_upper_px": 6.0876295358462595,
+        "in_image_lower": 152,
+        "mean_lower_change_from_frozen_px": 0.0,
+        "independent_accuracy": null
+      },
+      "weak_pose": {
+        "knee_near_predicted_head": 2,
+        "near_same_named_lower": 5,
+        "median_own_upper_px": 6.2761597629365475,
+        "in_image_lower": 152,
+        "mean_lower_change_from_frozen_px": 2.5165738381453,
+        "independent_accuracy": null
+      },
+      "weak_ownership": {
+        "knee_near_predicted_head": 2,
+        "near_same_named_lower": 5,
+        "median_own_upper_px": 6.2761597629365475,
+        "in_image_lower": 152,
+        "mean_lower_change_from_frozen_px": 0.12342381283358544,
+        "independent_accuracy": null
+      }
+    }
+  },
+  "training_code_sha256": {
+    "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+    "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+    "buctd_domain_model.py": "f94174418768bd95097dff367f9e99d825426743ce68a232f8e2772760df057b"
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "source_sha256": "22bf828d1a5e5e0163b83235baa7700786eafe9041427800a7ad2aee12940e93",
+  "selected_frames": 42,
+  "eligible_pair_frames": 38,
+  "clips": 2,
+  "new_architectures": 2,
+  "new_configurations": 11,
+  "prior_pmpose_configurations": 3,
+  "actual_batch_forwards": 912,
+  "batch_size": 2,
+  "training_updates": 0,
+  "independent_accuracy": null,
+  "clinical_warning_validated": false,
+  "default_pipeline_changed": false,
+  "receipts": {
+    "coam/original": {
+      "checkpoint_sha256": "44b0bba5b4710ff8a5afdd7c799a31b6c5e4c89f41878d2692153c2bf05f0319",
+      "model_sha256": "522e8cf5b45b8f1a5afea3530e6bba15bbbba7da9ba3a8492d32e11c14f15b75",
+      "actual_model_forwards": 380
+    },
+    "coam/upright": {
+      "checkpoint_sha256": "172b784605727099582344ec64d0b46458be4683fd3f9d03c79bcf00a0d64e43",
+      "model_sha256": "522e8cf5b45b8f1a5afea3530e6bba15bbbba7da9ba3a8492d32e11c14f15b75",
+      "actual_model_forwards": 152
+    },
+    "prenet/original": {
+      "checkpoint_sha256": "e6068495bd9668d3d56b4ae399222f787b1766b8c0fbc8a68271c476c13fec68",
+      "model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+      "actual_model_forwards": 228
+    },
+    "prenet/upright": {
+      "checkpoint_sha256": "b2d4eb972a97503ad5c6f8a7ccc835a67b0b5210ff3a9f4690a65e2a9ba3cefe",
+      "model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+      "actual_model_forwards": 152
+    }
+  },
+  "descriptive": {
+    "coam/rtmo_all": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 29,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 101.18557501278733,
+        "own_upper_preference": 37,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.40197219999390654
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 6,
+        "near_same_named_lower": 5,
+        "in_image_lower": 152,
+        "median_own_upper_px": 26.12528318220307,
+        "own_upper_preference": 37,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.40153219999046996
+      }
+    },
+    "coam/rtmo_upper": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 16,
+        "near_same_named_lower": 1,
+        "in_image_lower": 152,
+        "median_own_upper_px": 21.369733083009308,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.40121670000371523
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 5,
+        "near_same_named_lower": 7,
+        "in_image_lower": 152,
+        "median_own_upper_px": 18.078862095732763,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.40146729999105446
+      }
+    },
+    "coam/pmpose_all": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 10,
+        "near_same_named_lower": 4,
+        "in_image_lower": 152,
+        "median_own_upper_px": 160.92587800433466,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.4010273000021698
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 6,
+        "near_same_named_lower": 5,
+        "in_image_lower": 152,
+        "median_own_upper_px": 38.483302896627954,
+        "own_upper_preference": 37,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.4022981999878539
+      }
+    },
+    "coam/rtmo_iter3": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 20,
+        "near_same_named_lower": 1,
+        "in_image_lower": 152,
+        "median_own_upper_px": 91.48774755256065,
+        "own_upper_preference": 30,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 1.2082515999936732
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 8,
+        "near_same_named_lower": 9,
+        "in_image_lower": 152,
+        "median_own_upper_px": 25.49026377052389,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 1.2070667999942088
+      }
+    },
+    "coam/rtmo_all_upright": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 17,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 146.93857310442183,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.4017337999976007
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 15,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 42.9732660505705,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.40269760000228416
+      }
+    },
+    "coam/rtmo_upper_upright": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 12,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 22.52443170337109,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.40052470000227913
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 2,
+        "near_same_named_lower": 1,
+        "in_image_lower": 152,
+        "median_own_upper_px": 38.09682784046589,
+        "own_upper_preference": 37,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.40210590000788216
+      }
+    },
+    "prenet/rtmo_all": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 12,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 4.739753919524028,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.3848599000048125
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 1,
+        "near_same_named_lower": 6,
+        "in_image_lower": 152,
+        "median_own_upper_px": 6.102451261084323,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.38495249999687076
+      }
+    },
+    "prenet/rtmo_upper": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 14,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 4.847087746044242,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.3849719999998342
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 2,
+        "near_same_named_lower": 5,
+        "in_image_lower": 152,
+        "median_own_upper_px": 6.0876295358462595,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.3848899000004167
+      }
+    },
+    "prenet/pmpose_all": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 1,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 4.816517460446466,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.3849687000038102
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 1,
+        "near_same_named_lower": 7,
+        "in_image_lower": 152,
+        "median_own_upper_px": 5.716614266484941,
+        "own_upper_preference": 37,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.38470769999548793
+      }
+    },
+    "prenet/rtmo_all_upright": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 7,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 6.4149227356121425,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.38458990000071935
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 3,
+        "near_same_named_lower": 2,
+        "in_image_lower": 152,
+        "median_own_upper_px": 7.844898459125396,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.3860539000015706
+      }
+    },
+    "prenet/rtmo_upper_upright": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 9,
+        "near_same_named_lower": 7,
+        "in_image_lower": 152,
+        "median_own_upper_px": 6.570409845789492,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.38403119999566115
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 0,
+        "near_same_named_lower": 2,
+        "in_image_lower": 152,
+        "median_own_upper_px": 8.87518046550475,
+        "own_upper_preference": 38,
+        "independent_accuracy": null,
+        "median_gpu_model_seconds": 0.39097240001137834
+      }
+    },
+    "prior_pmpose/no_mask": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 0,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 4.606616086121743,
+        "own_upper_preference": 38,
+        "independent_accuracy": null
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 0,
+        "near_same_named_lower": 1,
+        "in_image_lower": 152,
+        "median_own_upper_px": 5.668445623169843,
+        "own_upper_preference": 37,
+        "independent_accuracy": null
+      }
+    },
+    "prior_pmpose/upper_mask": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 3,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 4.70012665178489,
+        "own_upper_preference": 38,
+        "independent_accuracy": null
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 0,
+        "near_same_named_lower": 1,
+        "in_image_lower": 152,
+        "median_own_upper_px": 5.958382980660044,
+        "own_upper_preference": 38,
+        "independent_accuracy": null
+      }
+    },
+    "prior_pmpose/visibility_mask": {
+      "gym_seated": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 3,
+        "near_same_named_lower": 0,
+        "in_image_lower": 152,
+        "median_own_upper_px": 4.6717086693060095,
+        "own_upper_preference": 38,
+        "independent_accuracy": null
+      },
+      "gym_inverted": {
+        "observations": 19,
+        "target_slots": 38,
+        "lower_coordinates": 152,
+        "knee_near_predicted_head": 0,
+        "near_same_named_lower": 3,
+        "in_image_lower": 152,
+        "median_own_upper_px": 5.894702626189522,
+        "own_upper_preference": 37,
+        "independent_accuracy": null
+      }
+    }
+  },
+  "prior_masked_checkpoint_sha256": "d20133eb2f0c236828bf980d4665a620d42c6b259bb4f443cad8d4491e434264",
+  "limits": [
+    "Two short correlated clip segments, not 42 independent trials",
+    "Upper consistency uses RTMO predictions, not independent identity ground truth",
+    "Knee-head proximity can occur in real grappling; it is not a labelled error rate",
+    "Upright changes context/scale as well as orientation and uses unverified current hips",
+    "GPU times exclude detection, tracking, preprocessing and I/O; prior PMPose is not comparable"
+  ]
+}

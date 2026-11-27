@@ -1,0 +1,112 @@
+{
+  "initial": {
+    "easy_train_clean": {
+      "pairs": 16,
+      "objective": 0.0035617058019852266,
+      "lower_weak_mse": 0.0007715067913522944,
+      "lower_weak_peak_distance_heatmap_median": 3.3839144706726074,
+      "selected_weak_lower_points": 186,
+      "accuracy": null
+    },
+    "easy_train_synthetic_occluded": {
+      "pairs": 16,
+      "objective": 0.003530086192768067,
+      "lower_weak_mse": 0.0007916307731647976,
+      "lower_weak_peak_distance_heatmap_median": 4.7360680103302,
+      "selected_weak_lower_points": 186,
+      "accuracy": null
+    },
+    "contact_train_clean": {
+      "pairs": 12,
+      "objective": 0.0033793865392605462,
+      "lower_weak_mse": 0.0007534543401561677,
+      "lower_weak_peak_distance_heatmap_median": 5.903611660003662,
+      "selected_weak_lower_points": 132,
+      "accuracy": null
+    },
+    "contact_train_synthetic_occluded": {
+      "pairs": 12,
+      "objective": 0.003221466419442246,
+      "lower_weak_mse": 0.00073613802184506,
+      "lower_weak_peak_distance_heatmap_median": 6.646932601928711,
+      "selected_weak_lower_points": 132,
+      "accuracy": null
+    },
+    "old_image_holdout_not_subject_independent_clean": {
+      "pairs": 4,
+      "objective": 0.004274294362403452,
+      "lower_weak_mse": 0.0006586949748452753,
+      "lower_weak_peak_distance_heatmap_median": 2.2360680103302,
+      "selected_weak_lower_points": 42,
+      "accuracy": null
+    },
+    "old_image_holdout_not_subject_independent_synthetic_occluded": {
+      "pairs": 4,
+      "objective": 0.004378770012408495,
+      "lower_weak_mse": 0.0007058699411572888,
+      "lower_weak_peak_distance_heatmap_median": 2.2360680103302,
+      "selected_weak_lower_points": 42,
+      "accuracy": null
+    }
+  },
+  "final": {
+    "easy_train_clean": {
+      "pairs": 16,
+      "objective": 0.00163411587709561,
+      "lower_weak_mse": 0.00063348149342346,
+      "lower_weak_peak_distance_heatmap_median": 2.0,
+      "selected_weak_lower_points": 186,
+      "accuracy": null
+    },
+    "easy_train_synthetic_occluded": {
+      "pairs": 16,
+      "objective": 0.0015937748248688877,
+      "lower_weak_mse": 0.0006587031166418456,
+      "lower_weak_peak_distance_heatmap_median": 2.0,
+      "selected_weak_lower_points": 186,
+      "accuracy": null
+    },
+    "contact_train_clean": {
+      "pairs": 12,
+      "objective": 0.0026149758292982974,
+      "lower_weak_mse": 0.0007791507572013264,
+      "lower_weak_peak_distance_heatmap_median": 8.602325439453125,
+      "selected_weak_lower_points": 132,
+      "accuracy": null
+    },
+    "contact_train_synthetic_occluded": {
+      "pairs": 12,
+      "objective": 0.0025895642465911806,
+      "lower_weak_mse": 0.0007778054714435712,
+      "lower_weak_peak_distance_heatmap_median": 7.071067810058594,
+      "selected_weak_lower_points": 132,
+      "accuracy": null
+    },
+    "old_image_holdout_not_subject_independent_clean": {
+      "pairs": 4,
+      "objective": 0.0021948334760963917,
+      "lower_weak_mse": 0.00059048569528386,
+      "lower_weak_peak_distance_heatmap_median": 2.2360680103302,
+      "selected_weak_lower_points": 42,
+      "accuracy": null
+    },
+    "old_image_holdout_not_subject_independent_synthetic_occluded": {
+      "pairs": 4,
+      "objective": 0.0023143284488469362,
+      "lower_weak_mse": 0.000625456144916825,
+      "lower_weak_peak_distance_heatmap_median": 3.0,
+      "selected_weak_lower_points": 42,
+      "accuracy": null
+    }
+  },
+  "actual_updates": 96,
+  "train_pairs": 28,
+  "trainable_parameters": 2663191,
+  "initial_fingerprint": "71c2bbfc38711d0c966fc8e53980f6de825f3e3cc18a54e934ed8fe4557d43e9",
+  "final_fingerprint": "a574c8f4957fee8f2f03d67c64f0fa9da5df46598399c4f62707e3182cc75adf",
+  "head_changed": true,
+  "original_model_unchanged": true,
+  "accuracy": null,
+  "independent_validation": false,
+  "automatic_deployment": false
+}

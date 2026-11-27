@@ -1,0 +1,173 @@
+{
+  "index": 27,
+  "clip": "gym_inverted",
+  "frame": 11957,
+  "track_ids": [
+    1,
+    2
+  ],
+  "boxes": [
+    [
+      228.66656494140625,
+      61.32543182373047,
+      419.01409912109375,
+      282.27972412109375
+    ],
+    [
+      191.7698211669922,
+      131.35824584960938,
+      478.24267578125,
+      360.0
+    ]
+  ],
+  "identity_verified": false,
+  "independent_accuracy": null,
+  "measurement_eligible": false,
+  "risk_warning": null,
+  "conditions": {
+    "upper_mask": {
+      "prompts": [
+        {
+          "xy": [
+            [
+              361.9165344238281,
+              148.93934631347656
+            ],
+            [
+              368.601806640625,
+              108.05980682373047
+            ],
+            [
+              313.3002014160156,
+              124.12860107421875
+            ]
+          ],
+          "joint_indices": [
+            0,
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        },
+        {
+          "xy": [
+            [
+              295.9442138671875,
+              291.5184326171875
+            ],
+            [
+              375.6996765136719,
+              269.7250061035156
+            ]
+          ],
+          "joint_indices": [
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        }
+      ],
+      "scores": [
+        0.82222980260849,
+        0.8063917756080627
+      ],
+      "decoder_seconds": [
+        0.10396449999825563,
+        0.004617400001734495
+      ],
+      "diagnostics": {
+        "area_px": [
+          16377,
+          12154
+        ],
+        "intersection_px": 20,
+        "pair_mask_iou": 0.0007014836378941461,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    },
+    "visibility_mask": {
+      "prompts": [
+        {
+          "joint_indices": [
+            14,
+            17,
+            19
+          ],
+          "xy": [
+            [
+              307.4888063546894,
+              175.56045474980158
+            ],
+            [
+              339.3962754675638,
+              116.94575445638372
+            ],
+            [
+              344.4911051880596,
+              117.39661046412738
+            ]
+          ],
+          "model_visibility": [
+            0.9935735464096069,
+            0.9931122064590454,
+            0.9918104410171509
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        },
+        {
+          "joint_indices": [
+            9,
+            6,
+            20
+          ],
+          "xy": [
+            [
+              247.67649392473038,
+              241.06188249216314
+            ],
+            [
+              380.5886105718091,
+              271.3811383174422
+            ],
+            [
+              306.404832229147,
+              285.49575490884797
+            ]
+          ],
+          "model_visibility": [
+            0.9757101535797119,
+            0.9636547565460205,
+            0.9557421207427979
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        }
+      ],
+      "scores": [
+        0.8097041845321655,
+        0.8132688403129578
+      ],
+      "decoder_seconds": [
+        0.00846369999635499,
+        0.004944400003296323
+      ],
+      "diagnostics": {
+        "area_px": [
+          15956,
+          13382
+        ],
+        "intersection_px": 51,
+        "pair_mask_iou": 0.0017413869634991634,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    }
+  },
+  "image_encoder_seconds": 0.011236800011829473
+}

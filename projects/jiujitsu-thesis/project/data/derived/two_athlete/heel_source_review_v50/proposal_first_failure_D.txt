@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_source_packet_v50.py", line 161, in <module>
+    a=p.parse_args();prepare(a.root,a.output,Path('output/heel_source_review_v50/screen')) if a.action=='prepare' else propose(a.output)
+                                                                                                                       ^^^^^^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_source_packet_v50.py", line 127, in propose
+    if any(sha(Path(p))!=h for p,h in plan['protected'].items()):raise ValueError('Prior source/model/answer changed')
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_source_packet_v50.py", line 127, in <genexpr>
+    if any(sha(Path(p))!=h for p,h in plan['protected'].items()):raise ValueError('Prior source/model/answer changed')
+           ^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_setup_geometry_probe_v1.py", line 13, in sha
+    with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+         ^^^^^^^^^^^^
+  File "D:\Python311\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output\\heel_source_review_v50\\screen\\receipt.json'

@@ -1,0 +1,129 @@
+{
+  "purpose": "numerical_input_loss_audit_not_accuracy",
+  "mirror_checks": [
+    {
+      "sample_id": "0305648:pose1",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.08714604377746582,
+      "selected_heatmap_mirror_max_abs": 4.887580871582031e-06
+    },
+    {
+      "sample_id": "0305648:pose2",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.07002794742584229,
+      "selected_heatmap_mirror_max_abs": 1.3113021850585938e-06
+    },
+    {
+      "sample_id": "0400453:pose1",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.03501403331756592,
+      "selected_heatmap_mirror_max_abs": 3.039836883544922e-06
+    },
+    {
+      "sample_id": "0400453:pose2",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.03501403331756592,
+      "selected_heatmap_mirror_max_abs": 4.947185516357422e-06
+    },
+    {
+      "sample_id": "0502802:pose1",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.08753502368927002,
+      "selected_heatmap_mirror_max_abs": 1.0132789611816406e-06
+    },
+    {
+      "sample_id": "0502802:pose2",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.052521008998155594,
+      "selected_heatmap_mirror_max_abs": 1.430511474609375e-06
+    },
+    {
+      "sample_id": "0005785:pose1",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.0525209903717041,
+      "selected_heatmap_mirror_max_abs": 2.7418136596679688e-06
+    },
+    {
+      "sample_id": "0005785:pose2",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.07002800703048706,
+      "selected_heatmap_mirror_max_abs": 2.5033950805664062e-06
+    },
+    {
+      "sample_id": "0108132:pose1",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.017507076263427734,
+      "selected_heatmap_mirror_max_abs": 2.682209014892578e-06
+    },
+    {
+      "sample_id": "0108132:pose2",
+      "masks_permute_exactly": true,
+      "input_mirror_max_abs": 0.03501403331756592,
+      "selected_heatmap_mirror_max_abs": 2.6226043701171875e-06
+    }
+  ],
+  "threshold_sensitivity": {
+    "0.3": {
+      "body": 96,
+      "lower": 16
+    },
+    "0.5": {
+      "body": 96,
+      "lower": 16
+    },
+    "0.7": {
+      "body": 93,
+      "lower": 15
+    },
+    "0.9": {
+      "body": 36,
+      "lower": 5
+    }
+  },
+  "crop_overlap": [
+    {
+      "image_id": "0305648",
+      "developer_box_iou": 0.6118535735037769
+    },
+    {
+      "image_id": "0400453",
+      "developer_box_iou": 0.6553497942386831
+    },
+    {
+      "image_id": "0502802",
+      "developer_box_iou": 0.7311827956989247
+    },
+    {
+      "image_id": "0005785",
+      "developer_box_iou": 0.6683722417652702
+    },
+    {
+      "image_id": "0108132",
+      "developer_box_iou": 0.6075216972034716
+    }
+  ],
+  "source_summary": {
+    "status": "complete_loader_validation",
+    "images": 5,
+    "person_samples": 10,
+    "input_variants": 20,
+    "trial_body_points": 96,
+    "trial_lower_body_points": 16,
+    "held_points": 74,
+    "model_prediction_forwards": 0,
+    "optimizer_steps": 0,
+    "training_eligible": 0,
+    "accuracy": null,
+    "model_gradients": false,
+    "source_visibility_rewritten": false,
+    "dummy_loss_is_not_model_accuracy": true,
+    "source_review": "AI_developer_nonblind_not_expert",
+    "remaining": [
+      "usage_scope_review",
+      "separate_weak_optimizer_runner",
+      "independent_BJJ_evaluation"
+    ]
+  },
+  "input_mirror_bitwise_equal": false,
+  "observations": "Small resampling differences remain in mirrored inputs; report values, do not call them model errors. Overlapping developer boxes do not establish identity."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "created": "2026-10-04",
+  "purpose": "new-source inference development comparison, never optimizer training or certified independent evaluation",
+  "selection_before_model_outputs": true,
+  "fractions": [0.10, 0.25, 0.40, 0.55, 0.70, 0.85],
+  "sources": [{
+    "video_id": "qWsxhvpHZ5Q",
+    "url": "https://www.youtube.com/watch?v=qWsxhvpHZ5Q",
+    "title": "K Guard to Leg Attacks by Brian Glick",
+    "channel": "Bernardo Faria BJJ Fanatics",
+    "duration_s": 741,
+    "candidate_environment": "two-person gym instruction, K guard leg attack",
+    "known_participants": ["Brian Glick"],
+    "leakage_group": "glick_faria_instruction_unresolved",
+    "permission": "unverified; public access is not training or republication permission",
+    "discovery_url": "https://www.bjjee.com/articles/brian-glick-shows-heel-hook-attack-from-k-guard-must-learn/",
+    "independent_athletes_verified": false
+  }],
+  "limitations": [
+    "Channel overlaps an earlier source; partner identity and participant overlap unresolved.",
+    "Nonrandom discovery; expert labels absent; no accuracy or injury-risk ground truth.",
+    "Do not optimize, redistribute footage, or infer permission from public access."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "packet_dir": "data/derived/two_athlete/pose_reacquisition_v1/raw_review",
+  "store_dir": "data/annotations/landmark_review_v1",
+  "frames": [30, 120, 180],
+  "radius_px": 20,
+  "methods": [
+    {"method_id": "rtmpose_wholebody", "run_dir": "data/derived/two_athlete/topdown_pose_v1", "format": "topdown"},
+    {"method_id": "maskpose_no_mask", "run_dir": "data/derived/two_athlete/maskpose_v1", "format": "maskpose", "condition": "no_mask"},
+    {"method_id": "maskpose_sam2", "run_dir": "data/derived/two_athlete/maskpose_v1", "format": "maskpose", "condition": "sam2_unverified"},
+    {"method_id": "maskpose_developer_coarse", "run_dir": "data/derived/two_athlete/maskpose_v1", "format": "maskpose", "condition": "developer_coarse"}
+  ]
+}

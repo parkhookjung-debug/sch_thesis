@@ -1,0 +1,66 @@
+{
+  "frames_verified": 181,
+  "batched_equals_uninterrupted": true,
+  "hashes_verified": true,
+  "no_reseed_verified": true,
+  "duplicate_gray_transitions": 2,
+  "initial_counts": {
+    "A": 80,
+    "B": 80
+  },
+  "first_zero_frame": {
+    "A": 52,
+    "B": 82
+  },
+  "samples": [
+    {
+      "source_frame_index": 0,
+      "decoded_pts_s": 0.0,
+      "survivor_counts": {
+        "A": 80,
+        "B": 80
+      }
+    },
+    {
+      "source_frame_index": 30,
+      "decoded_pts_s": 1.001,
+      "survivor_counts": {
+        "A": 10,
+        "B": 3
+      }
+    },
+    {
+      "source_frame_index": 60,
+      "decoded_pts_s": 2.002,
+      "survivor_counts": {
+        "A": 0,
+        "B": 3
+      }
+    },
+    {
+      "source_frame_index": 90,
+      "decoded_pts_s": 3.003,
+      "survivor_counts": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "source_frame_index": 120,
+      "decoded_pts_s": 4.004,
+      "survivor_counts": {
+        "A": 0,
+        "B": 0
+      }
+    },
+    {
+      "source_frame_index": 180,
+      "decoded_pts_s": 6.006,
+      "survivor_counts": {
+        "A": 0,
+        "B": 0
+      }
+    }
+  ],
+  "warning": "Point survival is not identity accuracy."
+}

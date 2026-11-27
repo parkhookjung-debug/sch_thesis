@@ -1,0 +1,1260 @@
+{
+  "saved_statistics_reproduced": true,
+  "click_counts_verified": true,
+  "pooled": {
+    "P1_T1": {
+      "n": 1223,
+      "correct": 778,
+      "position_drift": 158,
+      "missing": 100,
+      "opponent_swap": 187
+    },
+    "P1_T1n1": {
+      "n": 1223,
+      "correct": 785,
+      "position_drift": 148,
+      "missing": 85,
+      "opponent_swap": 205
+    },
+    "P1_T1n3": {
+      "n": 1223,
+      "correct": 810,
+      "position_drift": 158,
+      "missing": 100,
+      "opponent_swap": 155
+    },
+    "P1_T1n5": {
+      "n": 1223,
+      "correct": 846,
+      "position_drift": 144,
+      "missing": 114,
+      "opponent_swap": 119
+    }
+  },
+  "transitions": {
+    "P1_T1n1": {
+      "correct -> correct": 729,
+      "position_drift -> position_drift": 114,
+      "missing -> missing": 61,
+      "correct -> missing": 10,
+      "position_drift -> correct": 23,
+      "opponent_swap -> opponent_swap": 152,
+      "opponent_swap -> correct": 22,
+      "correct -> opponent_swap": 24,
+      "correct -> position_drift": 15,
+      "position_drift -> missing": 9,
+      "missing -> opponent_swap": 17,
+      "missing -> position_drift": 11,
+      "opponent_swap -> position_drift": 8,
+      "missing -> correct": 11,
+      "position_drift -> opponent_swap": 12,
+      "opponent_swap -> missing": 5
+    },
+    "P1_T1n3": {
+      "correct -> correct": 730,
+      "position_drift -> position_drift": 112,
+      "missing -> missing": 66,
+      "position_drift -> correct": 32,
+      "correct -> missing": 12,
+      "correct -> position_drift": 21,
+      "opponent_swap -> opponent_swap": 122,
+      "opponent_swap -> correct": 40,
+      "correct -> opponent_swap": 15,
+      "opponent_swap -> missing": 15,
+      "missing -> position_drift": 15,
+      "missing -> correct": 8,
+      "missing -> opponent_swap": 11,
+      "opponent_swap -> position_drift": 10,
+      "position_drift -> opponent_swap": 7,
+      "position_drift -> missing": 7
+    },
+    "P1_T1n5": {
+      "correct -> correct": 734,
+      "position_drift -> position_drift": 100,
+      "missing -> missing": 69,
+      "position_drift -> correct": 38,
+      "correct -> missing": 11,
+      "correct -> position_drift": 20,
+      "opponent_swap -> opponent_swap": 90,
+      "opponent_swap -> correct": 65,
+      "correct -> opponent_swap": 13,
+      "opponent_swap -> missing": 21,
+      "missing -> position_drift": 13,
+      "missing -> correct": 9,
+      "missing -> opponent_swap": 9,
+      "position_drift -> missing": 13,
+      "opponent_swap -> position_drift": 11,
+      "position_drift -> opponent_swap": 7
+    }
+  },
+  "click_counts": {
+    "1": 66,
+    "3": 129,
+    "5": 147
+  },
+  "no_first_click": {
+    "1": 4,
+    "3": 4,
+    "5": 4
+  },
+  "per_group": {
+    "G01": {
+      "P1_T1": {
+        "n": 67,
+        "correct": 51,
+        "position_drift": 10,
+        "missing": 4,
+        "opponent_swap": 2
+      },
+      "P1_T1n1": {
+        "n": 67,
+        "correct": 52,
+        "position_drift": 9,
+        "missing": 5,
+        "opponent_swap": 1
+      },
+      "P1_T1n3": {
+        "n": 67,
+        "correct": 52,
+        "position_drift": 9,
+        "missing": 5,
+        "opponent_swap": 1
+      },
+      "P1_T1n5": {
+        "n": 67,
+        "correct": 52,
+        "position_drift": 9,
+        "missing": 5,
+        "opponent_swap": 1
+      }
+    },
+    "G03": {
+      "P1_T1": {
+        "n": 96,
+        "correct": 96
+      },
+      "P1_T1n1": {
+        "n": 96,
+        "correct": 94,
+        "opponent_swap": 1,
+        "position_drift": 1
+      },
+      "P1_T1n3": {
+        "n": 96,
+        "correct": 95,
+        "opponent_swap": 1
+      },
+      "P1_T1n5": {
+        "n": 96,
+        "correct": 95,
+        "opponent_swap": 1
+      }
+    },
+    "G04": {
+      "P1_T1": {
+        "n": 83,
+        "opponent_swap": 30,
+        "missing": 17,
+        "correct": 33,
+        "position_drift": 3
+      },
+      "P1_T1n1": {
+        "n": 83,
+        "opponent_swap": 41,
+        "missing": 9,
+        "correct": 28,
+        "position_drift": 5
+      },
+      "P1_T1n3": {
+        "n": 83,
+        "opponent_swap": 31,
+        "missing": 10,
+        "correct": 33,
+        "position_drift": 9
+      },
+      "P1_T1n5": {
+        "n": 83,
+        "opponent_swap": 22,
+        "missing": 21,
+        "correct": 36,
+        "position_drift": 4
+      }
+    },
+    "G05": {
+      "P1_T1": {
+        "n": 82,
+        "position_drift": 24,
+        "correct": 46,
+        "missing": 5,
+        "opponent_swap": 7
+      },
+      "P1_T1n1": {
+        "n": 82,
+        "correct": 50,
+        "position_drift": 19,
+        "opponent_swap": 10,
+        "missing": 3
+      },
+      "P1_T1n3": {
+        "n": 82,
+        "correct": 50,
+        "position_drift": 20,
+        "opponent_swap": 10,
+        "missing": 2
+      },
+      "P1_T1n5": {
+        "n": 82,
+        "correct": 50,
+        "position_drift": 20,
+        "opponent_swap": 10,
+        "missing": 2
+      }
+    },
+    "G08": {
+      "P1_T1": {
+        "n": 78,
+        "correct": 45,
+        "position_drift": 17,
+        "opponent_swap": 6,
+        "missing": 10
+      },
+      "P1_T1n1": {
+        "n": 78,
+        "position_drift": 14,
+        "correct": 49,
+        "missing": 11,
+        "opponent_swap": 4
+      },
+      "P1_T1n3": {
+        "n": 78,
+        "position_drift": 14,
+        "correct": 49,
+        "missing": 11,
+        "opponent_swap": 4
+      },
+      "P1_T1n5": {
+        "n": 78,
+        "position_drift": 14,
+        "correct": 49,
+        "missing": 11,
+        "opponent_swap": 4
+      }
+    },
+    "G09": {
+      "P1_T1": {
+        "n": 58,
+        "opponent_swap": 5,
+        "correct": 44,
+        "position_drift": 9
+      },
+      "P1_T1n1": {
+        "n": 58,
+        "opponent_swap": 6,
+        "correct": 43,
+        "position_drift": 9
+      },
+      "P1_T1n3": {
+        "n": 58,
+        "position_drift": 4,
+        "correct": 49,
+        "opponent_swap": 5
+      },
+      "P1_T1n5": {
+        "n": 58,
+        "position_drift": 4,
+        "correct": 49,
+        "opponent_swap": 5
+      }
+    },
+    "G10": {
+      "P1_T1": {
+        "n": 33,
+        "position_drift": 6,
+        "correct": 15,
+        "opponent_swap": 12
+      },
+      "P1_T1n1": {
+        "n": 33,
+        "opponent_swap": 15,
+        "correct": 15,
+        "position_drift": 3
+      },
+      "P1_T1n3": {
+        "n": 33,
+        "position_drift": 6,
+        "correct": 15,
+        "opponent_swap": 12
+      },
+      "P1_T1n5": {
+        "n": 33,
+        "position_drift": 2,
+        "correct": 31
+      }
+    },
+    "G11": {
+      "P1_T1": {
+        "n": 17,
+        "correct": 16,
+        "position_drift": 1
+      },
+      "P1_T1n1": {
+        "n": 17,
+        "correct": 16,
+        "position_drift": 1
+      },
+      "P1_T1n3": {
+        "n": 17,
+        "correct": 16,
+        "position_drift": 1
+      },
+      "P1_T1n5": {
+        "n": 17,
+        "correct": 16,
+        "position_drift": 1
+      }
+    },
+    "G13": {
+      "P1_T1": {
+        "n": 31,
+        "correct": 30,
+        "position_drift": 1
+      },
+      "P1_T1n1": {
+        "n": 31,
+        "correct": 29,
+        "position_drift": 2
+      },
+      "P1_T1n3": {
+        "n": 31,
+        "correct": 30,
+        "position_drift": 1
+      },
+      "P1_T1n5": {
+        "n": 31,
+        "correct": 30,
+        "position_drift": 1
+      }
+    },
+    "G15": {
+      "P1_T1": {
+        "n": 62,
+        "correct": 54,
+        "opponent_swap": 5,
+        "missing": 1,
+        "position_drift": 2
+      },
+      "P1_T1n1": {
+        "n": 62,
+        "correct": 54,
+        "opponent_swap": 5,
+        "missing": 1,
+        "position_drift": 2
+      },
+      "P1_T1n3": {
+        "n": 62,
+        "correct": 54,
+        "opponent_swap": 5,
+        "missing": 1,
+        "position_drift": 2
+      },
+      "P1_T1n5": {
+        "n": 62,
+        "correct": 54,
+        "opponent_swap": 5,
+        "missing": 1,
+        "position_drift": 2
+      }
+    },
+    "G17": {
+      "P1_T1": {
+        "n": 23,
+        "correct": 22,
+        "position_drift": 1
+      },
+      "P1_T1n1": {
+        "n": 23,
+        "correct": 22,
+        "position_drift": 1
+      },
+      "P1_T1n3": {
+        "n": 23,
+        "correct": 22,
+        "position_drift": 1
+      },
+      "P1_T1n5": {
+        "n": 23,
+        "correct": 22,
+        "position_drift": 1
+      }
+    },
+    "G19": {
+      "P1_T1": {
+        "n": 17,
+        "missing": 4,
+        "opponent_swap": 2,
+        "position_drift": 6,
+        "correct": 5
+      },
+      "P1_T1n1": {
+        "n": 17,
+        "correct": 13,
+        "position_drift": 2,
+        "missing": 1,
+        "opponent_swap": 1
+      },
+      "P1_T1n3": {
+        "n": 17,
+        "missing": 4,
+        "opponent_swap": 2,
+        "correct": 9,
+        "position_drift": 2
+      },
+      "P1_T1n5": {
+        "n": 17,
+        "missing": 4,
+        "opponent_swap": 2,
+        "correct": 9,
+        "position_drift": 2
+      }
+    },
+    "G20": {
+      "P1_T1": {
+        "n": 30,
+        "position_drift": 7,
+        "opponent_swap": 19,
+        "correct": 4
+      },
+      "P1_T1n1": {
+        "n": 30,
+        "position_drift": 10,
+        "correct": 10,
+        "opponent_swap": 10
+      },
+      "P1_T1n3": {
+        "n": 30,
+        "position_drift": 8,
+        "correct": 12,
+        "opponent_swap": 6,
+        "missing": 4
+      },
+      "P1_T1n5": {
+        "n": 30,
+        "position_drift": 8,
+        "correct": 21,
+        "opponent_swap": 1
+      }
+    },
+    "G21": {
+      "P1_T1": {
+        "n": 8,
+        "correct": 4,
+        "missing": 3,
+        "opponent_swap": 1
+      },
+      "P1_T1n1": {
+        "n": 8,
+        "correct": 4,
+        "position_drift": 1,
+        "opponent_swap": 1,
+        "missing": 2
+      },
+      "P1_T1n3": {
+        "n": 8,
+        "correct": 4,
+        "position_drift": 1,
+        "opponent_swap": 1,
+        "missing": 2
+      },
+      "P1_T1n5": {
+        "n": 8,
+        "correct": 4,
+        "position_drift": 1,
+        "opponent_swap": 1,
+        "missing": 2
+      }
+    },
+    "G24": {
+      "P1_T1": {
+        "n": 21,
+        "opponent_swap": 11,
+        "position_drift": 4,
+        "missing": 3,
+        "correct": 3
+      },
+      "P1_T1n1": {
+        "n": 21,
+        "opponent_swap": 14,
+        "position_drift": 4,
+        "missing": 3
+      },
+      "P1_T1n3": {
+        "n": 21,
+        "missing": 11,
+        "opponent_swap": 5,
+        "position_drift": 4,
+        "correct": 1
+      },
+      "P1_T1n5": {
+        "n": 21,
+        "missing": 14,
+        "opponent_swap": 3,
+        "position_drift": 2,
+        "correct": 2
+      }
+    },
+    "G26": {
+      "P1_T1": {
+        "n": 16,
+        "correct": 11,
+        "opponent_swap": 4,
+        "position_drift": 1
+      },
+      "P1_T1n1": {
+        "n": 16,
+        "opponent_swap": 8,
+        "correct": 7,
+        "position_drift": 1
+      },
+      "P1_T1n3": {
+        "n": 16,
+        "opponent_swap": 10,
+        "correct": 5,
+        "position_drift": 1
+      },
+      "P1_T1n5": {
+        "n": 16,
+        "opponent_swap": 7,
+        "correct": 7,
+        "position_drift": 2
+      }
+    },
+    "G27": {
+      "P1_T1": {
+        "n": 11,
+        "opponent_swap": 11
+      },
+      "P1_T1n1": {
+        "n": 11,
+        "opponent_swap": 11
+      },
+      "P1_T1n3": {
+        "n": 11,
+        "opponent_swap": 9,
+        "position_drift": 1,
+        "correct": 1
+      },
+      "P1_T1n5": {
+        "n": 11,
+        "opponent_swap": 9,
+        "position_drift": 1,
+        "correct": 1
+      }
+    },
+    "G30": {
+      "P1_T1": {
+        "n": 32,
+        "correct": 19,
+        "missing": 2,
+        "position_drift": 8,
+        "opponent_swap": 3
+      },
+      "P1_T1n1": {
+        "n": 32,
+        "correct": 25,
+        "position_drift": 4,
+        "opponent_swap": 3
+      },
+      "P1_T1n3": {
+        "n": 32,
+        "position_drift": 6,
+        "opponent_swap": 1,
+        "correct": 25
+      },
+      "P1_T1n5": {
+        "n": 32,
+        "position_drift": 6,
+        "opponent_swap": 1,
+        "correct": 25
+      }
+    },
+    "G32": {
+      "P1_T1": {
+        "n": 29,
+        "opponent_swap": 6,
+        "position_drift": 2,
+        "correct": 21
+      },
+      "P1_T1n1": {
+        "n": 29,
+        "missing": 9,
+        "position_drift": 3,
+        "correct": 14,
+        "opponent_swap": 3
+      },
+      "P1_T1n3": {
+        "n": 29,
+        "missing": 9,
+        "position_drift": 3,
+        "correct": 14,
+        "opponent_swap": 3
+      },
+      "P1_T1n5": {
+        "n": 29,
+        "missing": 9,
+        "position_drift": 3,
+        "correct": 14,
+        "opponent_swap": 3
+      }
+    },
+    "G33": {
+      "P1_T1": {
+        "n": 26,
+        "correct": 12,
+        "missing": 8,
+        "position_drift": 2,
+        "opponent_swap": 4
+      },
+      "P1_T1n1": {
+        "n": 26,
+        "correct": 11,
+        "position_drift": 5,
+        "opponent_swap": 10
+      },
+      "P1_T1n3": {
+        "n": 26,
+        "correct": 11,
+        "position_drift": 5,
+        "opponent_swap": 10
+      },
+      "P1_T1n5": {
+        "n": 26,
+        "correct": 12,
+        "position_drift": 6,
+        "opponent_swap": 8
+      }
+    },
+    "G36": {
+      "P1_T1": {
+        "n": 30,
+        "correct": 26,
+        "position_drift": 4
+      },
+      "P1_T1n1": {
+        "n": 30,
+        "correct": 25,
+        "opponent_swap": 2,
+        "missing": 1,
+        "position_drift": 2
+      },
+      "P1_T1n3": {
+        "n": 30,
+        "correct": 23,
+        "position_drift": 7
+      },
+      "P1_T1n5": {
+        "n": 30,
+        "correct": 24,
+        "position_drift": 6
+      }
+    },
+    "G37": {
+      "P1_T1": {
+        "n": 29,
+        "opponent_swap": 11,
+        "correct": 16,
+        "position_drift": 2
+      },
+      "P1_T1n1": {
+        "n": 29,
+        "opponent_swap": 12,
+        "correct": 15,
+        "position_drift": 2
+      },
+      "P1_T1n3": {
+        "n": 29,
+        "correct": 24,
+        "position_drift": 4,
+        "opponent_swap": 1
+      },
+      "P1_T1n5": {
+        "n": 29,
+        "correct": 24,
+        "position_drift": 4,
+        "opponent_swap": 1
+      }
+    },
+    "G44": {
+      "P1_T1": {
+        "n": 15,
+        "correct": 3,
+        "opponent_swap": 2,
+        "missing": 9,
+        "position_drift": 1
+      },
+      "P1_T1n1": {
+        "n": 15,
+        "correct": 3,
+        "opponent_swap": 2,
+        "missing": 9,
+        "position_drift": 1
+      },
+      "P1_T1n3": {
+        "n": 15,
+        "correct": 3,
+        "opponent_swap": 2,
+        "missing": 9,
+        "position_drift": 1
+      },
+      "P1_T1n5": {
+        "n": 15,
+        "correct": 3,
+        "opponent_swap": 2,
+        "missing": 9,
+        "position_drift": 1
+      }
+    },
+    "G45": {
+      "P1_T1": {
+        "n": 22,
+        "position_drift": 4,
+        "opponent_swap": 7,
+        "correct": 11
+      },
+      "P1_T1n1": {
+        "n": 22,
+        "position_drift": 2,
+        "correct": 12,
+        "opponent_swap": 8
+      },
+      "P1_T1n3": {
+        "n": 22,
+        "position_drift": 1,
+        "correct": 14,
+        "opponent_swap": 7
+      },
+      "P1_T1n5": {
+        "n": 22,
+        "position_drift": 1,
+        "correct": 14,
+        "opponent_swap": 7
+      }
+    },
+    "G55": {
+      "P1_T1": {
+        "n": 13,
+        "correct": 5,
+        "missing": 7,
+        "opponent_swap": 1
+      },
+      "P1_T1n1": {
+        "n": 13,
+        "correct": 5,
+        "missing": 7,
+        "opponent_swap": 1
+      },
+      "P1_T1n3": {
+        "n": 13,
+        "correct": 5,
+        "missing": 7,
+        "opponent_swap": 1
+      },
+      "P1_T1n5": {
+        "n": 13,
+        "correct": 5,
+        "missing": 7,
+        "opponent_swap": 1
+      }
+    },
+    "G71": {
+      "P1_T1": {
+        "n": 42,
+        "correct": 40,
+        "position_drift": 2
+      },
+      "P1_T1n1": {
+        "n": 42,
+        "correct": 40,
+        "position_drift": 2
+      },
+      "P1_T1n3": {
+        "n": 42,
+        "correct": 40,
+        "position_drift": 2
+      },
+      "P1_T1n5": {
+        "n": 42,
+        "correct": 40,
+        "position_drift": 2
+      }
+    },
+    "G72": {
+      "P1_T1": {
+        "n": 17,
+        "opponent_swap": 7,
+        "correct": 7,
+        "position_drift": 3
+      },
+      "P1_T1n1": {
+        "n": 17,
+        "missing": 3,
+        "correct": 10,
+        "opponent_swap": 2,
+        "position_drift": 2
+      },
+      "P1_T1n3": {
+        "n": 17,
+        "missing": 4,
+        "correct": 10,
+        "opponent_swap": 1,
+        "position_drift": 2
+      },
+      "P1_T1n5": {
+        "n": 17,
+        "missing": 4,
+        "correct": 10,
+        "opponent_swap": 1,
+        "position_drift": 2
+      }
+    },
+    "G73": {
+      "P1_T1": {
+        "n": 33,
+        "position_drift": 5,
+        "correct": 17,
+        "opponent_swap": 11
+      },
+      "P1_T1n1": {
+        "n": 33,
+        "position_drift": 5,
+        "correct": 18,
+        "opponent_swap": 10
+      },
+      "P1_T1n3": {
+        "n": 33,
+        "correct": 21,
+        "position_drift": 6,
+        "opponent_swap": 6
+      },
+      "P1_T1n5": {
+        "n": 33,
+        "correct": 25,
+        "position_drift": 5,
+        "opponent_swap": 3
+      }
+    },
+    "G74": {
+      "P1_T1": {
+        "n": 31,
+        "correct": 22,
+        "position_drift": 7,
+        "missing": 2
+      },
+      "P1_T1n1": {
+        "n": 31,
+        "correct": 22,
+        "position_drift": 7,
+        "missing": 2
+      },
+      "P1_T1n3": {
+        "n": 31,
+        "correct": 22,
+        "position_drift": 7,
+        "missing": 2
+      },
+      "P1_T1n5": {
+        "n": 31,
+        "correct": 22,
+        "position_drift": 7,
+        "missing": 2
+      }
+    },
+    "G75": {
+      "P1_T1": {
+        "n": 34,
+        "correct": 29,
+        "position_drift": 4,
+        "opponent_swap": 1
+      },
+      "P1_T1n1": {
+        "n": 34,
+        "correct": 29,
+        "position_drift": 4,
+        "opponent_swap": 1
+      },
+      "P1_T1n3": {
+        "n": 34,
+        "correct": 29,
+        "position_drift": 4,
+        "opponent_swap": 1
+      },
+      "P1_T1n5": {
+        "n": 34,
+        "correct": 29,
+        "position_drift": 4,
+        "opponent_swap": 1
+      }
+    },
+    "G76": {
+      "P1_T1": {
+        "n": 27,
+        "correct": 17,
+        "opponent_swap": 4,
+        "position_drift": 2,
+        "missing": 4
+      },
+      "P1_T1n1": {
+        "n": 27,
+        "position_drift": 2,
+        "opponent_swap": 7,
+        "correct": 17,
+        "missing": 1
+      },
+      "P1_T1n3": {
+        "n": 27,
+        "position_drift": 2,
+        "opponent_swap": 4,
+        "correct": 18,
+        "missing": 3
+      },
+      "P1_T1n5": {
+        "n": 27,
+        "position_drift": 2,
+        "opponent_swap": 4,
+        "correct": 18,
+        "missing": 3
+      }
+    },
+    "G77": {
+      "P1_T1": {
+        "n": 23,
+        "position_drift": 3,
+        "correct": 12,
+        "missing": 7,
+        "opponent_swap": 1
+      },
+      "P1_T1n1": {
+        "n": 23,
+        "position_drift": 2,
+        "correct": 13,
+        "missing": 7,
+        "opponent_swap": 1
+      },
+      "P1_T1n3": {
+        "n": 23,
+        "correct": 14,
+        "position_drift": 2,
+        "missing": 6,
+        "opponent_swap": 1
+      },
+      "P1_T1n5": {
+        "n": 23,
+        "correct": 14,
+        "position_drift": 2,
+        "missing": 6,
+        "opponent_swap": 1
+      }
+    },
+    "G78": {
+      "P1_T1": {
+        "n": 25,
+        "correct": 17,
+        "opponent_swap": 5,
+        "position_drift": 1,
+        "missing": 2
+      },
+      "P1_T1n1": {
+        "n": 25,
+        "correct": 15,
+        "opponent_swap": 6,
+        "position_drift": 2,
+        "missing": 2
+      },
+      "P1_T1n3": {
+        "n": 25,
+        "correct": 15,
+        "opponent_swap": 6,
+        "position_drift": 2,
+        "missing": 2
+      },
+      "P1_T1n5": {
+        "n": 25,
+        "correct": 15,
+        "opponent_swap": 6,
+        "position_drift": 2,
+        "missing": 2
+      }
+    },
+    "G79": {
+      "P1_T1": {
+        "n": 38,
+        "correct": 12,
+        "missing": 11,
+        "position_drift": 9,
+        "opponent_swap": 6
+      },
+      "P1_T1n1": {
+        "n": 38,
+        "correct": 12,
+        "missing": 8,
+        "position_drift": 12,
+        "opponent_swap": 6
+      },
+      "P1_T1n3": {
+        "n": 38,
+        "correct": 12,
+        "missing": 8,
+        "position_drift": 12,
+        "opponent_swap": 6
+      },
+      "P1_T1n5": {
+        "n": 38,
+        "correct": 12,
+        "missing": 8,
+        "position_drift": 12,
+        "opponent_swap": 6
+      }
+    },
+    "G80": {
+      "P1_T1": {
+        "n": 24,
+        "correct": 13,
+        "position_drift": 7,
+        "opponent_swap": 3,
+        "missing": 1
+      },
+      "P1_T1n1": {
+        "n": 24,
+        "correct": 13,
+        "position_drift": 7,
+        "opponent_swap": 3,
+        "missing": 1
+      },
+      "P1_T1n3": {
+        "n": 24,
+        "correct": 13,
+        "position_drift": 8,
+        "opponent_swap": 3
+      },
+      "P1_T1n5": {
+        "n": 24,
+        "correct": 12,
+        "position_drift": 5,
+        "opponent_swap": 3,
+        "missing": 4
+      }
+    }
+  },
+  "group_changes": [
+    {
+      "group": "G01",
+      "n": 67,
+      "correct_diff": 1,
+      "swap_diff": -1
+    },
+    {
+      "group": "G03",
+      "n": 96,
+      "correct_diff": -1,
+      "swap_diff": 1
+    },
+    {
+      "group": "G04",
+      "n": 83,
+      "correct_diff": 3,
+      "swap_diff": -8
+    },
+    {
+      "group": "G05",
+      "n": 82,
+      "correct_diff": 4,
+      "swap_diff": 3
+    },
+    {
+      "group": "G08",
+      "n": 78,
+      "correct_diff": 4,
+      "swap_diff": -2
+    },
+    {
+      "group": "G09",
+      "n": 58,
+      "correct_diff": 5,
+      "swap_diff": 0
+    },
+    {
+      "group": "G10",
+      "n": 33,
+      "correct_diff": 16,
+      "swap_diff": -12
+    },
+    {
+      "group": "G11",
+      "n": 17,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G13",
+      "n": 31,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G15",
+      "n": 62,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G17",
+      "n": 23,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G19",
+      "n": 17,
+      "correct_diff": 4,
+      "swap_diff": 0
+    },
+    {
+      "group": "G20",
+      "n": 30,
+      "correct_diff": 17,
+      "swap_diff": -18
+    },
+    {
+      "group": "G21",
+      "n": 8,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G24",
+      "n": 21,
+      "correct_diff": -1,
+      "swap_diff": -8
+    },
+    {
+      "group": "G26",
+      "n": 16,
+      "correct_diff": -4,
+      "swap_diff": 3
+    },
+    {
+      "group": "G27",
+      "n": 11,
+      "correct_diff": 1,
+      "swap_diff": -2
+    },
+    {
+      "group": "G30",
+      "n": 32,
+      "correct_diff": 6,
+      "swap_diff": -2
+    },
+    {
+      "group": "G32",
+      "n": 29,
+      "correct_diff": -7,
+      "swap_diff": -3
+    },
+    {
+      "group": "G33",
+      "n": 26,
+      "correct_diff": 0,
+      "swap_diff": 4
+    },
+    {
+      "group": "G36",
+      "n": 30,
+      "correct_diff": -2,
+      "swap_diff": 0
+    },
+    {
+      "group": "G37",
+      "n": 29,
+      "correct_diff": 8,
+      "swap_diff": -10
+    },
+    {
+      "group": "G44",
+      "n": 15,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G45",
+      "n": 22,
+      "correct_diff": 3,
+      "swap_diff": 0
+    },
+    {
+      "group": "G55",
+      "n": 13,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G71",
+      "n": 42,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G72",
+      "n": 17,
+      "correct_diff": 3,
+      "swap_diff": -6
+    },
+    {
+      "group": "G73",
+      "n": 33,
+      "correct_diff": 8,
+      "swap_diff": -8
+    },
+    {
+      "group": "G74",
+      "n": 31,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G75",
+      "n": 34,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G76",
+      "n": 27,
+      "correct_diff": 1,
+      "swap_diff": 0
+    },
+    {
+      "group": "G77",
+      "n": 23,
+      "correct_diff": 2,
+      "swap_diff": 0
+    },
+    {
+      "group": "G78",
+      "n": 25,
+      "correct_diff": -2,
+      "swap_diff": 1
+    },
+    {
+      "group": "G79",
+      "n": 38,
+      "correct_diff": 0,
+      "swap_diff": 0
+    },
+    {
+      "group": "G80",
+      "n": 24,
+      "correct_diff": -1,
+      "swap_diff": 0
+    }
+  ],
+  "note": "Exploratory review of saved development predictions. No new bootstrap or multiplicity correction performed."
+}

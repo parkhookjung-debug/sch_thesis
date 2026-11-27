@@ -1,0 +1,61 @@
+{
+  "observations": 42,
+  "inferred_pairs": 38,
+  "withheld_observations": 4,
+  "clips": {
+    "gym_seated": "w-W0ug7Edag",
+    "gym_inverted": "7k9gz9O2CWE"
+  },
+  "conditions": {
+    "no_mask": {
+      "target_slots": 76,
+      "backbone_forwards": 76,
+      "changed_inputs": 0,
+      "sum_model_seconds": 7.825056600006064
+    },
+    "upper_mask": {
+      "target_slots": 76,
+      "backbone_forwards": 76,
+      "changed_inputs": 76,
+      "sum_model_seconds": 8.599696799981757
+    },
+    "visibility_mask": {
+      "target_slots": 76,
+      "backbone_forwards": 76,
+      "changed_inputs": 76,
+      "sum_model_seconds": 8.0949835000647
+    }
+  },
+  "sam_image_encodes": 38,
+  "sam_prompt_decodes": 152,
+  "masks_saved": 152,
+  "median_component_path_seconds": {
+    "gym_seated": {
+      "no_mask": 0.20122220000484958,
+      "upper_mask": 0.3383231999905547,
+      "visibility_mask": 0.4389630999939982
+    },
+    "gym_inverted": {
+      "no_mask": 0.20601359999272972,
+      "upper_mask": 0.3312354000081541,
+      "visibility_mask": 0.4406542999931844
+    }
+  },
+  "timing_excludes_detection_tracking_io": true,
+  "real_time_proven": false,
+  "two_visible_people_screening": "developer raw-image review, not neural person-count guarantee",
+  "independent_accuracy": null,
+  "new_model_loads": 0,
+  "new_model_forwards": 0,
+  "protected_sha256": {
+    "data/derived/two_athlete/models/MaskPose-s-1.1.0.pth": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+    "data/annotations/landmark_review_v1/reviewer_1/head.json": "d83aa4cbf8c27eeb26bb7f28309a807294c6ea0a7407fa385b76c0a2e958a863",
+    "data/annotations/landmark_review_v1/reviewer_2/head.json": "44fa758fbf404d2859585b8a7eca3e0476831d6fba94f480e5a0c1c2d0b4b9cb",
+    "data/annotations/identity_feedback_v1/head.json": "87da71ec527c500819a69584e5fd755a5bf5cba58c299dbda74f2eb9fc3400d5"
+  },
+  "stage_sha256": {
+    "baseline": "30c49e2e31b70a3a73493fe218785543489d10126bd5075584aba90975c4f6a2",
+    "sam": "929a783c97414b5c07d510cc5a4a1e8a358b1153932824700fa88994ac43f8db",
+    "masked": "d20133eb2f0c236828bf980d4665a620d42c6b259bb4f443cad8d4491e434264"
+  }
+}

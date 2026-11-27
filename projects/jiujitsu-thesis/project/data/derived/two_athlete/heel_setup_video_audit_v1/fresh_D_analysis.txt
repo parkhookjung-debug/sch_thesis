@@ -1,0 +1,71 @@
+{
+  "packet_id": "27f4e39990db9c9675570fcabe3de801d5f89633ad6d8e50a667a2be224822a0",
+  "samples": 56,
+  "raw_candidate_count": {
+    "2": 36,
+    "4": 2,
+    "5": 1,
+    "3": 17
+  },
+  "kept_candidate_count": {
+    "2": 52,
+    "3": 4
+  },
+  "statuses": {
+    "unknown_upper_anchors": 24,
+    "geometry_only_unverified": 28,
+    "unknown_person_count": 4
+  },
+  "settings": {
+    "score_min": 0.3,
+    "upper_match_max_px": 40.0,
+    "upper_margin_px": 12.0,
+    "max_gap_s": 0.35,
+    "hand_ankle_distance_torso": 0.35,
+    "leg_distance_torso": 1.2,
+    "dwell_s": 0.4,
+    "clinical_threshold": false,
+    "injury_probability": null,
+    "setup_classifier_trained": false,
+    "role_and_joint_ownership_verified": false,
+    "task": "visible heel-hook setup temporal localization",
+    "primary_mode": "stored video; offline interval localization",
+    "prototype": "causal geometry proxy, not evidence of mechanical restraint or heel grip",
+    "baseline_modes": [
+      "hand_foot_only",
+      "pair_relational_static",
+      "pair_relational_temporal"
+    ]
+  },
+  "proxy_flags": {
+    "hand_foot_only": {
+      "true": 27,
+      "false": 85,
+      "unknown": 112
+    },
+    "pair_relational_static": {
+      "true": 27,
+      "false": 85,
+      "unknown": 112
+    },
+    "pair_relational_temporal": {
+      "true": 21,
+      "false": 91,
+      "unknown": 112
+    }
+  },
+  "inference_total_s": 22.52860179997515,
+  "inference_mean_s": 0.40229646071384195,
+  "timing_scope": "CPU preprocess/forward/decode only; not end-to-end realtime latency",
+  "expert_interval_count": 0,
+  "setup_accuracy": null,
+  "injury_probability": null,
+  "training_steps": 0,
+  "limitations": [
+    "Development source previously adapted; no independent test",
+    "Proximity does not prove heel grip or leg restraint",
+    "Joint ownership/side and local track IDs unverified",
+    "No event references; counts are not accuracy",
+    "Raw contact sheet screening does not guarantee every native frame is cut-free"
+  ]
+}

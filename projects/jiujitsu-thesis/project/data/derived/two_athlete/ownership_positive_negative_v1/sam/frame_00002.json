@@ -1,0 +1,128 @@
+{
+  "prompts": [
+    {
+      "xy": [
+        [
+          154,
+          611
+        ],
+        [
+          242,
+          546
+        ],
+        [
+          107,
+          613
+        ],
+        [
+          426,
+          528
+        ],
+        [
+          528,
+          560
+        ],
+        [
+          565,
+          626
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "joint_indices": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "owner_verified": false,
+      "selected_by": "codex_visual_developer",
+      "not_anatomical_landmarks": true,
+      "policy": "positive_negative"
+    },
+    {
+      "xy": [
+        [
+          426,
+          528
+        ],
+        [
+          528,
+          560
+        ],
+        [
+          565,
+          626
+        ],
+        [
+          154,
+          611
+        ],
+        [
+          242,
+          546
+        ],
+        [
+          107,
+          613
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "joint_indices": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "owner_verified": false,
+      "selected_by": "codex_visual_developer",
+      "not_anatomical_landmarks": true,
+      "policy": "positive_negative"
+    }
+  ],
+  "sam_model_scores": [
+    0.5860005617141724,
+    0.5289536118507385
+  ],
+  "mask_diagnostics": {
+    "area_px": [
+      48522,
+      39887
+    ],
+    "intersection_px": 26273,
+    "pair_mask_iou": 0.42283056521179346,
+    "identity_verified": false,
+    "not_ground_truth_metric": true
+  },
+  "identity_verified": false,
+  "automatic_masks_from_box_assisted_pose": false,
+  "developer_assisted": true,
+  "prompt_condition": "positive_negative",
+  "video_id": "msa-iDEgKUs",
+  "source_frame_index": 434,
+  "not_ground_truth": true,
+  "elapsed_seconds": 0.9808832999842707,
+  "files": {
+    "mask_00002_A.png": "fa7a6909c5b3f7e9351c53cea31ef6aa4204488afd2755b568529d1ce0e44431",
+    "mask_00002_B.png": "47827d5157ba1a6df16a25a1888bcc00f23560a8ba4d51c6d64ba5d22e917e27",
+    "frame_00002.jpg": "84471d1c6031eb7c157e0b57d200b4bc699a4c36a47d5cb02527cf59d6e18333"
+  },
+  "preview_sha256": "84471d1c6031eb7c157e0b57d200b4bc699a4c36a47d5cb02527cf59d6e18333"
+}

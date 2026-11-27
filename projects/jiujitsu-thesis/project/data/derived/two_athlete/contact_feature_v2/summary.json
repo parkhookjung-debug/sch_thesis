@@ -1,0 +1,54 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 80,
+    "checkpoint_every": 20,
+    "head_lr": 0.0001,
+    "feature_lr": 1e-05,
+    "grad_clip": 1.0,
+    "feature_scope": "stage4[-1].branches[0] convolution weights only",
+    "batch_norm": "all statistics and affine parameters frozen",
+    "external_indices": [
+      2,
+      11,
+      20,
+      23,
+      32,
+      41
+    ],
+    "independent_accuracy": null,
+    "automatic_deployment": false
+  },
+  "training_frames": 14,
+  "new_frames": 6,
+  "new_verified_athlete_groups": 0,
+  "AI_regions_training_only": true,
+  "training_fit_only": {
+    "frozen_grouped": {
+      "partial_region_mse": 0.06827639588820082,
+      "teacher_anchor": 0.0,
+      "weak_ownership_margin": 0.024698660426240946
+    },
+    "head_only": {
+      "partial_region_mse": 0.06663703665669475,
+      "teacher_anchor": 1.4096312172893835e-05,
+      "weak_ownership_margin": 0.02518008978638266
+    },
+    "feature_branch": {
+      "partial_region_mse": 0.06628119506474052,
+      "teacher_anchor": 1.4310565380323429e-05,
+      "weak_ownership_margin": 0.025098375044763088
+    }
+  },
+  "actual_full_model_cache_forwards": 40,
+  "optimizer_updates": {
+    "head_only": 80,
+    "feature_branch": 80
+  },
+  "external_development_pairs": 6,
+  "equal_updates_not_equal_compute": true,
+  "default_pipeline_changed": false,
+  "independent_accuracy": null,
+  "clinical_angles": null,
+  "risk_warning": null
+}

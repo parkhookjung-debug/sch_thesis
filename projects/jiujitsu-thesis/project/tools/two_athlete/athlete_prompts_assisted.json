@@ -1,0 +1,36 @@
+{
+  "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+  "frame_size": [1280,720],
+  "source_frame_index": 0,
+  "annotation_type": "developer visual prompts; corrections selected after examining failed automatic run; NOT evaluation ground truth",
+  "athletes": [
+    {"id":"A","description":"pink shorts","points":[[490,90],[450,245],[356,515],[701,295]],"labels":[1,1,1,0]},
+    {"id":"B","description":"dark shorts","points":[[701,295],[690,480],[694,581],[450,245]],"labels":[1,1,1,0]}
+  ],
+  "corrections": [
+    {"source_frame_index":480,"athletes":[
+      {"id":"A","points":[[787,180],[805,427],[861,319],[655,331]],"labels":[1,1,1,0]},
+      {"id":"B","points":[[655,331],[417,450],[549,190],[787,180]],"labels":[1,1,1,0]}]},
+    {"source_frame_index":599,"athletes":[
+      {"id":"A","points":[[673,136],[871,300],[819,210],[270,300]],"labels":[1,1,1,0]},
+      {"id":"B","points":[[270,300],[207,206],[561,309],[673,136]],"labels":[1,1,1,0]}]},
+    {"source_frame_index":719,"athletes":[
+      {"id":"A","points":[[648,280],[682,385],[548,216],[451,107],[556,40],[480,80]],"labels":[1,1,1,0,0,0]},
+      {"id":"B","points":[[451,107],[556,40],[480,80],[648,280],[682,385],[548,216]],"labels":[1,1,1,0,0,0]}]},
+    {"source_frame_index":959,"athletes":[
+      {"id":"A","points":[[653,410],[619,487],[621,535],[754,278]],"labels":[1,1,1,0]},
+      {"id":"B","points":[[754,278],[883,521],[986,512],[653,410]],"labels":[1,1,1,0]}]},
+    {"source_frame_index":1199,"athletes":[
+      {"id":"A","points":[[401,475],[527,330],[414,428],[851,226]],"labels":[1,1,1,0]},
+      {"id":"B","points":[[851,226],[887,383],[773,455],[527,330]],"labels":[1,1,1,0]}]},
+    {"source_frame_index":1439,"athletes":[
+      {"id":"A","points":[[469,410],[679,402],[396,382],[779,254]],"labels":[1,1,1,0]},
+      {"id":"B","points":[[779,254],[729,172],[906,451],[469,410]],"labels":[1,1,1,0]}]},
+    {"source_frame_index":1798,"athletes":[
+      {"id":"A","points":[[715,490],[865,487],[617,414],[945,200]],"labels":[1,1,1,0]},
+      {"id":"B","points":[[945,200],[1020,340],[1110,500],[715,490]],"labels":[1,1,1,0]}]},
+    {"source_frame_index":2098,"athletes":[
+      {"id":"A","points":[[480,100],[480,340],[520,535],[1190,300]],"labels":[1,1,1,0]},
+      {"id":"B","points":[[1190,80],[1190,300],[1190,520],[480,340]],"labels":[1,1,1,0]}]}
+  ]
+}

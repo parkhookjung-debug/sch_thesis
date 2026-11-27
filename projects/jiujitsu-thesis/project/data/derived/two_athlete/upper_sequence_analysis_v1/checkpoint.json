@@ -1,0 +1,76 @@
+{
+  "provenance": {
+    "sequence_plan_sha256": "06b9f5ef6ebbee581ba5c7c972a9be08b948f1d3e137945f2eaa722875121e0c",
+    "inference_checkpoint_sha256": "08a1b80b0038a851acb0366845b3e1539909033ff141b772a5379ba6c2ba9fd1",
+    "review_sha256": "0337f57e778b8a9b91c9c9a54fd90939397bb09498296df687abf64034631bbc",
+    "settings": {
+      "max_gap_s": 0.45,
+      "max_upper_distance": 0.8,
+      "assignment_margin": 0.15,
+      "confirmation_observations": 3,
+      "max_lower_speed_scales_s": 6.0,
+      "scale_ratio_limit": 2.0,
+      "motion_model": "last observed upper joints",
+      "interpolation": false,
+      "athlete_pair_selection": false
+    },
+    "group_settings": {
+      "score_threshold": 0.3,
+      "min_shoulder_px": 4.0,
+      "upper_distance": 0.3,
+      "lower_distance": 0.3,
+      "lower_conflict_distance": 0.35,
+      "lower_control_min_shared": 3,
+      "clustering": "complete",
+      "averaging": false
+    },
+    "code_hashes": {
+      "upper_sequence_experiment.py": "623b508c365a93eaaa2c27685c4e260e4008e71be28446fa671187bf1f0580c4",
+      "upper_sequence_tracker.py": "21db92c19ea286b5c353c48fddfc168d7c067c0877c070379d6ac37b6e037c8b",
+      "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6",
+      "environment_pose_probe.py": "66585b6e7d5b23eaece41020c726daaf75f2f6361d26615ec51a07977b5da640",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    }
+  },
+  "files": {
+    "upper_sequence_experiment.py": "623b508c365a93eaaa2c27685c4e260e4008e71be28446fa671187bf1f0580c4",
+    "upper_sequence_tracker.py": "21db92c19ea286b5c353c48fddfc168d7c067c0877c070379d6ac37b6e037c8b",
+    "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6",
+    "environment_pose_probe.py": "66585b6e7d5b23eaece41020c726daaf75f2f6361d26615ec51a07977b5da640",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+    "review_snapshot.json": "0337f57e778b8a9b91c9c9a54fd90939397bb09498296df687abf64034631bbc",
+    "plan_snapshot.json": "06b9f5ef6ebbee581ba5c7c972a9be08b948f1d3e137945f2eaa722875121e0c",
+    "gym_seated.json": "e71ddb436b182045376c4bc333f5fe6e1938fed9162fc434a02a1252b06bcd7b",
+    "gym_seated.gif": "d74a67a2bc8111e60b1dd1afcdf3c2f95e5adb12c2afa70085cbf5025870e794",
+    "gym_seated_example.jpg": "31055afb26a1a8055d85f4a453f69196213c7b0d1c76644cb94472c4bce4d0f3",
+    "gym_seated_1.jpg": "1d093f829069a76109bf14b89f763dd8b84739fa50e7362cb38467e6d3c7b0cc",
+    "gym_seated_2.jpg": "822d95e1b84043cacab8b9096a6a76d569f947f04a2e18df19770118af58e454",
+    "gym_seated_3.jpg": "9a9b7e1bbaec14c38403e697b7bd30476504feaafeef1564e0a739e30591a7e0",
+    "gym_inverted.json": "3812f96f650207858004e4b5d05b107a07536b8959ef24d00ea34f1dff3b7909",
+    "gym_inverted.gif": "7ae04fc60b46d009e9355d9e92ecade42ddf4f0156a0daf480c2ecc6b1736197",
+    "gym_inverted_example.jpg": "3ae6c63a4a1c016b0a1fc91a60c735ca8ba312a51158111443d2ed95a2f49eca",
+    "gym_inverted_1.jpg": "2a514fb8504ba5a42d06af586842cea0634f75824fc5ebc9c10de79c5b09a8ce",
+    "gym_inverted_2.jpg": "517b9de8ac4318f08ca8d1c8b31d7849752b015a4632c86cad633b3ec73af0a3",
+    "gym_inverted_3.jpg": "05e89b505f78558156c8cd5cf00b527c541339461a74592bd112939431355301",
+    "competition_referee.json": "17c9b6dc28a6f0431b8c827888ad0f7d5b27cde57dcc0c0d6b404249e7b54b48",
+    "competition_referee.gif": "d4e007db65115729e9eb0bdd6af17a76a9ee9be7a9ecae8ac8faf65a81a6367b",
+    "competition_referee_example.jpg": "14c7545b254ed693fb8032427eb32c9e77bf125b15dfca78f3a420d4aabb6c59",
+    "competition_referee_1.jpg": "a8416a429f9e9155d6d959c5243d2545048620a8e1386c6a567e72cb924215c0",
+    "competition_referee_2.jpg": "a93569535e2b8ad6a8293267814cf0f4e18592e7cd5b9ebee620de1a28f0b06a",
+    "competition_referee_3.jpg": "db4d0dbfd0213d0978a0bc0463aa196ce5c1079e0252f9e059a8af89442ca2cc",
+    "competition_merged.json": "648dd49b784f5bdd5eca0e4547538c5a4a14d1299b47da2bb1e5b569a6e44d27",
+    "competition_merged.gif": "d7770cad382b6cf1dc84aa03f922c65b49d9ce9a8c932f403e5ec383202ce104",
+    "competition_merged_example.jpg": "d2f8427316d1dff591d3e20c30e0a89bb025809e52a5a95c446dbea86fef076c",
+    "competition_merged_1.jpg": "46bc018607476292675ee8c35b4f413d2e553c1d3ea0b8545971fa577b6def60",
+    "competition_merged_2.jpg": "5ce7859f16e663f8dabf6e92f5ee5a24edc9e5165d10e4d6292d16c18edb3a09",
+    "competition_merged_3.jpg": "8e5093cb8c6425f22a2c50dba98076f8ac353a5bae4265bb4772d1cb1b9fd795",
+    "summary.json": "17681157dd5c63330bc66dd2479cb0d1c006c6909d0a9e27237de0ac40344a73"
+  },
+  "completed": [
+    "gym_seated",
+    "gym_inverted",
+    "competition_referee",
+    "competition_merged"
+  ],
+  "status": "complete"
+}

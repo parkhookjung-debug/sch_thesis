@@ -1,0 +1,46 @@
+{
+  "initial": {
+    "weak_train": {
+      "pairs": 16,
+      "objective": 0.0035617058019852266,
+      "weak": 0.0021523383911699057,
+      "lower_weak": 0.0007715067913522944,
+      "ownership_ranking": 0.2818734925240278,
+      "selected_weak_negatives": 132
+    },
+    "image_holdout_not_subject_independent": {
+      "pairs": 4,
+      "objective": 0.004274294362403452,
+      "weak": 0.0021850745542906225,
+      "lower_weak": 0.0006586949748452753,
+      "ownership_ranking": 0.4178439602255821,
+      "selected_weak_negatives": 20
+    }
+  },
+  "final": {
+    "weak_train": {
+      "pairs": 16,
+      "objective": 0.0013945451719337143,
+      "weak": 0.0010837031295523047,
+      "lower_weak": 0.0006018844396749046,
+      "ownership_ranking": 0.06158930971287191,
+      "selected_weak_negatives": 132
+    },
+    "image_holdout_not_subject_independent": {
+      "pairs": 4,
+      "objective": 0.0018832100904546678,
+      "weak": 0.0012474612449295819,
+      "lower_weak": 0.0005643983895424753,
+      "ownership_ranking": 0.12594949640333652,
+      "selected_weak_negatives": 20
+    }
+  },
+  "trainable_parameters": 34816,
+  "base_model_unchanged": true,
+  "initial_adapter_fingerprint": "007c3be7e2d46075c1c9eb9ca286f090953c5b7c4c82878d034e40556063885b",
+  "final_adapter_fingerprint": "a4fd8eabcff15f4696a60eb4ed5c761602115f7eb398ed682db930d93f6a6e4e",
+  "actual_updates": 96,
+  "accuracy": null,
+  "independent_validation": false,
+  "automatic_deployment": false
+}

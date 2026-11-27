@@ -1,0 +1,780 @@
+{
+  "files": 193,
+  "bytes": 2798068388,
+  "all_sha_equal": true,
+  "protected_originals_unchanged": true,
+  "installed": [
+    {
+      "path": "tools\\two_athlete\\rotation_occlusion_v1.py",
+      "sha256": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1"
+    },
+    {
+      "path": "tools\\two_athlete\\rotation_occlusion_audit_v1.py",
+      "sha256": "3ac509b9da1e5c5ca46f12cde6c1a850aa2f17133c20f0cb9313d099010818c1"
+    },
+    {
+      "path": "tools\\two_athlete\\rotation_occlusion_review_v1.py",
+      "sha256": "63f4a59cc229b74eeafbb0dc40c12b0fda9edaf291c05e9c9556722802257b2e"
+    },
+    {
+      "path": "tools\\two_athlete\\test_rotation_occlusion_v1.py",
+      "sha256": "0413b927a5b2f50056bbdb22069fc3a9256fe1fffc0cafe0b7253383a24de7c8"
+    },
+    {
+      "path": "tools\\two_athlete\\instructional_sources_v1.json",
+      "sha256": "5d36f03e494b129b63b5c5267cf8ccc444098d308c7390bf437374da0026c70d"
+    },
+    {
+      "path": "tools\\two_athlete\\open_guard_acquire_v1.py",
+      "sha256": "3b4ce2c97655fa232e2a9b6e43e4b71bc52df8ff41d6bf87626584f75b06a9ff"
+    },
+    {
+      "path": "tools\\two_athlete\\open_guard_training_v1.py",
+      "sha256": "479e34dd6d6ad28b49aaf4e804d15cd0d2bee617bf71a1c7e4a53271185642aa"
+    },
+    {
+      "path": "tools\\two_athlete\\open_guard_audit_v1.py",
+      "sha256": "275c689de8820d37fb6153231108076c9cd80ffde679d2237df1b8688253b8f7"
+    },
+    {
+      "path": "tools\\two_athlete\\open_guard_labels_v1.json",
+      "sha256": "74337254c01eace729eec1ecfcc263b3d38fd906218ae06c53e3859e34234262"
+    },
+    {
+      "path": "tools\\two_athlete\\test_open_guard_training_v1.py",
+      "sha256": "ca467563184328183ff0f62e00a9960303df2f0beef1afccc0be681ed10a1518"
+    },
+    {
+      "path": "configs\\rotation_occlusion_failed_prepare_v1.json",
+      "sha256": "a99ed510e876f0303832f5387293ff6dbd058c3a99d43d039e5576c291a3bbdf"
+    },
+    {
+      "path": "docs\\rotation_occlusion_v1.md",
+      "sha256": "baa903d912e1cc99b2f3ffdc6fa7c71be81f567da2757455188397004415504b"
+    },
+    {
+      "path": "configs\\rotation_occlusion_verify_v1.json",
+      "sha256": "9ee2abab16560d805ab13f015669fdbc358d6918ab4fa362de4598815cfa9536"
+    },
+    {
+      "path": "docs\\open_guard_training_v1.md",
+      "sha256": "024d679331a20c7d01d19ecf14cfcea6ab9abd7fd751738cec5fbec08ba13bcb"
+    },
+    {
+      "path": "RESUME.md",
+      "sha256": "8b216692b349067f16e6834cad40e8b4f9037baf6687f4abb288aa8c8de33f50"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\aug_example_000.jpg",
+      "sha256": "cea50ddbf2e17b7a7e85638bd916f518d8e76151de8f47ed2521dd2bc1fe3264"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\aug_example_006.jpg",
+      "sha256": "e47dceb7d96df2a8fab9120ee7fb449f3cee41b742f06c85e2e42b57bb5ab8d1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\aug_example_012.jpg",
+      "sha256": "7b34b78e625194b47f3d84f1d579dfc1e408f0acfc9ff21d35b0797512a89073"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\aug_example_020.jpg",
+      "sha256": "6ce2206858e2c1a2eaf38bda41cf4aead1dddd917e78f4833e43805e7bf35a5a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\aug_example_026.jpg",
+      "sha256": "86747d191d038b2c30127bb94efc8ede5cb4a7086d8e7707b82d60a4236a72ed"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\comparison_002.jpg",
+      "sha256": "8b4c594c00c6ba66f89c007271244c0025f045a4fe325ca5008f0a568ae9186f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\comparison_011.jpg",
+      "sha256": "9dd3d4ac8a46aa64f4e3f67f8633728e0439315af49aae839b737a2e9112ad97"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\comparison_020.jpg",
+      "sha256": "517d802118181908678a3dd0552ce88599276956bfc5d76a3d4653d2b6bf5678"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\comparison_023.jpg",
+      "sha256": "aec99101c8f66302230218412a6b38923219b791976ac76610ceb19ba9e6e64f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\comparison_032.jpg",
+      "sha256": "c70d15673caced5366895320e4df3e75859a6f9e4e36aa21b163bb25dacd9335"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\comparison_041.jpg",
+      "sha256": "df0010bcb24fb996292bc79101fb7ea5991434251eb2883b2aed0f2eb45265e4"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\external_002.json",
+      "sha256": "857b7f4cd4a3b74f5bbbab36f6e2628183fddd2f240887f6d82f921cafe0111b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\external_011.json",
+      "sha256": "e086a06b4551a3fd0c171f43bf9c9fff157a880211f1ad2e4d86dcd1d6d55f07"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\external_020.json",
+      "sha256": "346cb5ce0435a6e794d36d294c1f46697fd17ac01674c0c57c5c3ff78ef11cfd"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\external_023.json",
+      "sha256": "1d633f9f980a09506054b299af435773d455b3c608b7f684725f81016dd6d58b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\external_032.json",
+      "sha256": "171eee1fae3e0d394442f97599f5103d2ca23365b6d3f62a387ce5c2cf34fa22"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\external_041.json",
+      "sha256": "a409d130c3286fef505fed593fead2312c53efd8194f65c0093ce806f8d31d4a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\prepared.json",
+      "sha256": "f36ad9008c49390265435da75c88d99cba31ee1a69de63591ea2610b7879b270"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\report_manifest.json",
+      "sha256": "0fa847836cf469cd21c3b64de7f5bdf028fce679a70f8dae98daa27b97b906df"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\summary.json",
+      "sha256": "839459c9339f62f4e8d8f46b34891604006a767eb03c8855f26b7840074861e5"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_000.pt",
+      "sha256": "0285975b0d84ab724e370de7841561d45351113113038965fb2b044a9d32baa1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_001.pt",
+      "sha256": "40d6aec79ff4985cfb0fd5c5d6424eb4665c786c24fa448bbc0890218ad3a750"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_002.pt",
+      "sha256": "2096ae6abd05a07635a38c79b7ff92c7669d5e970f117b759925d01f8b8eb737"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_003.pt",
+      "sha256": "1fb74128a53493fc0b730b0897d0bea390434617b6598a15e02ef3bfc54525ce"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_004.pt",
+      "sha256": "fea6952ed864738c8188fdc704d4f95dc8f876eb9e366fa05ccfcefb3d8dcc1d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_005.pt",
+      "sha256": "4efce49ecdef48982aa1d70828e794a4abe7b23fc9b58022ea4508dc683a23e5"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_006.pt",
+      "sha256": "5c4309e97108d73ed4804903c041734dca7e153913f338e85465bbb93503b800"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_007.pt",
+      "sha256": "754a8facbb0d41853b32da51f8723d7bfd499ee77ee6e06a49c4af3a07fd406f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_008.pt",
+      "sha256": "a4fee5c986fe3d652809bca862bdbbac436a1b78cc00b6711705390560885d24"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_009.pt",
+      "sha256": "e7116580fa1f286d6d5a9bd14dc4c2a5085e6ac410bb806dba84675c2239ce2a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_010.pt",
+      "sha256": "b3f50c53f591a8a58d62d82572e1b002bfd9fe2b0f9a7534023aac520af374ac"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_011.pt",
+      "sha256": "2add21fe61a978d0bcfaad58d95c241d4299f2c95c10df52c3f4e7fb0a2153d0"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_012.pt",
+      "sha256": "61bb3de1814016c4af11ed4fbdc0409557fd25580eaefa7c0dc296fbed6b357b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_013.pt",
+      "sha256": "e485c445027b779e1620360b21e72612c666e0b69d657a4d19ac1c1997aef54b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_014.pt",
+      "sha256": "79a0ca24d8bc7ee6ae3f502d34dae8198944b23aafa5a2446dd8f642704b95dc"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_015.pt",
+      "sha256": "d6dc671f56c3a2ad957acc22f3ec1fb53a9c46499284bcecaec5982c99ee5ef6"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_016.pt",
+      "sha256": "bb3e26ac53ccabaf0905789ad9020747c5a04a3a4201676e9e44d17d59db4c52"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_017.pt",
+      "sha256": "98abb06d55ca5c055e76a1dd120aff1e271dd11a3175b6222f01750fddd1f0d0"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_018.pt",
+      "sha256": "e0ace3b16006fafc1b0f726ac0127b2e97f3e343116219e1a06a8fe80e2658e9"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_019.pt",
+      "sha256": "cf3fe8182fa18efc8c5490b0dfc26e984611326a980c223db6a151016b9fb0a6"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_020.pt",
+      "sha256": "5f02963747810d2b2b19f610139c41a5625361e92845d6e1d3e5b7ed115cd7a2"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_021.pt",
+      "sha256": "7e1603d8b186c0628157c8cb617f75ca38ec58a1d5980d194cd716e4f9700f2f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_022.pt",
+      "sha256": "dc17e0767b0ecd40d208dcf319bb849ff7f92af3ab84ecb0f5fc24ab3581e729"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_023.pt",
+      "sha256": "71f063c6e301cb16fde68f0ddd7df4706e82556d5a8f3c34da06be99ada27a3a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_024.pt",
+      "sha256": "4251fd05aeea05f5a0455c3872a1e3f080caabcd51da9aa9a9f3c3e930c1de63"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_025.pt",
+      "sha256": "b05ab94b1b56055abc28eae8884604a76a60a7c39b546d7c1c01f4c711657b99"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_026.pt",
+      "sha256": "9d6c04f769b0d4030d2b9b33ad8be52b24301453450dbacfea5130c9f06d21df"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\aug_027.pt",
+      "sha256": "3f85a79a8e9c29ac15db5feb6934dd44850ccf1d9693e37b745e6948e5c35bd0"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\cache\\progress.json",
+      "sha256": "b627ff472cb2a966bcfbd7c594ad1ebe1c75c533ef6dc6afdbc401c6d07b5f5e"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\head_clean\\progress.json",
+      "sha256": "78420c03406d35a8b786474c0670f287f71ea6b3a87cef7a1f0f10cd873103be"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\head_clean\\state_020.pt",
+      "sha256": "5d7bd01d43652717da5c460ad57fd616c9a3029aea1539bb9d37274f13f2d093"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\head_clean\\state_040.pt",
+      "sha256": "a331aa9155b7f2d4991aa632dc296fb15e3da743e3b020183cfbe374310b9c8d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\head_clean\\state_080.pt",
+      "sha256": "21101b589f8c6b4b7911a4bc11ee0be61ce5950863e2e466a670a332f7634d02"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_augmented\\progress.json",
+      "sha256": "c1025cbeb3cb45e02cad142e2916d9970612445f0182aef8a9fffa025083bb64"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_augmented\\state_020.pt",
+      "sha256": "ed20d41a3d219b1a755c3e67317d450548171e932c347a94886ea5e9c4bab68d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_augmented\\state_040.pt",
+      "sha256": "efb1ae2b40a41d53d86149eb26f6019dd91b556e0e004b91a527f2643e57847d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_augmented\\state_080.pt",
+      "sha256": "2e92f5dff91c0eada7dac70e28ef9c55d6c0b994f3ec1b18629713c2d6c51ba5"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_clean\\progress.json",
+      "sha256": "cfee4b1733a3db4d10729583208a7aaeea1134c15ead8fbeaa9951de56a7630f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_clean\\state_020.pt",
+      "sha256": "145b862c8208cf481ce447e9d54967181595266c6e7cd2557236204d63ffa33b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_clean\\state_040.pt",
+      "sha256": "914e123e704341e59ddf98ba2ade7f8c580b55b10547afbe765f8e6a0a26aea5"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1_verified\\module_clean\\state_080.pt",
+      "sha256": "22d86b43d63479531b893a0fdb90abf6818c84a4ca0dcc275bb3b1b3b1a9d06a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\aug_example_000.jpg",
+      "sha256": "cea50ddbf2e17b7a7e85638bd916f518d8e76151de8f47ed2521dd2bc1fe3264"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\aug_example_006.jpg",
+      "sha256": "e47dceb7d96df2a8fab9120ee7fb449f3cee41b742f06c85e2e42b57bb5ab8d1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\aug_example_012.jpg",
+      "sha256": "7b34b78e625194b47f3d84f1d579dfc1e408f0acfc9ff21d35b0797512a89073"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\aug_example_020.jpg",
+      "sha256": "6ce2206858e2c1a2eaf38bda41cf4aead1dddd917e78f4833e43805e7bf35a5a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\aug_example_026.jpg",
+      "sha256": "86747d191d038b2c30127bb94efc8ede5cb4a7086d8e7707b82d60a4236a72ed"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\prepared.json",
+      "sha256": "4222994cc744960cba7545c62564477ff364c2f2a040d69377d7fda2d5d9f6b9"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_000.pt",
+      "sha256": "0285975b0d84ab724e370de7841561d45351113113038965fb2b044a9d32baa1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_001.pt",
+      "sha256": "40d6aec79ff4985cfb0fd5c5d6424eb4665c786c24fa448bbc0890218ad3a750"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_002.pt",
+      "sha256": "2096ae6abd05a07635a38c79b7ff92c7669d5e970f117b759925d01f8b8eb737"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_003.pt",
+      "sha256": "1fb74128a53493fc0b730b0897d0bea390434617b6598a15e02ef3bfc54525ce"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_004.pt",
+      "sha256": "fea6952ed864738c8188fdc704d4f95dc8f876eb9e366fa05ccfcefb3d8dcc1d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_005.pt",
+      "sha256": "4efce49ecdef48982aa1d70828e794a4abe7b23fc9b58022ea4508dc683a23e5"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_006.pt",
+      "sha256": "5c4309e97108d73ed4804903c041734dca7e153913f338e85465bbb93503b800"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_007.pt",
+      "sha256": "754a8facbb0d41853b32da51f8723d7bfd499ee77ee6e06a49c4af3a07fd406f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_008.pt",
+      "sha256": "a4fee5c986fe3d652809bca862bdbbac436a1b78cc00b6711705390560885d24"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_009.pt",
+      "sha256": "e7116580fa1f286d6d5a9bd14dc4c2a5085e6ac410bb806dba84675c2239ce2a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_010.pt",
+      "sha256": "b3f50c53f591a8a58d62d82572e1b002bfd9fe2b0f9a7534023aac520af374ac"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_011.pt",
+      "sha256": "2add21fe61a978d0bcfaad58d95c241d4299f2c95c10df52c3f4e7fb0a2153d0"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_012.pt",
+      "sha256": "61bb3de1814016c4af11ed4fbdc0409557fd25580eaefa7c0dc296fbed6b357b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_013.pt",
+      "sha256": "e485c445027b779e1620360b21e72612c666e0b69d657a4d19ac1c1997aef54b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_014.pt",
+      "sha256": "79a0ca24d8bc7ee6ae3f502d34dae8198944b23aafa5a2446dd8f642704b95dc"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_015.pt",
+      "sha256": "d6dc671f56c3a2ad957acc22f3ec1fb53a9c46499284bcecaec5982c99ee5ef6"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_016.pt",
+      "sha256": "bb3e26ac53ccabaf0905789ad9020747c5a04a3a4201676e9e44d17d59db4c52"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_017.pt",
+      "sha256": "98abb06d55ca5c055e76a1dd120aff1e271dd11a3175b6222f01750fddd1f0d0"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_018.pt",
+      "sha256": "e0ace3b16006fafc1b0f726ac0127b2e97f3e343116219e1a06a8fe80e2658e9"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_019.pt",
+      "sha256": "cf3fe8182fa18efc8c5490b0dfc26e984611326a980c223db6a151016b9fb0a6"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_020.pt",
+      "sha256": "5f02963747810d2b2b19f610139c41a5625361e92845d6e1d3e5b7ed115cd7a2"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_021.pt",
+      "sha256": "7e1603d8b186c0628157c8cb617f75ca38ec58a1d5980d194cd716e4f9700f2f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_022.pt",
+      "sha256": "dc17e0767b0ecd40d208dcf319bb849ff7f92af3ab84ecb0f5fc24ab3581e729"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_023.pt",
+      "sha256": "71f063c6e301cb16fde68f0ddd7df4706e82556d5a8f3c34da06be99ada27a3a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_024.pt",
+      "sha256": "4251fd05aeea05f5a0455c3872a1e3f080caabcd51da9aa9a9f3c3e930c1de63"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_025.pt",
+      "sha256": "b05ab94b1b56055abc28eae8884604a76a60a7c39b546d7c1c01f4c711657b99"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_026.pt",
+      "sha256": "9d6c04f769b0d4030d2b9b33ad8be52b24301453450dbacfea5130c9f06d21df"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\aug_027.pt",
+      "sha256": "3f85a79a8e9c29ac15db5feb6934dd44850ccf1d9693e37b745e6948e5c35bd0"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_v1\\cache\\progress.json",
+      "sha256": "ef576ad0238f2044a6966181b8addbb681c879857a45ed5c0d33016047e517c5"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\all_four_002.jpg",
+      "sha256": "0603290fea3b963d42a41440c7c9848adcaa62402012211b3f3a83f3eea92d13"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\all_four_011.jpg",
+      "sha256": "25d54dffdf99be2d5617c7726e7ea5c181e833ee65172b258d67188892891e9d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\all_four_020.jpg",
+      "sha256": "96d7e4d38182aa15e1bc28aeb964178a878e695be2a4414de62b529dbb101963"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\all_four_023.jpg",
+      "sha256": "d2a5587d8058907fefd68b1ad1c2adf2e7cc8c5f93baf1ca990840628b2c1276"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\all_four_032.jpg",
+      "sha256": "7d2b336c17c444294afc62d72ce36b945dabaa640246e519c582339bb190eabc"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\all_four_041.jpg",
+      "sha256": "fb2622ecbfe7a143f1efbe29bec468c85533d03ca82aca1779acbc367b1a0926"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\before_after_002.jpg",
+      "sha256": "134f2869cbeb4e98c02fba85ee48f6265310e44843f0dc05619d986a49cda837"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\before_after_011.jpg",
+      "sha256": "731e608232553be1535bb67ce97542840659f3c2ce8e6adf7d9dc72d9414510a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\before_after_020.jpg",
+      "sha256": "aa3e7e093eb8cf99f7a7daf500c7d31fd959d143a4b4323fd03a56f5abd3460e"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\before_after_023.jpg",
+      "sha256": "899b4b36b1f36753156271c78f8db3a237545ade066d373e9cfc0b059de368f1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\before_after_032.jpg",
+      "sha256": "0f43640bb73a8691e07edc13fbeb28b4a14694c6be1432866a09404a9c3dcd65"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\before_after_041.jpg",
+      "sha256": "c97bf18c49dd2859e8bad633a5c5bd6f8db47fd6e1c9da88d26be331e87a3762"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_review_v1\\review.json",
+      "sha256": "6d43c8b0c2971561970b2b1f8f04a7d11c9dc17435cb12779e0e33f3d2fb4b39"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\audit.json",
+      "sha256": "b8b12183c3f8d23bac3154ec23b6b9ceb935c558c2201f748925672f0b97f01c"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\all_four_002.jpg",
+      "sha256": "0603290fea3b963d42a41440c7c9848adcaa62402012211b3f3a83f3eea92d13"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\all_four_011.jpg",
+      "sha256": "25d54dffdf99be2d5617c7726e7ea5c181e833ee65172b258d67188892891e9d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\all_four_020.jpg",
+      "sha256": "96d7e4d38182aa15e1bc28aeb964178a878e695be2a4414de62b529dbb101963"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\all_four_023.jpg",
+      "sha256": "d2a5587d8058907fefd68b1ad1c2adf2e7cc8c5f93baf1ca990840628b2c1276"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\all_four_032.jpg",
+      "sha256": "7d2b336c17c444294afc62d72ce36b945dabaa640246e519c582339bb190eabc"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\all_four_041.jpg",
+      "sha256": "fb2622ecbfe7a143f1efbe29bec468c85533d03ca82aca1779acbc367b1a0926"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\before_after_002.jpg",
+      "sha256": "134f2869cbeb4e98c02fba85ee48f6265310e44843f0dc05619d986a49cda837"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\before_after_011.jpg",
+      "sha256": "731e608232553be1535bb67ce97542840659f3c2ce8e6adf7d9dc72d9414510a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\before_after_020.jpg",
+      "sha256": "aa3e7e093eb8cf99f7a7daf500c7d31fd959d143a4b4323fd03a56f5abd3460e"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\before_after_023.jpg",
+      "sha256": "899b4b36b1f36753156271c78f8db3a237545ade066d373e9cfc0b059de368f1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\before_after_032.jpg",
+      "sha256": "0f43640bb73a8691e07edc13fbeb28b4a14694c6be1432866a09404a9c3dcd65"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\before_after_041.jpg",
+      "sha256": "c97bf18c49dd2859e8bad633a5c5bd6f8db47fd6e1c9da88d26be331e87a3762"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_review\\review.json",
+      "sha256": "6d43c8b0c2971561970b2b1f8f04a7d11c9dc17435cb12779e0e33f3d2fb4b39"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\rotation_occlusion_audit_v1\\d_verified\\audit.json",
+      "sha256": "b8b12183c3f8d23bac3154ec23b6b9ceb935c558c2201f748925672f0b97f01c"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\intake.json",
+      "sha256": "b3c0451ef20f7d7d5b565860276aa98922293b348436b58338880466d0dbda75"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\images\\0001436.jpg",
+      "sha256": "c27e934d6161401580dc695ae2fbe15cef31a082c3ff25c65f2b3fa024438f30"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\images\\0004012.jpg",
+      "sha256": "55115fdf0e3a519119a71e17dcb62c3ca9b40146c47efe965dc597cc2b129945"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\images\\0101326.jpg",
+      "sha256": "7a03cdde5144fa14a1c8abef54e5a2a67bafc5f8c8df6bca32abe5e050b60ef2"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\images\\0103762.jpg",
+      "sha256": "ee41275af8f7aec3bd05ecdff7d2013d56085b76bddcdaeeaa284e5b9fee9015"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\images\\0200900.jpg",
+      "sha256": "73defd405dc878e7f98deb2eb018c39319e77274b4f3d36034721d4d31245b8b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\images\\0203515.jpg",
+      "sha256": "32c15d068a6f63591dc47a5e991e0ad2677881ffd128c1a083c961c8aae26345"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0001436_raw.png",
+      "sha256": "def413b50cd67f42bc1b919540f1c57f9dc8cb5910c83316085a1069cd48c73f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0001436_upper.png",
+      "sha256": "284be2e27f202ac9e7ba3cf551b42d08f2d8d1a37adabee6a5919687a437e4f1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0004012_raw.png",
+      "sha256": "395d19f8aeeabd42ce76335adb58e1c005ff7a93cd60e4037377059398f03952"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0004012_upper.png",
+      "sha256": "20d430d7f0bac2ed654e778b33433228a6b767c5b44699b5091b9bb2a85e0373"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0101326_raw.png",
+      "sha256": "66a23b466e4c799f98b5b52ac1bb29d3f31116b5bf9f6a805ee7f4deba25e4c7"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0101326_upper.png",
+      "sha256": "4d7308e11d44b89262a6254bb15cbc69cafd8903bb2ac4c225c9bf4594a24a4e"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0103762_raw.png",
+      "sha256": "bf7232c15b824978af0ead1564eaaf06a92cebc641c9168e48aadcb94233b7e1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0103762_upper.png",
+      "sha256": "3e05889f9d86ae2c9aff080d0b78cf1d7cfb37d4942ee8fd87da74e02c5b8bf3"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0200900_raw.png",
+      "sha256": "808daf4a6c3bcbefe2675653e93f0f99d8ac9fa9e34d36eb221d5d43eaeccb38"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0200900_upper.png",
+      "sha256": "1de22bd6291dfde235231d30a0b710bcbb6e985161b006b451dedaa5b8c9137f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0203515_raw.png",
+      "sha256": "6108ceb274efec81dc34816b2aa58034f21e402159d284a7eb1c148672efe8d8"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_intake_v1\\inspect\\0203515_upper.png",
+      "sha256": "1d4e5ecd4c7a531ac33c20d739bb2ed9592c11179e1074bc5ca39d2cfaf6d034"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\comparison_002.jpg",
+      "sha256": "fb2a107422951f7feda080be5739b35283cae3d8fa7582d33a7272a7a48236f0"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\comparison_011.jpg",
+      "sha256": "115149417873f8f9d898ae4f91e0755099b1d1d6a4622f716029a2abb59544e1"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\comparison_020.jpg",
+      "sha256": "f122e893f381fcd3c75d2044dd6c21bd00d8ad84caa9ee5909a86f52fbb7b7d8"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\comparison_023.jpg",
+      "sha256": "b07926f75a55f0e5a76ab5bcb9cb17d41c323e346f11297e44aa2188ffe0a4cd"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\comparison_032.jpg",
+      "sha256": "e25396eba253c02c3b1c8db541d22d15aa272189e4b6d4892627dd5094499ee7"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\comparison_041.jpg",
+      "sha256": "cfcbb4669b3496b7c986ed15a7f041d11577ffa1f408f6348b5672a39e75e5bc"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\external_002.json",
+      "sha256": "8b21a77bb6203cbc79e2ce11041d0916aee9a7c356cbd7a48da97fdda616dbe9"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\external_011.json",
+      "sha256": "74c098c042f8c068a449cd1effefcaf778283a7d63f848c7a54125a6de9b911c"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\external_020.json",
+      "sha256": "50aa15b8e95dff9b508f4ba92855b8dd103feaa8db9d908ec3edcbd61b2901c6"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\external_023.json",
+      "sha256": "b706985c8939f90a73bd2a511f7fc1cef94ec079c988420c47323b6a8330f7b6"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\external_032.json",
+      "sha256": "df4f203f59a0755908575398b1eb9231c086ccd100adf16abc375ec054b62d0b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\external_041.json",
+      "sha256": "233c98e76eb6e8ee843a34aaa24924718ddec79696480cc2fcb54c7b8400289b"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\new_AI_regions.jpg",
+      "sha256": "ee66253a971fdd824074813cae5215c5f07dd3501e3e12c0acd97ad34e8fd444"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\prepared.json",
+      "sha256": "bc17c6bc26f4e910e2047446f897ed67f515b7e30af61b2e024023270aa2ce87"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\report_manifest.json",
+      "sha256": "abc314013fa6c7b024ff29d6de8f06278b656193899761bd6383edbc578c71ff"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\summary.json",
+      "sha256": "94fa700130baa494bf8e29b6f5b74eda21a513af8b22fa4bffc462c1accf572a"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_000.pt",
+      "sha256": "e2094661dab4ed033a33532cdd6c8a5b634784ce4465d3db637a125aa522cefe"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_001.pt",
+      "sha256": "bc29df814af6873cecc7019983c1018d4506a301fd4fa348825ca1726dee4a0d"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_002.pt",
+      "sha256": "1e11f8d70e52c2b2a38422309c8b693266faced2f829d7382a049aadae09631f"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_003.pt",
+      "sha256": "d4d4bbe5aaf2cc26547eed0c0c5a9aeecb0961a19a49dcf2785efdfb2f0ca7f7"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_004.pt",
+      "sha256": "06b43eb92514f327266ffdc9e107a9b4bd14eaa833eba6ed172c58f54edc1563"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_005.pt",
+      "sha256": "2dcf8ab43c9747148ca6d1938f48474275167cab09a9d4641a2129984f0f8e84"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_006.pt",
+      "sha256": "6b2e7f7d06b96e576befe29e0b28566f759e480d3c6fd905dfae5f3a1240084c"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\new_007.pt",
+      "sha256": "ee908c7701a8564fd55d88b5a267123f610687a4866055013a858f9bf405e082"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\cache\\progress.json",
+      "sha256": "7447a3734b2c4d5de9279f503e446be758d86f976fb3ebd022cb95c0965d55db"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\control14\\progress.json",
+      "sha256": "0601b940e03aefabb9d2f76b0921289d8bee6cfb0802b95414db1271fe876b25"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\control14\\state_020.pt",
+      "sha256": "895ab21b1faba712fbcd7fc9efe73237932f174c1c17651146c93dfc99c7e834"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\control14\\state_040.pt",
+      "sha256": "b221b0eb69482864d87778ac6acbdb61b84eb9992a2bb4ae82b66bdf668f281e"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\control14\\state_080.pt",
+      "sha256": "aac8f3d7b8697d9b91ca3b344a9a64d40f16c298ba535670e9acc65906634d21"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\expanded18\\progress.json",
+      "sha256": "baffbcbcb471ebbd43b7a853066fc1422329b33bd1a5abe8a98109664f2d66a4"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\expanded18\\state_020.pt",
+      "sha256": "a0cbdd32c0db657a960705e29e8d7f8e4d527b3e02f74c9e8cea3205bd0df513"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\expanded18\\state_040.pt",
+      "sha256": "0aa3b87f692a02782dbbd8a14b908538c8bffe4fefd61086d4a34d19ae7b2d7c"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_training_v1\\expanded18\\state_080.pt",
+      "sha256": "4d950028ce989a8d5c4406c77d5b817e343f88be3da2ecd63fb91e90e1440c31"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_audit_v1\\audit.json",
+      "sha256": "c6fab75c2087a164a052cff3d53fe734c1b56c1af02e204da09cea4502de9dda"
+    },
+    {
+      "path": "data\\derived\\two_athlete\\open_guard_audit_v1\\d_verified\\audit.json",
+      "sha256": "c6fab75c2087a164a052cff3d53fe734c1b56c1af02e204da09cea4502de9dda"
+    }
+  ]
+}

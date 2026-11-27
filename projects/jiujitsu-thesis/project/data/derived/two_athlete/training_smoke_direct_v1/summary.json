@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "mode": "smoke",
+  "optimizer_steps": 4,
+  "bjj_optimizer_steps": 0,
+  "synthetic_optimizer_steps": 4,
+  "base_head_fingerprint": "d3ff0d790e1568fc57e15870c1adc560df4c43ac8f2bab660eecef5da65ff143",
+  "final_head_fingerprint": "c0ac2ff3f838e90d68c85b88fe29102658ed063a0870f1ee5eebbdf3d29917b1",
+  "head_changed": true,
+  "backbone_unchanged": true,
+  "history": [
+    {
+      "step": 1,
+      "sample_id": "fixture_0",
+      "train_loss_before_step": 0.0025333482772111893,
+      "validation_loss_after_step": 0.002449783030897379,
+      "grad_norm_before_clip": 0.001925364718772471,
+      "unmapped_output_gradient_max": 0.0
+    },
+    {
+      "step": 2,
+      "sample_id": "fixture_1",
+      "train_loss_before_step": 0.0025159206707030535,
+      "validation_loss_after_step": 0.0024466721806675196,
+      "grad_norm_before_clip": 0.002365910680964589,
+      "unmapped_output_gradient_max": 0.0
+    },
+    {
+      "step": 3,
+      "sample_id": "fixture_0",
+      "train_loss_before_step": 0.0025217237416654825,
+      "validation_loss_after_step": 0.0024437783285975456,
+      "grad_norm_before_clip": 0.001867585931904614,
+      "unmapped_output_gradient_max": 0.0
+    },
+    {
+      "step": 4,
+      "sample_id": "fixture_1",
+      "train_loss_before_step": 0.002501531969755888,
+      "validation_loss_after_step": 0.0024407890159636736,
+      "grad_norm_before_clip": 0.0022999178618192673,
+      "unmapped_output_gradient_max": 0.0
+    }
+  ],
+  "accuracy": null,
+  "injury_risk": null,
+  "test_split_used": false,
+  "scope": "MaskPose head-only no-mask infrastructure; NOT PMPose or whole-pipeline adaptation",
+  "trainable_parameters": 2628375
+}

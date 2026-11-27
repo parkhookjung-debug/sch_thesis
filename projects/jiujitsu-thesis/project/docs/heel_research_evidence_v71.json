@@ -1,0 +1,44 @@
+{
+  "schema": "heel-research-direction-v71",
+  "audit_date": "2026-10-08",
+  "source_directory": "D:/Assign/JIUJITSU/data/derived/two_athlete/heel_instance_masks_v70",
+  "source_sha256": {
+    "plan.json": "a598d4e356a7e98ad9d9ac396eaea90478dd2986b9701824f13ceaa393865c44",
+    "scored_frames.json": "39877a741ec8f7d4c43a5bea0ef8faaac529b9a3ff834c6ba5b16e943d155345",
+    "summary.json": "519902034f8dcb3a9930dde3386dff5e08f3484c05d651c4586280c53284a5d4",
+    "diagnostic.json": "9b33778383a1070b5d0cd376b5db40edc1302b06f588550994dfab9ca76a895e",
+    "deployment_receipt.json": "31c1ecb64d9c7d2cbebaaad4c4f91b0a67061389c6c21021c208c74f08cda540"
+  },
+  "development_frames": 12,
+  "current_pair_cohort": {"frames": 8, "visible_reference_points": 14, "baseline_position_hits_10px": 10},
+  "no_current_pair_cohort": {"frames": 4, "visible_reference_points": 12, "baseline_position_hits_10px": 9},
+  "baseline": {
+    "method": "input_rtmw", "reference_points": 26,
+    "position_hits_10px": 19, "position_hits_20px": 21,
+    "owner_reference_points": 10, "owner_hits_10px": 3, "owner_hits_20px": 4
+  },
+  "owner_eligible_frames": 4,
+  "oracle": {
+    "scope": "answer_aware_per_frame_best_of_eight_v70_methods",
+    "owner_hits_10px": 4,
+    "owner_reference_points": 10,
+    "stored_matched_reference_union_count": 4,
+    "achieved_by_a_learned_selector": false,
+    "strict_upper_bound_for_arbitrary_joint_recombination": false,
+    "frames": [
+      {"key": "case03_sample1", "reference_points": 3, "baseline_hits": 1, "best_hits": 1, "matched_reference_union": [1]},
+      {"key": "case03_sample2", "reference_points": 2, "baseline_hits": 1, "best_hits": 1, "matched_reference_union": [0]},
+      {"key": "case04_sample1", "reference_points": 2, "baseline_hits": 0, "best_hits": 1, "matched_reference_union": [0]},
+      {"key": "case04_sample2", "reference_points": 3, "baseline_hits": 1, "best_hits": 1, "matched_reference_union": [1]}
+    ]
+  },
+  "independent_test": false,
+  "persistent_athlete_ids_validated": false,
+  "anatomical_left_right_labels_available_in_this_reference": false,
+  "whole_output_precision": null,
+  "clinical_results": null,
+  "new_inference_examples": 0,
+  "training_steps": 0,
+  "annotation_writes": 0,
+  "model_promoted": false
+}

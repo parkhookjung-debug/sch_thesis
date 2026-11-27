@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><title>시작 보정 v114</title>
+<style>
+body{font-family:'Malgun Gothic',sans-serif;margin:0;display:flex;height:100vh;background:#f4f4f4;color:#111}
+#side{width:170px;background:#fff;border-right:1px solid #ccc;overflow:auto;padding:8px}
+#side button{display:block;width:100%;margin:3px 0;padding:6px;text-align:left;border:1px solid #bbb;background:#fafafa;cursor:pointer}
+#side button.done{background:#dff3df}
+#side button.cur{outline:2px solid #333}
+#main{flex:1;padding:10px;overflow:auto}
+.bar{margin:6px 0;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.bar button{padding:6px 10px;border:1px solid #888;background:#fff;cursor:pointer;border-radius:4px}
+.bar button.on{background:#333;color:#fff}
+canvas{border:1px solid #999;cursor:crosshair;max-width:100%}
+#ref{max-width:300px;border:1px solid #999}
+.hint{font-size:13px;color:#333;line-height:1.5}
+.A{color:#d9600a;font-weight:bold}.B{color:#1f6fd1;font-weight:bold}
+.cnt{font-weight:bold;padding:2px 6px;border-radius:4px;background:#eee}
+</style></head>
+<body>
+<div id="side"><b>그룹</b><div id="groups"></div><p class="hint">초록 = 저장됨</p></div>
+<div id="main">
+  <div class="hint">
+    ① 왼쪽 참고 장면에서 <b class="A">A = 위쪽 선수</b>, <b class="B">B = 다른 선수</b>를 확인하세요.<br>
+    ② 오른쪽 장면(자동 제안; 필요하면 ◀▶로 두 선수가 잘 보이는 장면으로 바꾸기)에서 <b>A 박스</b>, <b>B 박스</b>를 드래그 → 색 마스크가 나옵니다.<br>
+    ③ 선수를 고르고 클릭: <b>첫 클릭은 그 선수 몸 안쪽</b>(자동으로 '포함'). 그다음 빠진 자기 몸은 <b>포함(+)</b>, 잘못 들어간 상대 몸은 <b>제외(−)</b>. 선수당 <b>최대 5번</b>, 클릭마다 마스크가 바로 바뀝니다.<br>
+    ④ 5번으로도 안 되면 <b>이 선수 실패</b>. 두 선수 다 됐으면 <b>저장</b>. (정답·점수는 보이지 않습니다)
+  </div>
+  <div class="bar">
+    <b id="gname"></b> · 장면 <span id="fname"></span>
+    <button id="prevf">◀ 이전 장면</button><button id="nextf">다음 장면 ▶</button><button id="sugg">제안 장면으로</button>
+    <span class="hint" id="timer"></span>
+  </div>
+  <div class="bar">
+    <button data-m="boxA">A 박스 그리기</button><button data-m="boxB">B 박스 그리기</button> |
+    선수: <button data-w="A">A</button><button data-w="B">B</button> |
+    <button data-m="pos">포함(+)</button><button data-m="neg">제외(−)</button>
+    <button id="undo">마지막 클릭 취소</button><button id="fail">이 선수 실패</button>
+    <span class="cnt" id="count"></span>
+    <button id="save" style="margin-left:16px;background:#2a7a2a;color:#fff">저장</button>
+  </div>
+  <div style="display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap">
+    <div><div class="hint">참고: 선수 지정 장면 (A = 위쪽 선수)</div><img id="ref"></div>
+    <canvas id="cv"></canvas>
+  </div>
+  <p id="msg" class="hint"></p>
+</div>
+<script src="/app.js"></script>
+</body></html>

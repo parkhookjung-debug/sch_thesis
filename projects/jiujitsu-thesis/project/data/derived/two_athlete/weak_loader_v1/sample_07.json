@@ -1,0 +1,152 @@
+{
+  "sample_id": "0005785:pose2",
+  "bbox_xyxy": [
+    345,
+    230,
+    620,
+    420
+  ],
+  "owner_hypothesis": "upper black-shirt person leaning down",
+  "conditions": [
+    {
+      "condition": "original",
+      "trial_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        14
+      ],
+      "encoded_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        14
+      ],
+      "exclusion_reasons": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "developer_hold"
+        ],
+        [],
+        [
+          "developer_hold"
+        ],
+        [],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold",
+          "below_experiment_score_threshold"
+        ],
+        [],
+        [
+          "developer_hold",
+          "below_experiment_score_threshold"
+        ],
+        [
+          "developer_hold"
+        ]
+      ],
+      "dummy_loss": 0.0017785138916224241,
+      "masked_channel_gradient_nonzero": 0,
+      "extra_six_gradient_nonzero": 0
+    },
+    {
+      "condition": "horizontal_flip",
+      "trial_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        13
+      ],
+      "encoded_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        13
+      ],
+      "exclusion_reasons": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "developer_hold"
+        ],
+        [],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [],
+        [
+          "developer_hold",
+          "below_experiment_score_threshold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold",
+          "below_experiment_score_threshold"
+        ]
+      ],
+      "dummy_loss": 0.0017785137752071023,
+      "masked_channel_gradient_nonzero": 0,
+      "extra_six_gradient_nonzero": 0
+    }
+  ],
+  "files": {
+    "tensors_07_original.npz": "92d2df7e936e19e7c5b24b719a8ed30463aa5cd7cf66d7c148375b49f23b47a9",
+    "preview_07_original.jpg": "5e37ee92caf0e071c6a010e8109e9e003300bcf5e5c1760cceb26261162a92ea",
+    "tensors_07_horizontal_flip.npz": "535eb1d9e38dfd56dc859da447999223d158e157707919b4cc06a475f2f92a11",
+    "preview_07_horizontal_flip.jpg": "3d46eafc12a8ea544778eb6fcafd2797ad6e91e775b10e448b4d26ce97fbb2c7"
+  },
+  "identity_verified": false,
+  "visibility_verified": false,
+  "independent_ground_truth": false,
+  "training_eligible": false
+}

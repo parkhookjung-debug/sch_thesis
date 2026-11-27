@@ -1,0 +1,10 @@
+{'seed': 2701, 'variant': 'frozen_teacher', 'balanced': 0.5808823529411764, 'specificity': 0.25, 'recall': 0.9117647058823529, 'changes': {'known_centers': 216, 'unchanged': 216, 'changed': 0, 'fixed_errors': 0, 'introduced_errors': 0, 'remaining_errors': 72}}
+D:\Assign\JIUJITSU\.venv-maskpose\Lib\site-packages\torch\_utils.py:831: UserWarning: TypedStorage is deprecated. It will be removed in the future and UntypedStorage will be the only storage class. This should only matter to you if you are using storages directly.  To access UntypedStorage directly, use tensor.untyped_storage() instead of tensor.storage()
+  return self.fget.__get__(instance, owner)()
+Traceback (most recent call last):
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_guarded_residual_v47.py", line 247, in <module>
+    else:{'prepare':prepare,'run':run}[a.action](a.root,a.output)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_guarded_residual_v47.py", line 164, in run
+    raise ValueError('Saved residual forward replay differs')
+ValueError: Saved residual forward replay differs

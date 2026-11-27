@@ -1,0 +1,56 @@
+{
+  "groups": {
+    "easy_train_clean": {
+      "weak_points": 124,
+      "strongest_peak_within4": 112,
+      "near_peak_below_score03": 10,
+      "near_peak_score_median": 0.4947142004966736,
+      "independent_accuracy": null
+    },
+    "easy_train_synthetic": {
+      "weak_points": 124,
+      "strongest_peak_within4": 101,
+      "near_peak_below_score03": 15,
+      "near_peak_score_median": 0.43328234553337097,
+      "independent_accuracy": null
+    },
+    "hard_train_clean": {
+      "weak_points": 88,
+      "strongest_peak_within4": 68,
+      "near_peak_below_score03": 15,
+      "near_peak_score_median": 0.34001125395298004,
+      "independent_accuracy": null
+    },
+    "hard_train_synthetic": {
+      "weak_points": 88,
+      "strongest_peak_within4": 65,
+      "near_peak_below_score03": 28,
+      "near_peak_score_median": 0.30959635972976685,
+      "independent_accuracy": null
+    },
+    "holdout_not_subject_independent_clean": {
+      "weak_points": 28,
+      "strongest_peak_within4": 26,
+      "near_peak_below_score03": 3,
+      "near_peak_score_median": 0.46538347005844116,
+      "independent_accuracy": null
+    },
+    "holdout_not_subject_independent_synthetic": {
+      "weak_points": 28,
+      "strongest_peak_within4": 22,
+      "near_peak_below_score03": 2,
+      "near_peak_score_median": 0.4025923013687134,
+      "independent_accuracy": null
+    }
+  },
+  "review_tasks": 6,
+  "new_inference": 0,
+  "new_learning": 0,
+  "clinical_confidence_calibration": false,
+  "provenance": {
+    "weak_sha256": "30541bf5ed05f8a69ec84fc441a5d27f0947b0846631234b46d6b542985a1bf9",
+    "audit_sha256": "dd5925fd73535a38bc8ddee85b5f898e37fc5b2481a017a3e092f9ff1d2bccf5",
+    "code_sha256": "bf519509c9dca778f4a540b844bd9e5b139b73b1869482458627ef1e35293131"
+  },
+  "conclusion": "Fixed score gate removes many weak-correct peaks; lowering the gate is not validated anatomical recovery."
+}

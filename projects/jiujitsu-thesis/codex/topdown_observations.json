@@ -1,0 +1,23 @@
+{
+  "review_type": "assistant_development_visual_audit",
+  "not_independent_ground_truth": true,
+  "run": "topdown_pose_v1",
+  "observations": [
+    {
+      "source_frame_index": 30,
+      "observation": "Input boxes produce spatially different lower-limb candidate groups around the intended competitors. Exact anatomical side, landmark coordinates and visibility remain unverified.",
+      "evidence": "frame_00030.jpg"
+    },
+    {
+      "source_frame_index": 120,
+      "observation": "Both actual affine inputs contain overlapping competitors. A-target lower-limb candidates overlap the foreground torso region; B-target has only two lower-limb candidates passing the display threshold. This does not establish correct athlete-specific anatomy.",
+      "evidence": "frame_00120.jpg"
+    },
+    {
+      "source_frame_index": 180,
+      "observation": "A-target left-foot predictions around x931..960 y530..571 appear near a planted hand/forearm rather than a reliably identified foot; flag suspected anatomical part confusion for expert review.",
+      "status": "suspected_not_expert_confirmed",
+      "evidence": ["frame_00180.jpg", "frame_00180.json"]
+    }
+  ]
+}

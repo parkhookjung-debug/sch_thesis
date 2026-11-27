@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "label_origin": "AI_temporal_visual_estimate_not_expert_GT",
+  "independent_ground_truth": false,
+  "clinical_risk_labels": false,
+  "weak_weight": 0.35,
+  "confidence_is_calibrated": false,
+  "enabled_events": ["heel_hook_grip_visible"],
+  "label_selection_before_model_scores": true,
+  "clips": [
+    {"key": "sweep_first", "video_id": "OB5Z-2nZnzg", "start_s": 7.2, "end_s": 14.7, "role": "weak_train", "group": "strong_for_life_demo_OB5Z", "intervals": [
+      {"event": "heel_hook_grip_visible", "state": "negative", "start_s": 7.4, "end_s": 10.6, "evidence": "standing guard/sweep setup, no visible heel encirclement; developer visual estimate"},
+      {"event": "heel_hook_grip_visible", "state": "positive", "start_s": 12.6, "end_s": 14.4, "evidence": "forearm/hand-foot grip in leg-control context; heel detail uncertain, weak hypothesis only"}
+    ]},
+    {"key": "sweep_second", "video_id": "OB5Z-2nZnzg", "start_s": 15.4, "end_s": 23.5, "role": "weak_train", "group": "strong_for_life_demo_OB5Z", "intervals": [
+      {"event": "heel_hook_grip_visible", "state": "negative", "start_s": 15.6, "end_s": 19.8, "evidence": "standing guard/sweep setup before sustained hand-foot grip; developer visual estimate"},
+      {"event": "heel_hook_grip_visible", "state": "positive", "start_s": 21.8, "end_s": 23.3, "evidence": "sustained hands/forearm around controlled foot; heel detail uncertain, weak hypothesis only"}
+    ]},
+    {"key": "cobrinha_footlock_probe", "video_id": "7v9tVMKWzz4", "start_s": 0.0, "end_s": 8.0, "role": "unlabeled_development_probe", "group": "cobrinha_footlock_7v9t", "intervals": []}
+  ],
+  "observations": {
+    "OB5Z-2nZnzg": "View screens/dense_first/dense_second. Foreground demonstration pair, another pair in background; not a certified two-person detection benchmark. Later intro/outro/edit/black tail excluded. Decoder duration 82.149s differs from YouTube metadata 40s; chosen training ranges remain within observed content before 23.5s.",
+    "7v9tVMKWzz4": "Portrait video preserved with padding, no stretching. Foot-lock title does not prove heel-hook absence. All event targets unknown; never a labeled negative test."
+  },
+  "training_permission_basis": "YouTube publisher Creative Commons Attribution license signal plus retained author/title/URL attribution; copyright chain not independently certified",
+  "reviewer_kind": "AI_developer_nonblind_screening_not_independent_expert",
+  "tap_status": "not_visually_established_not_trained",
+  "warnings": ["Weak positive grip could be another foot-control grip", "Same-source repetitions belong to one training group", "No framewise random held-out split", "Weak loss decrease is not independent accuracy"]
+}

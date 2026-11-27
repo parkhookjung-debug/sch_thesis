@@ -1,0 +1,36 @@
+{
+  "videos_prepared": 6,
+  "distinct_video_file_hashes": 6,
+  "decoded_frames": 5496,
+  "sampled_frames": 36,
+  "developer_screening_counts": {
+    "separated": 3,
+    "partial_overlap": 10,
+    "heavy_overlap": 22,
+    "unassessable": 1
+  },
+  "source_independence_confirmed": false,
+  "public_images": 12,
+  "public_pose_candidates": 24,
+  "public_candidate_points": 408,
+  "public_points_in_image_bounds": 408,
+  "public_samples_passing_readiness_flags": 0,
+  "public_readiness_blockers": {
+    "usage_cleared": 12,
+    "labels_reviewed": 12,
+    "group_verified": 12,
+    "split_unassigned": 12,
+    "mask_missing_or_unreviewed": 12,
+    "group_ids_missing": 12
+  },
+  "training_started": false,
+  "accuracy_measured": false,
+  "warning": "Bounds and metadata checks do not establish anatomical correctness. Screening is developer observation, not expert GT.",
+  "inputs": {
+    "data\\derived\\video_batch_v1\\inventory.json": "a4b3478624ccc1d703ff44714dd821e1fba91f0cdcae308f71fba35c7de7305c",
+    "data\\derived\\video_batch_v1\\developer_screening.json": "ebd2102a2029bdb6497901b44656b11e8c7472fda1dbd045a1a7c9704d266fd5",
+    "data\\external\\vicos_bjj_v1\\subset_v1\\manifest.json": "2b427bc3fc13f4e3a7d58639fe09f96836fa62a11cfd6107fa55a56c6f0593bf",
+    "config\\adaptation_draft_v1.json": "d022462f72647eb814ef08bf2ad2427333afb7c9057cb5a37d9fc4ffa7dfb627"
+  },
+  "audit_code_sha256": "d7417d4ce6b65e6cf8987864a4b2fa5f1da21f92fa52e03e7e0aedb3fd62930b"
+}

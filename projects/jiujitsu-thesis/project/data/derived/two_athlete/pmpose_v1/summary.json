@@ -1,0 +1,27 @@
+{
+  "frames": 6,
+  "new_pose_outputs": 24,
+  "model": "PMPose-s-1.0.0",
+  "conditions": [
+    "no_mask",
+    "developer_coarse"
+  ],
+  "review_counts": {
+    "no_mask": {
+      "joint_candidates": 72,
+      "flagged_for_review": 35,
+      "measurement_approved": 0
+    },
+    "developer_coarse": {
+      "joint_candidates": 72,
+      "flagged_for_review": 33,
+      "measurement_approved": 0
+    }
+  },
+  "accuracy": null,
+  "automatic_tracking": false,
+  "training_steps": 0,
+  "foot_landmarks": null,
+  "model_probability_is_not_ground_truth": true,
+  "full_BMPv2_executed": false
+}

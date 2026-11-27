@@ -1,0 +1,66 @@
+{
+  "provenance": {
+    "loader_progress_sha256": "c2d41f84054dea3435243c0ed3312e6712db5258d82f1acf7a838151b2614c14",
+    "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+    "baseline_checkpoint_sha256": "2be3740b919bf416d76a2b45f53f2efa5b8baea8f9483dc8fff029fcdaf94768",
+    "total_steps": 40,
+    "settings": {
+      "seed": 921,
+      "lr": 1e-05,
+      "weight_decay": 0.0,
+      "anchor_weight": 0.1,
+      "grad_clip": 1.0,
+      "head_only": true,
+      "batch_size": 1,
+      "cpu_threads": 4,
+      "checkpoint_every": 10,
+      "frozen_batchnorm_statistics": true,
+      "training_variants": 20
+    },
+    "model_sha256": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+    "vendor_commit": "49a070a6f8396147323b1c4959474077dbe2ce8e",
+    "code_hashes": {
+      "weak_adaptation.py": "a677978c625d46ed93580601477d0f2e359ec779f3996cf237f9376a692091bc",
+      "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+      "bjj_training_data.py": "a894e1045d5e6229b0d95df9183cc26ed4fc1d9c44249c072ad45813c9be885c",
+      "training_readiness.py": "e49c03e30b4400293f244b923c9e917131301f18ab47f0020dd588b6f278bf2f",
+      "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19",
+      "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+      "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+      "weak_loader_probe.py": "611eae200615fc33ffb1b2ea8b897855dc3b225247c5b550d414329a9966fb46",
+      "publisher_weak_data.py": "8d847f666cc152aa4acf85a99c748ae5602138533ea6065c5812fea98963ff68",
+      "cross_video_pose_probe.py": "f813d70740063651f13c6e02c5f63f56c58074c77da7457d92ce0fc87fa55dc0"
+    },
+    "packages": {
+      "torch": "2.1.2+cpu",
+      "numpy": "1.26.4",
+      "mmcv": "2.1.0",
+      "mmengine": "0.10.7"
+    }
+  },
+  "step": 40,
+  "status": "complete",
+  "state_file": "step_00040.pt",
+  "files": {
+    "scope_snapshot.json": "12f8c50cb4b752512e3809512a7d5c7527bee38dc3682a0ff9c11af06cf677f6",
+    "features.pt": "3e34a37ee0e3b322848f26473d848ac0bf7f06c552ec0de792286c3925694c44",
+    "step_00010.pt": "d198a2617adefc401923a691a936bb158e29178aaefc3d720976771edf2f795e",
+    "step_00020.pt": "c0c2f63f4ca7cfcbeab358a3b3fc0a6d8bf6a3924f1b944cfb0213bd1299e773",
+    "step_00030.pt": "a7b2c16b1bf9af268612ea3c32adc450964c7c21f361343900c5d6fdb10030f6",
+    "step_00040.pt": "530e6093f0aafac5f3cbc1366155b26431c79c8eb756bf1e91a058e520d13094",
+    "comparison_00.json": "a25c585ad5f019992c518138cb3df446df5a1a548b0983b583d5916fcb8afed8",
+    "comparison_00.jpg": "95416e38f3620e60b06cc10b60c4368956aa7f292d57df41adb1e95cb8d69bd1",
+    "comparison_01.json": "e1b5eed558fbd04c78aa2fa8c9f961a2d7802fa8b13654009df7a4cfba99fb99",
+    "comparison_01.jpg": "ab2dc09799d2d6fa9c47d21bdb56bbd435193d77fc4f9235cc86cb05f1aa62a4",
+    "comparison_02.json": "d89cb2aeff51358e9b37a5300cf3a323ee6637495158d52b96627072b8e187cc",
+    "comparison_02.jpg": "8f198c501e3335bd7572add61fc460bec5162169d6752fc98a5c8bdae9088125",
+    "comparison_03.json": "233feb38367cedf8f2724daf8ad2ae7844f44bff987f8f5313f694b95cf0d236",
+    "comparison_03.jpg": "30a9abb8dac7430041a7c1e305be3e792215458d016553729d1a4af7d622ac4b",
+    "comparison_04.json": "5ce596b477dc594af9c2d158714123a01bf2ecd206c1cf135cad338a0b6773aa",
+    "comparison_04.jpg": "f22712e69342dfdec8ac90ca4ae031e19dbbb283adfd60a287317f1f4434bffe",
+    "comparison_05.json": "aa400bb4c1b4f2aa3184858657128776676bd45d77a0bea050c918deaa2ecdc8",
+    "comparison_05.jpg": "9671f8dc480253476798b18b97fc086628f339635c4240ec36ffa5b382df9c14",
+    "summary.json": "1dde086fac53b0c09c739f29743166e672ac9fb32bdad8752e3781122537a2a5"
+  }
+}

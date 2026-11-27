@@ -1,0 +1,29 @@
+{
+ "base_frames": 174,
+ "new_main_frames": 0,
+ "holdout_frames": 60,
+ "new_by_group": {
+  "G71": 6,
+  "G72": 6,
+  "G73": 6,
+  "G74": 6,
+  "G75": 6,
+  "G76": 6,
+  "G77": 6,
+  "G78": 6,
+  "G79": 6,
+  "G80": 6
+ },
+ "box_check": {
+  "ok": 113,
+  "no_points": 7
+ },
+ "groups": 38,
+ "frames": 234,
+ "missing_predictions": [],
+ "gtbox_included": {
+  "rtmw_gtbox": true,
+  "dwpose_gtbox": true
+ },
+ "note": "gtbox diagnostics need: .venv-topdown eval_v98_holdout_infer.py gtbox data/annotations/holdout_v96 _v98 (hold-out) and, if main-set frames were added, eval_infer_v77 --action gtbox on this annotation copy with a new tag"
+}

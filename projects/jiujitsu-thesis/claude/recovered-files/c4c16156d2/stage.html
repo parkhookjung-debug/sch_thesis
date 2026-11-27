@@ -1,0 +1,28 @@
+<section id="stage" data-transition="fade" style="background:#15213A;color:#F6F4EF;font-family:'Noto Sans KR', Arial, sans-serif;padding:120px 128px 160px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p style="font-size:26px;color:#F0A070;font-weight:700;letter-spacing:2px">결과 3 · 오류는 어디서 생기나</p>
+<h2 style="font-family:'IBM Plex Sans KR', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1.2;color:#F6F4EF">상대 혼입의 2/3는 '사람 ↔ 선수 연결'에서</h2>
+</div>
+<div style="display:flex;gap:24px;align-items:center">
+<div style="flex:1;background:#22304D;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:12px">
+<p style="font-size:28px;color:#C9D3E0">그대로 실행</p>
+<p style="font-size:96px;font-weight:700;color:#F0A070;font-family:'IBM Plex Sans KR', Arial, sans-serif">293</p>
+<p style="font-size:26px;color:#C9D3E0">상대 혼입 관절 · 정확도 0.63</p>
+</div>
+<x-shape kind="arrow-right" style="width:64px;height:40px;background:#5C6B86"></x-shape>
+<div style="flex:1;background:#22304D;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:12px">
+<p style="font-size:28px;color:#C9D3E0">사람이 그린 몸 박스를 줌</p>
+<p style="font-size:96px;font-weight:700;color:#F0A070;font-family:'IBM Plex Sans KR', Arial, sans-serif">253</p>
+<p style="font-size:26px;color:#C9D3E0">거의 그대로 · 정확도 0.69</p>
+</div>
+<x-shape kind="arrow-right" style="width:64px;height:40px;background:#5C6B86"></x-shape>
+<div style="flex:1;background:#F6F4EF;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:12px">
+<p style="font-size:28px;color:#3F4A5C">선수 연결만 바로잡음</p>
+<p style="font-size:96px;font-weight:700;color:#2D6CB0;font-family:'IBM Plex Sans KR', Arial, sans-serif">99</p>
+<p style="font-size:26px;color:#3F4A5C">3분의 1로 감소 · 정확도 0.78</p>
+</div>
+</div>
+<p style="font-size:32px;line-height:1.5;color:#F6F4EF;width:1600px">문제는 관절의 위치를 찾는 단계보다, AI가 찾은 사람을 <b><span style="color:#F0A070">어느 선수와 연결하느냐</span></b>에 있다.</p>
+<p style="position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:#9AA6B8">진단용 실험(정답 박스·정답 연결은 실제 사용에서는 없음) · 8 / 12</p>
+<aside>오류가 어디서 생기는지 보려고 두 가지를 정답으로 바꿔 봤습니다. 사람이 그린 몸 박스를 넣어 줘도 상대 혼입은 293개에서 253개로 거의 줄지 않습니다. 반면 AI가 찾은 사람과 실제 선수의 연결만 바로잡아 주면 99개, 3분의 1로 줄어듭니다. 즉 혼입의 약 3분의 2는 위치를 못 찾아서가 아니라, 사람을 엉뚱한 선수에 연결해서 생깁니다.</aside>
+</section>

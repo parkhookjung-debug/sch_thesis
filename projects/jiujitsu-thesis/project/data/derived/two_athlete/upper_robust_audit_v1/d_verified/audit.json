@@ -1,0 +1,39 @@
+{
+  "input_tensors_verified": 140,
+  "training_condition_tensors_reconstructed": 108,
+  "dropped_upper_across_train_noisy_and_stress": 212,
+  "target_changes": 0,
+  "lower_prompt_leakage": false,
+  "common_initial_model_identical": true,
+  "main_optimizer_updates": 160,
+  "disposable_resume_updates": 40,
+  "additional_full_RGB_training_forwards": 40,
+  "additional_full_RGB_report_forwards": 312,
+  "arms": {
+    "fusion_clean": {
+      "trainable_parameters": 14366,
+      "main_updates": 80,
+      "exact_resume_20_to_40": true,
+      "conditional_weights_and_adapter_changed": true,
+      "frozen_BN_and_backbone_unchanged": true,
+      "all_conditional_gradients_nonzero": true
+    },
+    "fusion_robust": {
+      "trainable_parameters": 14366,
+      "main_updates": 80,
+      "exact_resume_20_to_40": true,
+      "conditional_weights_and_adapter_changed": true,
+      "frozen_BN_and_backbone_unchanged": true,
+      "all_conditional_gradients_nonzero": true
+    }
+  },
+  "previous_common_start_predictions_exact": true,
+  "report_recomputed_exactly": true,
+  "new_video_optimizer_frames": 0,
+  "new_expert_labels": 0,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "protected_originals_unchanged": true,
+  "summary_sha256": "beb8d9fdbf13e66171a216791de3b27df1a77a42ef82719222743e1eb97b0f7a",
+  "audit_code_sha256": "7bab73d4cb557a7bb13eac3ac96dbc8723e2e8b0f17b142d1b7cca819d9205e6"
+}

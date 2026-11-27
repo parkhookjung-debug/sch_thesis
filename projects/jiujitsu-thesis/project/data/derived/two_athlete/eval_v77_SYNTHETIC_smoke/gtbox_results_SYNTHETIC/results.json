@@ -1,0 +1,2425 @@
+{
+ "synthetic": true,
+ "warning": "SYNTHETIC annotations: not a result",
+ "protocol": "docs/eval_protocol_v76.md",
+ "thresholds": [
+  0.05,
+  0.1
+ ],
+ "score_min": 0.3,
+ "iou_min": 0.1,
+ "models": {
+  "rtmw_gtbox_SYNTHETIC": {
+   "auto@0.05": {
+    "label": "rtmw_gtbox_SYNTHETIC auto 0.05",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.2301775147928994,
+    "position_only_rate": 0.30532544378698223,
+    "ownership_position_ci": {
+     "lo": 0.187683284457478,
+     "hi": 0.27627627627627627,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 389,
+     "opponent_swap": 184,
+     "position_drift": 1117,
+     "missing": 0,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 227,
+      "scored": 982,
+      "rate": 0.23116089613034624,
+      "outcomes": {
+       "correct": 227,
+       "opponent_swap": 107,
+       "position_drift": 648,
+       "missing": 0,
+       "undecidable": 37
+      },
+      "position_hits": 301
+     },
+     "L1": {
+      "correct": 80,
+      "scored": 371,
+      "rate": 0.215633423180593,
+      "outcomes": {
+       "correct": 80,
+       "opponent_swap": 40,
+       "position_drift": 251,
+       "missing": 0,
+       "undecidable": 17
+      },
+      "position_hits": 107
+     },
+     "L2": {
+      "correct": 82,
+      "scored": 337,
+      "rate": 0.2433234421364985,
+      "outcomes": {
+       "correct": 82,
+       "opponent_swap": 37,
+       "position_drift": 218,
+       "missing": 0,
+       "undecidable": 19
+      },
+      "position_hits": 108
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 149,
+      "scored": 541,
+      "rate": 0.2754158964879852,
+      "outcomes": {
+       "correct": 149,
+       "opponent_swap": 41,
+       "position_drift": 351,
+       "missing": 0,
+       "undecidable": 99
+      },
+      "position_hits": 174
+     },
+     "leg_entanglement": {
+      "correct": 240,
+      "scored": 1149,
+      "rate": 0.20887728459530025,
+      "outcomes": {
+       "correct": 240,
+       "opponent_swap": 143,
+       "position_drift": 766,
+       "missing": 0,
+       "undecidable": 211
+      },
+      "position_hits": 342
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 60,
+      "scored": 228,
+      "rate": 0.2631578947368421,
+      "outcomes": {
+       "correct": 60,
+       "opponent_swap": 23,
+       "position_drift": 145,
+       "missing": 0,
+       "undecidable": 52
+      },
+      "position_hits": 74
+     },
+     "fifty_fifty": {
+      "correct": 62,
+      "scored": 295,
+      "rate": 0.21016949152542372,
+      "outcomes": {
+       "correct": 62,
+       "opponent_swap": 33,
+       "position_drift": 200,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 88
+     },
+     "non_entanglement": {
+      "correct": 74,
+      "scored": 329,
+      "rate": 0.22492401215805471,
+      "outcomes": {
+       "correct": 74,
+       "opponent_swap": 41,
+       "position_drift": 214,
+       "missing": 0,
+       "undecidable": 71
+      },
+      "position_hits": 101
+     },
+     "other_entanglement": {
+      "correct": 79,
+      "scored": 323,
+      "rate": 0.24458204334365324,
+      "outcomes": {
+       "correct": 79,
+       "opponent_swap": 45,
+       "position_drift": 199,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 110
+     },
+     "outside_ashi": {
+      "correct": 48,
+      "scored": 240,
+      "rate": 0.2,
+      "outcomes": {
+       "correct": 48,
+       "opponent_swap": 23,
+       "position_drift": 169,
+       "missing": 0,
+       "undecidable": 40
+      },
+      "position_hits": 62
+     },
+     "saddle": {
+      "correct": 66,
+      "scored": 275,
+      "rate": 0.24,
+      "outcomes": {
+       "correct": 66,
+       "opponent_swap": 19,
+       "position_drift": 190,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 81
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 192,
+      "scored": 844,
+      "rate": 0.22748815165876776,
+      "outcomes": {
+       "correct": 192,
+       "opponent_swap": 80,
+       "position_drift": 572,
+       "missing": 0,
+       "undecidable": 156
+      },
+      "position_hits": 249
+     },
+     "knee": {
+      "correct": 197,
+      "scored": 846,
+      "rate": 0.23286052009456265,
+      "outcomes": {
+       "correct": 197,
+       "opponent_swap": 104,
+       "position_drift": 545,
+       "missing": 0,
+       "undecidable": 154
+      },
+      "position_hits": 267
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 312,
+      "scored": 1411,
+      "rate": 0.221119773210489,
+      "outcomes": {
+       "correct": 312,
+       "opponent_swap": 176,
+       "position_drift": 923,
+       "missing": 0,
+       "undecidable": 269
+      },
+      "position_hits": 435
+     },
+     "True": {
+      "correct": 77,
+      "scored": 279,
+      "rate": 0.27598566308243727,
+      "outcomes": {
+       "correct": 77,
+       "opponent_swap": 8,
+       "position_drift": 194,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 81
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 0.2301775147928994,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accuracy": 0.2301775147928994,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accuracy": 0.2301775147928994,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accuracy": 0.2301775147928994,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accuracy": 0.2301775147928994,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accuracy": 0.2301775147928994,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 1.0,
+      "accuracy": 0.2301775147928994,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.9994082840236687,
+      "accuracy": 0.23031379514505623,
+      "kept": 1689
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.9988165680473373,
+      "accuracy": 0.23045023696682465,
+      "kept": 1688
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.9952662721893492,
+      "accuracy": 0.23127229488703924,
+      "kept": 1682
+     }
+    ]
+   },
+   "oracle_assignment@0.05": {
+    "label": "rtmw_gtbox_SYNTHETIC oracle_assignment 0.05",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.26272189349112424,
+    "position_only_rate": 0.2958579881656805,
+    "ownership_position_ci": {
+     "lo": 0.2243436754176611,
+     "hi": 0.30303030303030304,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 444,
+     "opponent_swap": 164,
+     "position_drift": 1082,
+     "missing": 0,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 257,
+      "scored": 982,
+      "rate": 0.26171079429735233,
+      "outcomes": {
+       "correct": 257,
+       "opponent_swap": 89,
+       "position_drift": 636,
+       "missing": 0,
+       "undecidable": 37
+      },
+      "position_hits": 291
+     },
+     "L1": {
+      "correct": 95,
+      "scored": 371,
+      "rate": 0.2560646900269542,
+      "outcomes": {
+       "correct": 95,
+       "opponent_swap": 43,
+       "position_drift": 233,
+       "missing": 0,
+       "undecidable": 17
+      },
+      "position_hits": 103
+     },
+     "L2": {
+      "correct": 92,
+      "scored": 337,
+      "rate": 0.27299703264094954,
+      "outcomes": {
+       "correct": 92,
+       "opponent_swap": 32,
+       "position_drift": 213,
+       "missing": 0,
+       "undecidable": 19
+      },
+      "position_hits": 106
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 160,
+      "scored": 541,
+      "rate": 0.2957486136783734,
+      "outcomes": {
+       "correct": 160,
+       "opponent_swap": 54,
+       "position_drift": 327,
+       "missing": 0,
+       "undecidable": 99
+      },
+      "position_hits": 172
+     },
+     "leg_entanglement": {
+      "correct": 284,
+      "scored": 1149,
+      "rate": 0.24717145343777197,
+      "outcomes": {
+       "correct": 284,
+       "opponent_swap": 110,
+       "position_drift": 755,
+       "missing": 0,
+       "undecidable": 211
+      },
+      "position_hits": 328
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 66,
+      "scored": 228,
+      "rate": 0.2894736842105263,
+      "outcomes": {
+       "correct": 66,
+       "opponent_swap": 26,
+       "position_drift": 136,
+       "missing": 0,
+       "undecidable": 52
+      },
+      "position_hits": 71
+     },
+     "fifty_fifty": {
+      "correct": 73,
+      "scored": 295,
+      "rate": 0.24745762711864408,
+      "outcomes": {
+       "correct": 73,
+       "opponent_swap": 29,
+       "position_drift": 193,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 85
+     },
+     "non_entanglement": {
+      "correct": 81,
+      "scored": 329,
+      "rate": 0.24620060790273557,
+      "outcomes": {
+       "correct": 81,
+       "opponent_swap": 33,
+       "position_drift": 215,
+       "missing": 0,
+       "undecidable": 71
+      },
+      "position_hits": 100
+     },
+     "other_entanglement": {
+      "correct": 95,
+      "scored": 323,
+      "rate": 0.29411764705882354,
+      "outcomes": {
+       "correct": 95,
+       "opponent_swap": 43,
+       "position_drift": 185,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 106
+     },
+     "outside_ashi": {
+      "correct": 57,
+      "scored": 240,
+      "rate": 0.2375,
+      "outcomes": {
+       "correct": 57,
+       "opponent_swap": 14,
+       "position_drift": 169,
+       "missing": 0,
+       "undecidable": 40
+      },
+      "position_hits": 61
+     },
+     "saddle": {
+      "correct": 72,
+      "scored": 275,
+      "rate": 0.26181818181818184,
+      "outcomes": {
+       "correct": 72,
+       "opponent_swap": 19,
+       "position_drift": 184,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 77
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 212,
+      "scored": 844,
+      "rate": 0.25118483412322273,
+      "outcomes": {
+       "correct": 212,
+       "opponent_swap": 80,
+       "position_drift": 552,
+       "missing": 0,
+       "undecidable": 156
+      },
+      "position_hits": 237
+     },
+     "knee": {
+      "correct": 232,
+      "scored": 846,
+      "rate": 0.27423167848699764,
+      "outcomes": {
+       "correct": 232,
+       "opponent_swap": 84,
+       "position_drift": 530,
+       "missing": 0,
+       "undecidable": 154
+      },
+      "position_hits": 263
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 367,
+      "scored": 1411,
+      "rate": 0.260099220411056,
+      "outcomes": {
+       "correct": 367,
+       "opponent_swap": 146,
+       "position_drift": 898,
+       "missing": 0,
+       "undecidable": 269
+      },
+      "position_hits": 420
+     },
+     "True": {
+      "correct": 77,
+      "scored": 279,
+      "rate": 0.27598566308243727,
+      "outcomes": {
+       "correct": 77,
+       "opponent_swap": 18,
+       "position_drift": 184,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 80
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 0.26272189349112424,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accuracy": 0.26272189349112424,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accuracy": 0.26272189349112424,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accuracy": 0.26272189349112424,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accuracy": 0.26272189349112424,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accuracy": 0.26272189349112424,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 0.9994082840236687,
+      "accuracy": 0.26287744227353466,
+      "kept": 1689
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.9988165680473373,
+      "accuracy": 0.26303317535545023,
+      "kept": 1688
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.9970414201183432,
+      "accuracy": 0.26350148367952525,
+      "kept": 1685
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.993491124260355,
+      "accuracy": 0.26444312090530075,
+      "kept": 1679
+     }
+    ]
+   },
+   "auto@0.1": {
+    "label": "rtmw_gtbox_SYNTHETIC auto 0.1",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.48698224852071004,
+    "position_only_rate": 0.6183431952662722,
+    "ownership_position_ci": {
+     "lo": 0.43079584775086505,
+     "hi": 0.5409934171154998,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 823,
+     "opponent_swap": 284,
+     "position_drift": 583,
+     "missing": 0,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 476,
+      "scored": 982,
+      "rate": 0.4847250509164969,
+      "outcomes": {
+       "correct": 476,
+       "opponent_swap": 157,
+       "position_drift": 349,
+       "missing": 0,
+       "undecidable": 37
+      },
+      "position_hits": 597
+     },
+     "L1": {
+      "correct": 181,
+      "scored": 371,
+      "rate": 0.48787061994609165,
+      "outcomes": {
+       "correct": 181,
+       "opponent_swap": 67,
+       "position_drift": 123,
+       "missing": 0,
+       "undecidable": 17
+      },
+      "position_hits": 231
+     },
+     "L2": {
+      "correct": 166,
+      "scored": 337,
+      "rate": 0.49258160237388726,
+      "outcomes": {
+       "correct": 166,
+       "opponent_swap": 60,
+       "position_drift": 111,
+       "missing": 0,
+       "undecidable": 19
+      },
+      "position_hits": 217
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 283,
+      "scored": 541,
+      "rate": 0.5231053604436229,
+      "outcomes": {
+       "correct": 283,
+       "opponent_swap": 56,
+       "position_drift": 202,
+       "missing": 0,
+       "undecidable": 99
+      },
+      "position_hits": 326
+     },
+     "leg_entanglement": {
+      "correct": 540,
+      "scored": 1149,
+      "rate": 0.4699738903394256,
+      "outcomes": {
+       "correct": 540,
+       "opponent_swap": 228,
+       "position_drift": 381,
+       "missing": 0,
+       "undecidable": 211
+      },
+      "position_hits": 719
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 114,
+      "scored": 228,
+      "rate": 0.5,
+      "outcomes": {
+       "correct": 114,
+       "opponent_swap": 35,
+       "position_drift": 79,
+       "missing": 0,
+       "undecidable": 52
+      },
+      "position_hits": 144
+     },
+     "fifty_fifty": {
+      "correct": 142,
+      "scored": 295,
+      "rate": 0.48135593220338985,
+      "outcomes": {
+       "correct": 142,
+       "opponent_swap": 55,
+       "position_drift": 98,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 187
+     },
+     "non_entanglement": {
+      "correct": 163,
+      "scored": 329,
+      "rate": 0.49544072948328266,
+      "outcomes": {
+       "correct": 163,
+       "opponent_swap": 68,
+       "position_drift": 98,
+       "missing": 0,
+       "undecidable": 71
+      },
+      "position_hits": 207
+     },
+     "other_entanglement": {
+      "correct": 165,
+      "scored": 323,
+      "rate": 0.5108359133126935,
+      "outcomes": {
+       "correct": 165,
+       "opponent_swap": 51,
+       "position_drift": 107,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 207
+     },
+     "outside_ashi": {
+      "correct": 101,
+      "scored": 240,
+      "rate": 0.42083333333333334,
+      "outcomes": {
+       "correct": 101,
+       "opponent_swap": 35,
+       "position_drift": 104,
+       "missing": 0,
+       "undecidable": 40
+      },
+      "position_hits": 126
+     },
+     "saddle": {
+      "correct": 138,
+      "scored": 275,
+      "rate": 0.5018181818181818,
+      "outcomes": {
+       "correct": 138,
+       "opponent_swap": 40,
+       "position_drift": 97,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 174
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 400,
+      "scored": 844,
+      "rate": 0.47393364928909953,
+      "outcomes": {
+       "correct": 400,
+       "opponent_swap": 124,
+       "position_drift": 320,
+       "missing": 0,
+       "undecidable": 156
+      },
+      "position_hits": 504
+     },
+     "knee": {
+      "correct": 423,
+      "scored": 846,
+      "rate": 0.5,
+      "outcomes": {
+       "correct": 423,
+       "opponent_swap": 160,
+       "position_drift": 263,
+       "missing": 0,
+       "undecidable": 154
+      },
+      "position_hits": 541
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 684,
+      "scored": 1411,
+      "rate": 0.4847625797306875,
+      "outcomes": {
+       "correct": 684,
+       "opponent_swap": 269,
+       "position_drift": 458,
+       "missing": 0,
+       "undecidable": 269
+      },
+      "position_hits": 888
+     },
+     "True": {
+      "correct": 139,
+      "scored": 279,
+      "rate": 0.4982078853046595,
+      "outcomes": {
+       "correct": 139,
+       "opponent_swap": 15,
+       "position_drift": 125,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 157
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 0.48698224852071004,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accuracy": 0.48698224852071004,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accuracy": 0.48698224852071004,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accuracy": 0.48698224852071004,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accuracy": 0.48698224852071004,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accuracy": 0.48698224852071004,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 1.0,
+      "accuracy": 0.48698224852071004,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.9994082840236687,
+      "accuracy": 0.4872705743043221,
+      "kept": 1689
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.9988165680473373,
+      "accuracy": 0.48755924170616116,
+      "kept": 1688
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.9952662721893492,
+      "accuracy": 0.4892984542211653,
+      "kept": 1682
+     }
+    ]
+   },
+   "oracle_assignment@0.1": {
+    "label": "rtmw_gtbox_SYNTHETIC oracle_assignment 0.1",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.5313609467455621,
+    "position_only_rate": 0.6047337278106509,
+    "ownership_position_ci": {
+     "lo": 0.4783895796329189,
+     "hi": 0.5819041986989947,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 898,
+     "opponent_swap": 271,
+     "position_drift": 521,
+     "missing": 0,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 520,
+      "scored": 982,
+      "rate": 0.5295315682281059,
+      "outcomes": {
+       "correct": 520,
+       "opponent_swap": 152,
+       "position_drift": 310,
+       "missing": 0,
+       "undecidable": 37
+      },
+      "position_hits": 586
+     },
+     "L1": {
+      "correct": 201,
+      "scored": 371,
+      "rate": 0.5417789757412399,
+      "outcomes": {
+       "correct": 201,
+       "opponent_swap": 63,
+       "position_drift": 107,
+       "missing": 0,
+       "undecidable": 17
+      },
+      "position_hits": 229
+     },
+     "L2": {
+      "correct": 177,
+      "scored": 337,
+      "rate": 0.5252225519287834,
+      "outcomes": {
+       "correct": 177,
+       "opponent_swap": 56,
+       "position_drift": 104,
+       "missing": 0,
+       "undecidable": 19
+      },
+      "position_hits": 207
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 299,
+      "scored": 541,
+      "rate": 0.5526802218114603,
+      "outcomes": {
+       "correct": 299,
+       "opponent_swap": 66,
+       "position_drift": 176,
+       "missing": 0,
+       "undecidable": 99
+      },
+      "position_hits": 323
+     },
+     "leg_entanglement": {
+      "correct": 599,
+      "scored": 1149,
+      "rate": 0.5213228894691035,
+      "outcomes": {
+       "correct": 599,
+       "opponent_swap": 205,
+       "position_drift": 345,
+       "missing": 0,
+       "undecidable": 211
+      },
+      "position_hits": 699
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 124,
+      "scored": 228,
+      "rate": 0.543859649122807,
+      "outcomes": {
+       "correct": 124,
+       "opponent_swap": 33,
+       "position_drift": 71,
+       "missing": 0,
+       "undecidable": 52
+      },
+      "position_hits": 140
+     },
+     "fifty_fifty": {
+      "correct": 161,
+      "scored": 295,
+      "rate": 0.5457627118644067,
+      "outcomes": {
+       "correct": 161,
+       "opponent_swap": 42,
+       "position_drift": 92,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 180
+     },
+     "non_entanglement": {
+      "correct": 180,
+      "scored": 329,
+      "rate": 0.547112462006079,
+      "outcomes": {
+       "correct": 180,
+       "opponent_swap": 62,
+       "position_drift": 87,
+       "missing": 0,
+       "undecidable": 71
+      },
+      "position_hits": 206
+     },
+     "other_entanglement": {
+      "correct": 175,
+      "scored": 323,
+      "rate": 0.541795665634675,
+      "outcomes": {
+       "correct": 175,
+       "opponent_swap": 47,
+       "position_drift": 101,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 201
+     },
+     "outside_ashi": {
+      "correct": 111,
+      "scored": 240,
+      "rate": 0.4625,
+      "outcomes": {
+       "correct": 111,
+       "opponent_swap": 39,
+       "position_drift": 90,
+       "missing": 0,
+       "undecidable": 40
+      },
+      "position_hits": 125
+     },
+     "saddle": {
+      "correct": 147,
+      "scored": 275,
+      "rate": 0.5345454545454545,
+      "outcomes": {
+       "correct": 147,
+       "opponent_swap": 48,
+       "position_drift": 80,
+       "missing": 0,
+       "undecidable": 53
+      },
+      "position_hits": 170
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 438,
+      "scored": 844,
+      "rate": 0.518957345971564,
+      "outcomes": {
+       "correct": 438,
+       "opponent_swap": 132,
+       "position_drift": 274,
+       "missing": 0,
+       "undecidable": 156
+      },
+      "position_hits": 493
+     },
+     "knee": {
+      "correct": 460,
+      "scored": 846,
+      "rate": 0.5437352245862884,
+      "outcomes": {
+       "correct": 460,
+       "opponent_swap": 139,
+       "position_drift": 247,
+       "missing": 0,
+       "undecidable": 154
+      },
+      "position_hits": 529
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 757,
+      "scored": 1411,
+      "rate": 0.5364989369241673,
+      "outcomes": {
+       "correct": 757,
+       "opponent_swap": 249,
+       "position_drift": 405,
+       "missing": 0,
+       "undecidable": 269
+      },
+      "position_hits": 868
+     },
+     "True": {
+      "correct": 141,
+      "scored": 279,
+      "rate": 0.5053763440860215,
+      "outcomes": {
+       "correct": 141,
+       "opponent_swap": 22,
+       "position_drift": 116,
+       "missing": 0,
+       "undecidable": 41
+      },
+      "position_hits": 154
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 1.0,
+      "accuracy": 0.5313609467455621,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 1.0,
+      "accuracy": 0.5313609467455621,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 1.0,
+      "accuracy": 0.5313609467455621,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "accuracy": 0.5313609467455621,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 1.0,
+      "accuracy": 0.5313609467455621,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 1.0,
+      "accuracy": 0.5313609467455621,
+      "kept": 1690
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 0.9994082840236687,
+      "accuracy": 0.5316755476613381,
+      "kept": 1689
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.9988165680473373,
+      "accuracy": 0.5319905213270142,
+      "kept": 1688
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.9970414201183432,
+      "accuracy": 0.5329376854599407,
+      "kept": 1685
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.9940828402366864,
+      "accuracy": 0.5345238095238095,
+      "kept": 1680
+     }
+    ]
+   }
+  },
+  "dwpose_gtbox_SYNTHETIC": {
+   "auto@0.05": {
+    "label": "dwpose_gtbox_SYNTHETIC auto 0.05",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.20650887573964496,
+    "position_only_rate": 0.26568047337278106,
+    "ownership_position_ci": {
+     "lo": 0.16344993968636912,
+     "hi": 0.24912075029308323,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 349,
+     "opponent_swap": 167,
+     "position_drift": 715,
+     "missing": 459,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 206,
+      "scored": 982,
+      "rate": 0.20977596741344195,
+      "outcomes": {
+       "correct": 206,
+       "opponent_swap": 96,
+       "position_drift": 423,
+       "missing": 257,
+       "undecidable": 37
+      },
+      "position_hits": 264
+     },
+     "L1": {
+      "correct": 77,
+      "scored": 371,
+      "rate": 0.20754716981132076,
+      "outcomes": {
+       "correct": 77,
+       "opponent_swap": 34,
+       "position_drift": 155,
+       "missing": 105,
+       "undecidable": 17
+      },
+      "position_hits": 95
+     },
+     "L2": {
+      "correct": 66,
+      "scored": 337,
+      "rate": 0.19584569732937684,
+      "outcomes": {
+       "correct": 66,
+       "opponent_swap": 37,
+       "position_drift": 137,
+       "missing": 97,
+       "undecidable": 19
+      },
+      "position_hits": 90
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 133,
+      "scored": 541,
+      "rate": 0.24584103512014788,
+      "outcomes": {
+       "correct": 133,
+       "opponent_swap": 41,
+       "position_drift": 240,
+       "missing": 127,
+       "undecidable": 99
+      },
+      "position_hits": 157
+     },
+     "leg_entanglement": {
+      "correct": 216,
+      "scored": 1149,
+      "rate": 0.18798955613577023,
+      "outcomes": {
+       "correct": 216,
+       "opponent_swap": 126,
+       "position_drift": 475,
+       "missing": 332,
+       "undecidable": 211
+      },
+      "position_hits": 292
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 42,
+      "scored": 228,
+      "rate": 0.18421052631578946,
+      "outcomes": {
+       "correct": 42,
+       "opponent_swap": 27,
+       "position_drift": 108,
+       "missing": 51,
+       "undecidable": 52
+      },
+      "position_hits": 57
+     },
+     "fifty_fifty": {
+      "correct": 59,
+      "scored": 295,
+      "rate": 0.2,
+      "outcomes": {
+       "correct": 59,
+       "opponent_swap": 30,
+       "position_drift": 136,
+       "missing": 70,
+       "undecidable": 41
+      },
+      "position_hits": 76
+     },
+     "non_entanglement": {
+      "correct": 69,
+      "scored": 329,
+      "rate": 0.20972644376899696,
+      "outcomes": {
+       "correct": 69,
+       "opponent_swap": 32,
+       "position_drift": 133,
+       "missing": 95,
+       "undecidable": 71
+      },
+      "position_hits": 90
+     },
+     "other_entanglement": {
+      "correct": 76,
+      "scored": 323,
+      "rate": 0.23529411764705882,
+      "outcomes": {
+       "correct": 76,
+       "opponent_swap": 36,
+       "position_drift": 119,
+       "missing": 92,
+       "undecidable": 53
+      },
+      "position_hits": 92
+     },
+     "outside_ashi": {
+      "correct": 44,
+      "scored": 240,
+      "rate": 0.18333333333333332,
+      "outcomes": {
+       "correct": 44,
+       "opponent_swap": 16,
+       "position_drift": 101,
+       "missing": 79,
+       "undecidable": 40
+      },
+      "position_hits": 56
+     },
+     "saddle": {
+      "correct": 59,
+      "scored": 275,
+      "rate": 0.21454545454545454,
+      "outcomes": {
+       "correct": 59,
+       "opponent_swap": 26,
+       "position_drift": 118,
+       "missing": 72,
+       "undecidable": 53
+      },
+      "position_hits": 78
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 192,
+      "scored": 844,
+      "rate": 0.22748815165876776,
+      "outcomes": {
+       "correct": 192,
+       "opponent_swap": 83,
+       "position_drift": 356,
+       "missing": 213,
+       "undecidable": 156
+      },
+      "position_hits": 240
+     },
+     "knee": {
+      "correct": 157,
+      "scored": 846,
+      "rate": 0.18557919621749408,
+      "outcomes": {
+       "correct": 157,
+       "opponent_swap": 84,
+       "position_drift": 359,
+       "missing": 246,
+       "undecidable": 154
+      },
+      "position_hits": 209
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 284,
+      "scored": 1411,
+      "rate": 0.2012756909992913,
+      "outcomes": {
+       "correct": 284,
+       "opponent_swap": 159,
+       "position_drift": 581,
+       "missing": 387,
+       "undecidable": 269
+      },
+      "position_hits": 382
+     },
+     "True": {
+      "correct": 65,
+      "scored": 279,
+      "rate": 0.23297491039426524,
+      "outcomes": {
+       "correct": 65,
+       "opponent_swap": 8,
+       "position_drift": 134,
+       "missing": 72,
+       "undecidable": 41
+      },
+      "position_hits": 67
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.2867707477403451,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.2867707477403451,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.2867707477403451,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.2867707477403451,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 0.5224852071005918,
+      "accuracy": 0.3420158550396376,
+      "kept": 883
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 0.363905325443787,
+      "accuracy": 0.3951219512195122,
+      "kept": 615
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 0.22071005917159764,
+      "accuracy": 0.46112600536193027,
+      "kept": 373
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.12662721893491125,
+      "accuracy": 0.5560747663551402,
+      "kept": 214
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.07633136094674556,
+      "accuracy": 0.6046511627906976,
+      "kept": 129
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.03017751479289941,
+      "accuracy": 0.6666666666666666,
+      "kept": 51
+     }
+    ]
+   },
+   "oracle_assignment@0.05": {
+    "label": "dwpose_gtbox_SYNTHETIC oracle_assignment 0.05",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.23136094674556212,
+    "position_only_rate": 0.2579881656804734,
+    "ownership_position_ci": {
+     "lo": 0.18516284680337755,
+     "hi": 0.27468060394889665,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 391,
+     "opponent_swap": 172,
+     "position_drift": 824,
+     "missing": 303,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 233,
+      "scored": 982,
+      "rate": 0.23727087576374745,
+      "outcomes": {
+       "correct": 233,
+       "opponent_swap": 94,
+       "position_drift": 480,
+       "missing": 175,
+       "undecidable": 37
+      },
+      "position_hits": 256
+     },
+     "L1": {
+      "correct": 78,
+      "scored": 371,
+      "rate": 0.21024258760107817,
+      "outcomes": {
+       "correct": 78,
+       "opponent_swap": 42,
+       "position_drift": 190,
+       "missing": 61,
+       "undecidable": 17
+      },
+      "position_hits": 92
+     },
+     "L2": {
+      "correct": 80,
+      "scored": 337,
+      "rate": 0.23738872403560832,
+      "outcomes": {
+       "correct": 80,
+       "opponent_swap": 36,
+       "position_drift": 154,
+       "missing": 67,
+       "undecidable": 19
+      },
+      "position_hits": 88
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 146,
+      "scored": 541,
+      "rate": 0.2698706099815157,
+      "outcomes": {
+       "correct": 146,
+       "opponent_swap": 52,
+       "position_drift": 255,
+       "missing": 88,
+       "undecidable": 99
+      },
+      "position_hits": 154
+     },
+     "leg_entanglement": {
+      "correct": 245,
+      "scored": 1149,
+      "rate": 0.21322889469103568,
+      "outcomes": {
+       "correct": 245,
+       "opponent_swap": 120,
+       "position_drift": 569,
+       "missing": 215,
+       "undecidable": 211
+      },
+      "position_hits": 282
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 49,
+      "scored": 228,
+      "rate": 0.2149122807017544,
+      "outcomes": {
+       "correct": 49,
+       "opponent_swap": 22,
+       "position_drift": 108,
+       "missing": 49,
+       "undecidable": 52
+      },
+      "position_hits": 56
+     },
+     "fifty_fifty": {
+      "correct": 68,
+      "scored": 295,
+      "rate": 0.2305084745762712,
+      "outcomes": {
+       "correct": 68,
+       "opponent_swap": 21,
+       "position_drift": 156,
+       "missing": 50,
+       "undecidable": 41
+      },
+      "position_hits": 72
+     },
+     "non_entanglement": {
+      "correct": 76,
+      "scored": 329,
+      "rate": 0.23100303951367782,
+      "outcomes": {
+       "correct": 76,
+       "opponent_swap": 29,
+       "position_drift": 169,
+       "missing": 55,
+       "undecidable": 71
+      },
+      "position_hits": 88
+     },
+     "other_entanglement": {
+      "correct": 83,
+      "scored": 323,
+      "rate": 0.25696594427244585,
+      "outcomes": {
+       "correct": 83,
+       "opponent_swap": 37,
+       "position_drift": 146,
+       "missing": 57,
+       "undecidable": 53
+      },
+      "position_hits": 90
+     },
+     "outside_ashi": {
+      "correct": 46,
+      "scored": 240,
+      "rate": 0.19166666666666668,
+      "outcomes": {
+       "correct": 46,
+       "opponent_swap": 28,
+       "position_drift": 109,
+       "missing": 57,
+       "undecidable": 40
+      },
+      "position_hits": 54
+     },
+     "saddle": {
+      "correct": 69,
+      "scored": 275,
+      "rate": 0.2509090909090909,
+      "outcomes": {
+       "correct": 69,
+       "opponent_swap": 35,
+       "position_drift": 136,
+       "missing": 35,
+       "undecidable": 53
+      },
+      "position_hits": 76
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 213,
+      "scored": 844,
+      "rate": 0.2523696682464455,
+      "outcomes": {
+       "correct": 213,
+       "opponent_swap": 88,
+       "position_drift": 395,
+       "missing": 148,
+       "undecidable": 156
+      },
+      "position_hits": 232
+     },
+     "knee": {
+      "correct": 178,
+      "scored": 846,
+      "rate": 0.21040189125295508,
+      "outcomes": {
+       "correct": 178,
+       "opponent_swap": 84,
+       "position_drift": 429,
+       "missing": 155,
+       "undecidable": 154
+      },
+      "position_hits": 204
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 326,
+      "scored": 1411,
+      "rate": 0.2310418143160879,
+      "outcomes": {
+       "correct": 326,
+       "opponent_swap": 160,
+       "position_drift": 689,
+       "missing": 236,
+       "undecidable": 269
+      },
+      "position_hits": 370
+     },
+     "True": {
+      "correct": 65,
+      "scored": 279,
+      "rate": 0.23297491039426524,
+      "outcomes": {
+       "correct": 65,
+       "opponent_swap": 12,
+       "position_drift": 135,
+       "missing": 67,
+       "undecidable": 41
+      },
+      "position_hits": 66
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 0.8189349112426035,
+      "accuracy": 0.282514450867052,
+      "kept": 1384
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 0.8189349112426035,
+      "accuracy": 0.282514450867052,
+      "kept": 1384
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 0.8189349112426035,
+      "accuracy": 0.282514450867052,
+      "kept": 1384
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 0.8189349112426035,
+      "accuracy": 0.282514450867052,
+      "kept": 1384
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 0.6177514792899408,
+      "accuracy": 0.303639846743295,
+      "kept": 1044
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 0.4550295857988166,
+      "accuracy": 0.32639791937581275,
+      "kept": 769
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 0.28402366863905326,
+      "accuracy": 0.35,
+      "kept": 480
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.16923076923076924,
+      "accuracy": 0.3951048951048951,
+      "kept": 286
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.10118343195266272,
+      "accuracy": 0.4327485380116959,
+      "kept": 171
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.03609467455621302,
+      "accuracy": 0.5409836065573771,
+      "kept": 61
+     }
+    ]
+   },
+   "auto@0.1": {
+    "label": "dwpose_gtbox_SYNTHETIC auto 0.1",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.4408284023668639,
+    "position_only_rate": 0.5414201183431953,
+    "ownership_position_ci": {
+     "lo": 0.3720508166969147,
+     "hi": 0.5089647194910353,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 745,
+     "opponent_swap": 210,
+     "position_drift": 310,
+     "missing": 425,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 443,
+      "scored": 982,
+      "rate": 0.4511201629327902,
+      "outcomes": {
+       "correct": 443,
+       "opponent_swap": 128,
+       "position_drift": 171,
+       "missing": 240,
+       "undecidable": 37
+      },
+      "position_hits": 536
+     },
+     "L1": {
+      "correct": 160,
+      "scored": 371,
+      "rate": 0.431266846361186,
+      "outcomes": {
+       "correct": 160,
+       "opponent_swap": 42,
+       "position_drift": 73,
+       "missing": 96,
+       "undecidable": 17
+      },
+      "position_hits": 196
+     },
+     "L2": {
+      "correct": 142,
+      "scored": 337,
+      "rate": 0.42136498516320475,
+      "outcomes": {
+       "correct": 142,
+       "opponent_swap": 40,
+       "position_drift": 66,
+       "missing": 89,
+       "undecidable": 19
+      },
+      "position_hits": 183
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 273,
+      "scored": 541,
+      "rate": 0.5046210720887245,
+      "outcomes": {
+       "correct": 273,
+       "opponent_swap": 44,
+       "position_drift": 102,
+       "missing": 122,
+       "undecidable": 99
+      },
+      "position_hits": 308
+     },
+     "leg_entanglement": {
+      "correct": 472,
+      "scored": 1149,
+      "rate": 0.41079199303742386,
+      "outcomes": {
+       "correct": 472,
+       "opponent_swap": 166,
+       "position_drift": 208,
+       "missing": 303,
+       "undecidable": 211
+      },
+      "position_hits": 607
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 107,
+      "scored": 228,
+      "rate": 0.4692982456140351,
+      "outcomes": {
+       "correct": 107,
+       "opponent_swap": 24,
+       "position_drift": 49,
+       "missing": 48,
+       "undecidable": 52
+      },
+      "position_hits": 124
+     },
+     "fifty_fifty": {
+      "correct": 144,
+      "scored": 295,
+      "rate": 0.488135593220339,
+      "outcomes": {
+       "correct": 144,
+       "opponent_swap": 33,
+       "position_drift": 53,
+       "missing": 65,
+       "undecidable": 41
+      },
+      "position_hits": 170
+     },
+     "non_entanglement": {
+      "correct": 151,
+      "scored": 329,
+      "rate": 0.45896656534954405,
+      "outcomes": {
+       "correct": 151,
+       "opponent_swap": 39,
+       "position_drift": 53,
+       "missing": 86,
+       "undecidable": 71
+      },
+      "position_hits": 183
+     },
+     "other_entanglement": {
+      "correct": 142,
+      "scored": 323,
+      "rate": 0.43962848297213625,
+      "outcomes": {
+       "correct": 142,
+       "opponent_swap": 44,
+       "position_drift": 56,
+       "missing": 81,
+       "undecidable": 53
+      },
+      "position_hits": 180
+     },
+     "outside_ashi": {
+      "correct": 85,
+      "scored": 240,
+      "rate": 0.3541666666666667,
+      "outcomes": {
+       "correct": 85,
+       "opponent_swap": 34,
+       "position_drift": 45,
+       "missing": 76,
+       "undecidable": 40
+      },
+      "position_hits": 110
+     },
+     "saddle": {
+      "correct": 116,
+      "scored": 275,
+      "rate": 0.4218181818181818,
+      "outcomes": {
+       "correct": 116,
+       "opponent_swap": 36,
+       "position_drift": 54,
+       "missing": 69,
+       "undecidable": 53
+      },
+      "position_hits": 148
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 373,
+      "scored": 844,
+      "rate": 0.4419431279620853,
+      "outcomes": {
+       "correct": 373,
+       "opponent_swap": 100,
+       "position_drift": 168,
+       "missing": 203,
+       "undecidable": 156
+      },
+      "position_hits": 454
+     },
+     "knee": {
+      "correct": 372,
+      "scored": 846,
+      "rate": 0.4397163120567376,
+      "outcomes": {
+       "correct": 372,
+       "opponent_swap": 110,
+       "position_drift": 142,
+       "missing": 222,
+       "undecidable": 154
+      },
+      "position_hits": 461
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 617,
+      "scored": 1411,
+      "rate": 0.4372785258681786,
+      "outcomes": {
+       "correct": 617,
+       "opponent_swap": 194,
+       "position_drift": 244,
+       "missing": 356,
+       "undecidable": 269
+      },
+      "position_hits": 771
+     },
+     "True": {
+      "correct": 128,
+      "scored": 279,
+      "rate": 0.45878136200716846,
+      "outcomes": {
+       "correct": 128,
+       "opponent_swap": 16,
+       "position_drift": 66,
+       "missing": 69,
+       "undecidable": 41
+      },
+      "position_hits": 144
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.6121610517666393,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.6121610517666393,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.6121610517666393,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 0.7201183431952662,
+      "accuracy": 0.6121610517666393,
+      "kept": 1217
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 0.5224852071005918,
+      "accuracy": 0.6976217440543602,
+      "kept": 883
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 0.363905325443787,
+      "accuracy": 0.7495934959349594,
+      "kept": 615
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 0.22071005917159764,
+      "accuracy": 0.8310991957104558,
+      "kept": 373
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.12662721893491125,
+      "accuracy": 0.8878504672897196,
+      "kept": 214
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.07633136094674556,
+      "accuracy": 0.8992248062015504,
+      "kept": 129
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.03017751479289941,
+      "accuracy": 0.9607843137254902,
+      "kept": 51
+     }
+    ]
+   },
+   "oracle_assignment@0.1": {
+    "label": "dwpose_gtbox_SYNTHETIC oracle_assignment 0.1",
+    "joints": 2000,
+    "scored": 1690,
+    "undecidable": 310,
+    "ownership_position_rate": 0.4757396449704142,
+    "position_only_rate": 0.5337278106508876,
+    "ownership_position_ci": {
+     "lo": 0.40166369578134287,
+     "hi": 0.5464705882352942,
+     "groups": 25,
+     "resamples": 2000
+    },
+    "outcomes": {
+     "correct": 804,
+     "opponent_swap": 244,
+     "position_drift": 371,
+     "missing": 271,
+     "undecidable": 310
+    },
+    "by_occlusion": {
+     "L0": {
+      "correct": 474,
+      "scored": 982,
+      "rate": 0.48268839103869654,
+      "outcomes": {
+       "correct": 474,
+       "opponent_swap": 147,
+       "position_drift": 200,
+       "missing": 161,
+       "undecidable": 37
+      },
+      "position_hits": 529
+     },
+     "L1": {
+      "correct": 171,
+      "scored": 371,
+      "rate": 0.4609164420485175,
+      "outcomes": {
+       "correct": 171,
+       "opponent_swap": 54,
+       "position_drift": 93,
+       "missing": 53,
+       "undecidable": 17
+      },
+      "position_hits": 194
+     },
+     "L2": {
+      "correct": 159,
+      "scored": 337,
+      "rate": 0.47181008902077154,
+      "outcomes": {
+       "correct": 159,
+       "opponent_swap": 43,
+       "position_drift": 78,
+       "missing": 57,
+       "undecidable": 19
+      },
+      "position_hits": 179
+     },
+     "L3": {
+      "correct": 0,
+      "scored": 0,
+      "rate": null,
+      "outcomes": {
+       "correct": 0,
+       "opponent_swap": 0,
+       "position_drift": 0,
+       "missing": 0,
+       "undecidable": 237
+      },
+      "position_hits": 0
+     }
+    },
+    "by_condition": {
+     "comparison": {
+      "correct": 285,
+      "scored": 541,
+      "rate": 0.5268022181146026,
+      "outcomes": {
+       "correct": 285,
+       "opponent_swap": 60,
+       "position_drift": 109,
+       "missing": 87,
+       "undecidable": 99
+      },
+      "position_hits": 304
+     },
+     "leg_entanglement": {
+      "correct": 519,
+      "scored": 1149,
+      "rate": 0.4516971279373368,
+      "outcomes": {
+       "correct": 519,
+       "opponent_swap": 184,
+       "position_drift": 262,
+       "missing": 184,
+       "undecidable": 211
+      },
+      "position_hits": 598
+     }
+    },
+    "by_position": {
+     "ashi_garami": {
+      "correct": 113,
+      "scored": 228,
+      "rate": 0.4956140350877193,
+      "outcomes": {
+       "correct": 113,
+       "opponent_swap": 23,
+       "position_drift": 53,
+       "missing": 39,
+       "undecidable": 52
+      },
+      "position_hits": 123
+     },
+     "fifty_fifty": {
+      "correct": 150,
+      "scored": 295,
+      "rate": 0.5084745762711864,
+      "outcomes": {
+       "correct": 150,
+       "opponent_swap": 37,
+       "position_drift": 68,
+       "missing": 40,
+       "undecidable": 41
+      },
+      "position_hits": 168
+     },
+     "non_entanglement": {
+      "correct": 163,
+      "scored": 329,
+      "rate": 0.49544072948328266,
+      "outcomes": {
+       "correct": 163,
+       "opponent_swap": 52,
+       "position_drift": 71,
+       "missing": 43,
+       "undecidable": 71
+      },
+      "position_hits": 181
+     },
+     "other_entanglement": {
+      "correct": 158,
+      "scored": 323,
+      "rate": 0.4891640866873065,
+      "outcomes": {
+       "correct": 158,
+       "opponent_swap": 42,
+       "position_drift": 69,
+       "missing": 54,
+       "undecidable": 53
+      },
+      "position_hits": 177
+     },
+     "outside_ashi": {
+      "correct": 95,
+      "scored": 240,
+      "rate": 0.3958333333333333,
+      "outcomes": {
+       "correct": 95,
+       "opponent_swap": 37,
+       "position_drift": 51,
+       "missing": 57,
+       "undecidable": 40
+      },
+      "position_hits": 106
+     },
+     "saddle": {
+      "correct": 125,
+      "scored": 275,
+      "rate": 0.45454545454545453,
+      "outcomes": {
+       "correct": 125,
+       "opponent_swap": 53,
+       "position_drift": 59,
+       "missing": 38,
+       "undecidable": 53
+      },
+      "position_hits": 147
+     }
+    },
+    "by_joint_type": {
+     "ankle": {
+      "correct": 403,
+      "scored": 844,
+      "rate": 0.4774881516587678,
+      "outcomes": {
+       "correct": 403,
+       "opponent_swap": 124,
+       "position_drift": 188,
+       "missing": 129,
+       "undecidable": 156
+      },
+      "position_hits": 450
+     },
+     "knee": {
+      "correct": 401,
+      "scored": 846,
+      "rate": 0.4739952718676123,
+      "outcomes": {
+       "correct": 401,
+       "opponent_swap": 120,
+       "position_drift": 183,
+       "missing": 142,
+       "undecidable": 154
+      },
+      "position_hits": 452
+     }
+    },
+    "by_referee": {
+     "False": {
+      "correct": 672,
+      "scored": 1411,
+      "rate": 0.47625797306874557,
+      "outcomes": {
+       "correct": 672,
+       "opponent_swap": 228,
+       "position_drift": 306,
+       "missing": 205,
+       "undecidable": 269
+      },
+      "position_hits": 758
+     },
+     "True": {
+      "correct": 132,
+      "scored": 279,
+      "rate": 0.4731182795698925,
+      "outcomes": {
+       "correct": 132,
+       "opponent_swap": 16,
+       "position_drift": 65,
+       "missing": 66,
+       "undecidable": 41
+      },
+      "position_hits": 144
+     }
+    },
+    "confidence_curve": [
+     {
+      "threshold": 0.0,
+      "coverage": 0.8337278106508875,
+      "accuracy": 0.5706174591909156,
+      "kept": 1409
+     },
+     {
+      "threshold": 0.1,
+      "coverage": 0.8337278106508875,
+      "accuracy": 0.5706174591909156,
+      "kept": 1409
+     },
+     {
+      "threshold": 0.2,
+      "coverage": 0.8337278106508875,
+      "accuracy": 0.5706174591909156,
+      "kept": 1409
+     },
+     {
+      "threshold": 0.3,
+      "coverage": 0.8337278106508875,
+      "accuracy": 0.5706174591909156,
+      "kept": 1409
+     },
+     {
+      "threshold": 0.4,
+      "coverage": 0.6224852071005917,
+      "accuracy": 0.6197718631178707,
+      "kept": 1052
+     },
+     {
+      "threshold": 0.5,
+      "coverage": 0.4485207100591716,
+      "accuracy": 0.6358839050131926,
+      "kept": 758
+     },
+     {
+      "threshold": 0.6,
+      "coverage": 0.28402366863905326,
+      "accuracy": 0.68125,
+      "kept": 480
+     },
+     {
+      "threshold": 0.7,
+      "coverage": 0.16745562130177516,
+      "accuracy": 0.7208480565371025,
+      "kept": 283
+     },
+     {
+      "threshold": 0.8,
+      "coverage": 0.09526627218934912,
+      "accuracy": 0.7515527950310559,
+      "kept": 161
+     },
+     {
+      "threshold": 0.9,
+      "coverage": 0.03550295857988166,
+      "accuracy": 0.8166666666666667,
+      "kept": 60
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+  "provenance": {
+    "contract": {
+      "settings": {
+        "seed": 10031,
+        "steps": 80,
+        "checkpoint_every": 20,
+        "head_lr": 0.0001,
+        "feature_lr": 1e-05,
+        "grad_clip": 1.0,
+        "feature_scope": "stage4[-1].branches[0] convolution weights only",
+        "batch_norm": "all statistics and affine parameters frozen",
+        "external_indices": [
+          2,
+          11,
+          20,
+          23,
+          32,
+          41
+        ],
+        "independent_accuracy": null,
+        "automatic_deployment": false
+      },
+      "code": {
+        "contact_feature_v1.py": "bfe4738a4a69cc18112f3d1f77d11497af5396c7352c3a90796b4f55d2383f6a",
+        "hard_contact_acquire.py": "b68b8a9a1fa1a20f87618bce49427cf5ea53e2c154c736cd0c7398a3f606438c",
+        "contact_feature_labels_v1.json": "6037e1216e7aa9f57e869abc5a4c7cc229cd7f45b019174b4795629211fbf69a",
+        "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+        "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+        "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+        "buctd_core.py": "4ea3c9303390b83f089f4d3358416a9981d5e0976b8e9a1311e0ff7e59bcef8b",
+        "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+        "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+        "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+        "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+        "two_only_refine.py": "fc688214b44dcd52b494c0defc18aa63453c456d5d305f8372149987d3c0e6f5",
+        "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19"
+      },
+      "intake_sha256": "d626436b6767f1a1435335858adf926527810bac4cc1db0660f8155e20e4348f",
+      "previous_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+      "domain_pairs_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+      "packet_sha256": "af81917a7d5e6f598daad1970d8bee909819a91117e2f7303d4ae84d645e5921",
+      "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+      "official_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+      "vendor": {
+        "lib/models/pose_hrnet.py": "7fc6760014096970f63ea29bc5d83ddede975e851711a1599e2f3c1b6f77fbdc",
+        "lib/config/default.py": "64f9c450f4dd70784c0c6f9ee56ff24513bb8a236b603e0e8a31d83efb7253d1",
+        "lib/dataset/JointsDataset.py": "25d8cb1192167094c7eca81a910ca9437088e38d1a9a22367386ecf9bc496b2c",
+        "lib/utils/transforms.py": "8905da86a267e9ddd358c72d96797c9ecfa4acf3bf449aadaeedf15e14acc645",
+        "lib/core/inference.py": "d8e21ef46916ac8e20db900ba063121846e2473a4c605123571b49ec60959519",
+        "experiments/coco/hrnet/w48_384x288_adam_lr1e-3.yaml": "75f2ce37f43289fe4056dab4d58a053ddc280a50748f43534310f81e557d940c"
+      },
+      "independent_ground_truth": false,
+      "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+      "external_role": "previously used gym development; NOT blind evaluation"
+    },
+    "cache_sha256": "fd4c71ada6ea00004bcede98d8b017acbd4032079c49dc9571d8d814196274ef",
+    "arm": "head_only"
+  },
+  "status": "complete",
+  "step": 80,
+  "files": {
+    "state_020.pt": "1de3afd1e30cce13aab364f973d00cf2c868ad1972e8adfb89bb486450439071",
+    "state_040.pt": "22645e33ae56fd91662efde8dbaf72927fb6211fe744790fb5701c22c22ff6aa",
+    "state_060.pt": "824de208f75e96c77080ceecfdf4a4966a40b159e097e2fab33b4c359507f813",
+    "state_080.pt": "a916e3e148a60ec61199497cf4f2b0fc01cd13a1981d4b34d26e4254ec843617"
+  },
+  "state_file": "state_080.pt",
+  "initial_head_fingerprint": "5a88096a22757d9edb99852dedd269d8a0cf0b9c628b24bc4f7e7e8209030003",
+  "final_head_fingerprint": "e9b288d22cfcfb210284b5eb038c66f3981338a0fff4966c9ca270b29a0bdd9c",
+  "initial_branch_fingerprint": "40381545feac6d016e67df693fd26f2ed04e5110e7e46828a07bdecab9fd4dfb",
+  "final_branch_fingerprint": "40381545feac6d016e67df693fd26f2ed04e5110e7e46828a07bdecab9fd4dfb",
+  "frozen_fingerprint": "9f50e606fb61fd7e3595ee5553ff96c0266fb1f147e7f678fe365a88e917bb57",
+  "trainable_parameters": 13922,
+  "trainable_names": [
+    "head.adapter.0.weight",
+    "head.adapter.0.bias",
+    "head.adapter.2.weight",
+    "head.adapter.2.bias"
+  ]
+}

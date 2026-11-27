@@ -1,0 +1,505 @@
+{
+  "index": 70,
+  "decoded": {
+    "hip_nodes": {
+      "arm": "hip_nodes",
+      "total_reward": 0.12433008581349347,
+      "state_count": 2163,
+      "decisions": [
+        {
+          "slot": 0,
+          "person": 0,
+          "side": "left",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.031085970650441608,
+          "reason": "null",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 1,
+          "person": 0,
+          "side": "right",
+          "selected_index": 1,
+          "candidate": {
+            "xy": [
+              [
+                24,
+                27
+              ],
+              [
+                18,
+                27
+              ]
+            ],
+            "joints": [
+              14,
+              16
+            ],
+            "person": 0,
+            "side": "right",
+            "scores": [
+              0.2742675244808197,
+              0.3252582848072052
+            ],
+            "rival_scores": [
+              0.09509970247745514,
+              0.06577549874782562
+            ],
+            "quality": 0.08906765537839789,
+            "ownership_evidence": 0.574322705176438,
+            "source": "same_current_conditioned_joint_peaks",
+            "proposed_hip": [
+              25,
+              34
+            ],
+            "hip_joint": 12,
+            "hip_score": 0.28336775302886963,
+            "shank_index": 0,
+            "upper_reference": [
+              31.076957027911853,
+              33.15004743925695
+            ],
+            "weak_chain_score": 0.5890676553783979,
+            "hip_margin": 0.08906765537839789,
+            "hip_ambiguous": false
+          },
+          "xy": [
+            [
+              24,
+              27
+            ],
+            [
+              18,
+              27
+            ]
+          ],
+          "margin": 0.08906765537839789,
+          "reason": "accepted_unverified",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": [
+            25,
+            34
+          ],
+          "hip_observed": false
+        },
+        {
+          "slot": 2,
+          "person": 1,
+          "side": "left",
+          "selected_index": 1,
+          "candidate": {
+            "xy": [
+              [
+                21,
+                36
+              ],
+              [
+                14,
+                41
+              ]
+            ],
+            "joints": [
+              13,
+              15
+            ],
+            "person": 1,
+            "side": "left",
+            "scores": [
+              0.34798917174339294,
+              0.3640875816345215
+            ],
+            "rival_scores": [
+              0.36385565996170044,
+              0.39090391993522644
+            ],
+            "quality": 0.03526243043509558,
+            "ownership_evidence": -0.028903950726153073,
+            "source": "same_current_conditioned_joint_peaks",
+            "proposed_hip": [
+              17,
+              34
+            ],
+            "hip_joint": 11,
+            "hip_score": 0.3958495557308197,
+            "shank_index": 0,
+            "upper_reference": [
+              22.341372786289448,
+              30.045186005601035
+            ],
+            "weak_chain_score": 0.5352624304350956,
+            "hip_margin": 0.03526243043509558,
+            "hip_ambiguous": true
+          },
+          "xy": null,
+          "margin": 0.031085970650441608,
+          "reason": "ambiguous",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 3,
+          "person": 1,
+          "side": "right",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.032922051162227794,
+          "reason": "null",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        }
+      ],
+      "accepted": 1,
+      "accuracy": null
+    },
+    "chain_edges": {
+      "arm": "chain_edges",
+      "total_reward": 0.0,
+      "state_count": 2163,
+      "decisions": [
+        {
+          "slot": 0,
+          "person": 0,
+          "side": "left",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.4456246126036605,
+          "reason": "null",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 1,
+          "person": 0,
+          "side": "right",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.15470564353134147,
+          "reason": "null",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 2,
+          "person": 1,
+          "side": "left",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.06749917103024683,
+          "reason": "null",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 3,
+          "person": 1,
+          "side": "right",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.15748758275724023,
+          "reason": "null",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        }
+      ],
+      "accepted": 0,
+      "accuracy": null
+    },
+    "chain_graph": {
+      "arm": "chain_graph",
+      "total_reward": 0.0,
+      "state_count": 2163,
+      "decisions": [
+        {
+          "slot": 0,
+          "person": 0,
+          "side": "left",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.4456246126036605,
+          "reason": "null",
+          "hip": null,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 1,
+          "person": 0,
+          "side": "right",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.15470564353134147,
+          "reason": "null",
+          "hip": null,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 2,
+          "person": 1,
+          "side": "left",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.06749917103024683,
+          "reason": "null",
+          "hip": null,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        },
+        {
+          "slot": 3,
+          "person": 1,
+          "side": "right",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.15748758275724023,
+          "reason": "null",
+          "hip": null,
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "risk_warning": null,
+          "proposed_hip": null,
+          "hip_observed": false
+        }
+      ],
+      "accepted": 0,
+      "accuracy": null
+    },
+    "old_torso": {
+      "arm": "old_torso",
+      "total_reward": 0.5728439743595105,
+      "state_count": 2163,
+      "decisions": [
+        {
+          "slot": 0,
+          "person": 0,
+          "side": "left",
+          "selected_index": 1,
+          "candidate": {
+            "xy": [
+              [
+                21,
+                35
+              ],
+              [
+                14,
+                41
+              ]
+            ],
+            "joints": [
+              13,
+              15
+            ],
+            "person": 0,
+            "side": "left",
+            "scores": [
+              0.39267247915267944,
+              0.39090391993522644
+            ],
+            "rival_scores": [
+              0.34304583072662354,
+              0.3640875816345215
+            ],
+            "quality": 0.28881772148902674,
+            "ownership_evidence": 0.05148595894501516,
+            "source": "same_person_conditioned_heatmap",
+            "weak_quality_score": 0.8888177214890267
+          },
+          "xy": [
+            [
+              21,
+              35
+            ],
+            [
+              14,
+              41
+            ]
+          ],
+          "margin": 0.111638096675579,
+          "reason": "accepted_unverified",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null
+        },
+        {
+          "slot": 1,
+          "person": 0,
+          "side": "right",
+          "selected_index": 1,
+          "candidate": {
+            "xy": [
+              [
+                24,
+                27
+              ],
+              [
+                18,
+                27
+              ]
+            ],
+            "joints": [
+              14,
+              16
+            ],
+            "person": 0,
+            "side": "right",
+            "scores": [
+              0.2742675244808197,
+              0.3252582848072052
+            ],
+            "rival_scores": [
+              0.09509970247745514,
+              0.06577549874782562
+            ],
+            "quality": 0.18013682521137075,
+            "ownership_evidence": 0.574322705176438,
+            "source": "same_person_conditioned_heatmap",
+            "weak_quality_score": 0.7801368252113707
+          },
+          "xy": [
+            [
+              24,
+              27
+            ],
+            [
+              18,
+              27
+            ]
+          ],
+          "margin": 0.18013682521137075,
+          "reason": "accepted_unverified",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null
+        },
+        {
+          "slot": 2,
+          "person": 1,
+          "side": "left",
+          "selected_index": 0,
+          "candidate": null,
+          "xy": null,
+          "margin": 0.111638096675579,
+          "reason": "null",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null
+        },
+        {
+          "slot": 3,
+          "person": 1,
+          "side": "right",
+          "selected_index": 1,
+          "candidate": {
+            "xy": [
+              [
+                15,
+                34
+              ],
+              [
+                10,
+                41
+              ]
+            ],
+            "joints": [
+              14,
+              16
+            ],
+            "person": 1,
+            "side": "right",
+            "scores": [
+              0.36846795678138733,
+              0.26854509115219116
+            ],
+            "rival_scores": [
+              0.21971650421619415,
+              0.2110891044139862
+            ],
+            "quality": 0.10388942765911302,
+            "ownership_evidence": 0.1863449543346812,
+            "source": "same_person_conditioned_heatmap",
+            "weak_quality_score": 0.703889427659113
+          },
+          "xy": [
+            [
+              15,
+              34
+            ],
+            [
+              10,
+              41
+            ]
+          ],
+          "margin": 0.10388942765911302,
+          "reason": "accepted_unverified",
+          "identity_verified": false,
+          "measurement_eligible": false,
+          "hip": null,
+          "risk_warning": null
+        }
+      ],
+      "accepted": 3,
+      "accuracy": null
+    }
+  },
+  "weak_counts": null,
+  "weak_full_chain_counts": null,
+  "identity_verified": false,
+  "measurement_eligible": false,
+  "risk_warning": null,
+  "independent_accuracy": null
+}

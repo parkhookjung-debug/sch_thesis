@@ -1,0 +1,153 @@
+{
+  "provenance": {
+    "contract": {
+      "settings": {
+        "seed": 10031,
+        "steps": 80,
+        "checkpoint_steps": [
+          20,
+          40,
+          80
+        ],
+        "head_lr": 0.0001,
+        "module_lr": 1e-05,
+        "grad_clip": 1.0,
+        "scope": "all Conv2d parameters in stage4[-1]; previous stages and all BN frozen",
+        "angles_deg": [
+          -25.0,
+          25.0,
+          -90.0,
+          90.0
+        ],
+        "augmentation": "expanded RGB rotation plus procedural rectangular occlusion",
+        "augmented_arm_schedule": "same base input order; odd zero-based steps use augmented RGB",
+        "hidden_labels": "dropped; no hidden-point target or teacher anchor in occluder region",
+        "independent_accuracy": null,
+        "automatic_deployment": false
+      },
+      "base_contract": {
+        "settings": {
+          "seed": 10031,
+          "steps": 80,
+          "checkpoint_every": 20,
+          "head_lr": 0.0001,
+          "feature_lr": 1e-05,
+          "grad_clip": 1.0,
+          "feature_scope": "stage4[-1].branches[0] convolution weights only",
+          "batch_norm": "all statistics and affine parameters frozen",
+          "external_indices": [
+            2,
+            11,
+            20,
+            23,
+            32,
+            41
+          ],
+          "independent_accuracy": null,
+          "automatic_deployment": false
+        },
+        "code": {
+          "contact_feature_v2.py": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+          "hard_contact_acquire.py": "b68b8a9a1fa1a20f87618bce49427cf5ea53e2c154c736cd0c7398a3f606438c",
+          "contact_feature_labels_v1.json": "6037e1216e7aa9f57e869abc5a4c7cc229cd7f45b019174b4795629211fbf69a",
+          "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+          "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+          "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+          "buctd_core.py": "4ea3c9303390b83f089f4d3358416a9981d5e0976b8e9a1311e0ff7e59bcef8b",
+          "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+          "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+          "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+          "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+          "two_only_refine.py": "fc688214b44dcd52b494c0defc18aa63453c456d5d305f8372149987d3c0e6f5",
+          "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19"
+        },
+        "intake_sha256": "d626436b6767f1a1435335858adf926527810bac4cc1db0660f8155e20e4348f",
+        "previous_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+        "domain_pairs_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+        "packet_sha256": "af81917a7d5e6f598daad1970d8bee909819a91117e2f7303d4ae84d645e5921",
+        "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+        "official_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+        "vendor": {
+          "lib/models/pose_hrnet.py": "7fc6760014096970f63ea29bc5d83ddede975e851711a1599e2f3c1b6f77fbdc",
+          "lib/config/default.py": "64f9c450f4dd70784c0c6f9ee56ff24513bb8a236b603e0e8a31d83efb7253d1",
+          "lib/dataset/JointsDataset.py": "25d8cb1192167094c7eca81a910ca9437088e38d1a9a22367386ecf9bc496b2c",
+          "lib/utils/transforms.py": "8905da86a267e9ddd358c72d96797c9ecfa4acf3bf449aadaeedf15e14acc645",
+          "lib/core/inference.py": "d8e21ef46916ac8e20db900ba063121846e2473a4c605123571b49ec60959519",
+          "experiments/coco/hrnet/w48_384x288_adam_lr1e-3.yaml": "75f2ce37f43289fe4056dab4d58a053ddc280a50748f43534310f81e557d940c"
+        },
+        "independent_ground_truth": false,
+        "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+        "external_role": "previously used gym development; NOT blind evaluation"
+      },
+      "old_cache_sha256": "14881b2684703299b5c78cec28957de7211e7ee9f7cc9efce52e8e49c0d9baa5",
+      "old_prepared_sha256": "a632fea10ccb9f6d02f72aa4d5939f2c9d19e312cc82bf7279e1f7fd9b103b7e",
+      "new_code_sha256": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1",
+      "sources_sha256": "5d36f03e494b129b63b5c5267cf8ccc444098d308c7390bf437374da0026c70d",
+      "packages": {
+        "torch": "2.11.0+cu128",
+        "numpy": "2.4.6",
+        "opencv-python": "5.0.0.93"
+      },
+      "weak_origin": "AI approximate visible regions, not human ground truth",
+      "local_only": true,
+      "independent_accuracy": null
+    },
+    "cache_sha256": "b627ff472cb2a966bcfbd7c594ad1ebe1c75c533ef6dc6afdbc401c6d07b5f5e",
+    "arm": "module_clean"
+  },
+  "status": "complete",
+  "step": 80,
+  "files": {
+    "state_020.pt": "145b862c8208cf481ce447e9d54967181595266c6e7cd2557236204d63ffa33b",
+    "state_040.pt": "914e123e704341e59ddf98ba2ade7f8c580b55b10547afbe765f8e6a0a26aea5",
+    "state_080.pt": "22d86b43d63479531b893a0fdb90abf6818c84a4ca0dcc275bb3b1b3b1a9d06a"
+  },
+  "state_file": "state_080.pt",
+  "frozen_fingerprint": "547f34dd12066c09af80b4e9cc5febbe743a602a22ef71b511e9e2e77111b24a",
+  "initial_head_fingerprint": "c8d92a01dbbb39a03cad3c85259449a384b7aea2958113a2c7980a5b0ab901f3",
+  "final_head_fingerprint": "4486517ad46b16e63e073cc2249bdec9f1c3f7588829dbc5f0ce62f9f12673bd",
+  "initial_module_fingerprint": "9e89246079f19c771b50b1d4786717a6c387851bc0848c0fab4a336049693061",
+  "final_module_fingerprint": "801eda4b12ffdc0998f3e47b55c72b66e217cb075a3a9a7292e8e22fde6bfd88",
+  "trainable_parameters": 14146658,
+  "trainable_names": [
+    "module.branches.0.0.conv1.weight",
+    "module.branches.0.0.conv2.weight",
+    "module.branches.0.1.conv1.weight",
+    "module.branches.0.1.conv2.weight",
+    "module.branches.0.2.conv1.weight",
+    "module.branches.0.2.conv2.weight",
+    "module.branches.0.3.conv1.weight",
+    "module.branches.0.3.conv2.weight",
+    "module.branches.1.0.conv1.weight",
+    "module.branches.1.0.conv2.weight",
+    "module.branches.1.1.conv1.weight",
+    "module.branches.1.1.conv2.weight",
+    "module.branches.1.2.conv1.weight",
+    "module.branches.1.2.conv2.weight",
+    "module.branches.1.3.conv1.weight",
+    "module.branches.1.3.conv2.weight",
+    "module.branches.2.0.conv1.weight",
+    "module.branches.2.0.conv2.weight",
+    "module.branches.2.1.conv1.weight",
+    "module.branches.2.1.conv2.weight",
+    "module.branches.2.2.conv1.weight",
+    "module.branches.2.2.conv2.weight",
+    "module.branches.2.3.conv1.weight",
+    "module.branches.2.3.conv2.weight",
+    "module.branches.3.0.conv1.weight",
+    "module.branches.3.0.conv2.weight",
+    "module.branches.3.1.conv1.weight",
+    "module.branches.3.1.conv2.weight",
+    "module.branches.3.2.conv1.weight",
+    "module.branches.3.2.conv2.weight",
+    "module.branches.3.3.conv1.weight",
+    "module.branches.3.3.conv2.weight",
+    "module.fuse_layers.0.1.0.weight",
+    "module.fuse_layers.0.2.0.weight",
+    "module.fuse_layers.0.3.0.weight",
+    "head.adapter.0.weight",
+    "head.adapter.0.bias",
+    "head.adapter.2.weight",
+    "head.adapter.2.bias"
+  ]
+}

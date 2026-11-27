@@ -1,0 +1,119 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 80,
+    "checkpoints": [
+      20,
+      40,
+      80
+    ],
+    "trainable": "cond_preNet[0] Conv only and residual head adapter; all other parameters and BN frozen",
+    "cond_lr": 1e-05,
+    "head_lr": 0.0001,
+    "grad_clip": 1.0,
+    "common_start": "heatmap_focus_v1/mse/state_080.pt, official conditional preNet unchanged",
+    "schedule": "same expanded18 order; robust odd zero-based updates use jitter+partial upper miss",
+    "train_jitter_px": 8.0,
+    "stress_jitter_px": 12.0,
+    "minimum_upper_per_owner": 2,
+    "corruption": "upper 0..10 only; no lower coordinates, identity swaps, or invented missing athlete",
+    "independent_accuracy": null,
+    "automatic_deployment": false,
+    "reference": "https://arxiv.org/html/2306.07879#S3",
+    "paper_scope": "B.5 jitter/miss motivation, NOT empirical error-distribution or full paper reproduction"
+  },
+  "training_fit_only": {
+    "common_start": {
+      "clean": {
+        "old": {
+          "partial_region_mse": 0.05864038757447686,
+          "teacher_anchor": 4.058109392904693e-05,
+          "weak_ownership_margin": 0.013260061459732242
+        },
+        "new": {
+          "partial_region_mse": 0.06052117422223091,
+          "teacher_anchor": 2.6248874974044156e-05,
+          "weak_ownership_margin": 0.029180561716202646
+        }
+      },
+      "stress": {
+        "old": {
+          "partial_region_mse": 0.06183673734111445,
+          "teacher_anchor": 0.0001774980810296256,
+          "weak_ownership_margin": 0.025961910623924007
+        },
+        "new": {
+          "partial_region_mse": 0.06519165774807334,
+          "teacher_anchor": 7.661109111722908e-05,
+          "weak_ownership_margin": 0.033788897475460544
+        }
+      }
+    },
+    "fusion_clean": {
+      "clean": {
+        "old": {
+          "partial_region_mse": 0.05753323196300438,
+          "teacher_anchor": 8.293374880200386e-05,
+          "weak_ownership_margin": 0.013419929099784764
+        },
+        "new": {
+          "partial_region_mse": 0.05990269500762224,
+          "teacher_anchor": 6.451271974583506e-05,
+          "weak_ownership_margin": 0.027536695852177218
+        }
+      },
+      "stress": {
+        "old": {
+          "partial_region_mse": 0.06096474906163556,
+          "teacher_anchor": 0.00021852335235702673,
+          "weak_ownership_margin": 0.0259957080706954
+        },
+        "new": {
+          "partial_region_mse": 0.06429739482700825,
+          "teacher_anchor": 0.00011612085108936299,
+          "weak_ownership_margin": 0.031370781260193326
+        }
+      }
+    },
+    "fusion_robust": {
+      "clean": {
+        "old": {
+          "partial_region_mse": 0.05778572548713003,
+          "teacher_anchor": 8.629524433802414e-05,
+          "weak_ownership_margin": 0.01329554027636602
+        },
+        "new": {
+          "partial_region_mse": 0.05953257577493787,
+          "teacher_anchor": 7.09706446286873e-05,
+          "weak_ownership_margin": 0.027374225290259346
+        }
+      },
+      "stress": {
+        "old": {
+          "partial_region_mse": 0.060831224279744286,
+          "teacher_anchor": 0.00022312800501822494,
+          "weak_ownership_margin": 0.02587285326860313
+        },
+        "new": {
+          "partial_region_mse": 0.06392174400389194,
+          "teacher_anchor": 0.00012338035867287545,
+          "weak_ownership_margin": 0.031201963072817307
+        }
+      }
+    }
+  },
+  "main_optimizer_updates": {
+    "fusion_clean": 80,
+    "fusion_robust": 80
+  },
+  "actual_full_model_training_forwards": 160,
+  "actual_full_model_report_forwards": 312,
+  "training_frames": 18,
+  "novel_videos": 0,
+  "novel_human_labels": 0,
+  "new_video_optimizer_frames": 0,
+  "stress_is_synthetic_conditions_on_training_images": true,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "default_pipeline_changed": false
+}

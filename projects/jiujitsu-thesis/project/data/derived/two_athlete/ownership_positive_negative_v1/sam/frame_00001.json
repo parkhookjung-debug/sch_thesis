@@ -1,0 +1,128 @@
+{
+  "prompts": [
+    {
+      "xy": [
+        [
+          175,
+          595
+        ],
+        [
+          222,
+          616
+        ],
+        [
+          226,
+          548
+        ],
+        [
+          295,
+          424
+        ],
+        [
+          406,
+          478
+        ],
+        [
+          372,
+          605
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "joint_indices": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "owner_verified": false,
+      "selected_by": "codex_visual_developer",
+      "not_anatomical_landmarks": true,
+      "policy": "positive_negative"
+    },
+    {
+      "xy": [
+        [
+          295,
+          424
+        ],
+        [
+          406,
+          478
+        ],
+        [
+          372,
+          605
+        ],
+        [
+          175,
+          595
+        ],
+        [
+          222,
+          616
+        ],
+        [
+          226,
+          548
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "joint_indices": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      "owner_verified": false,
+      "selected_by": "codex_visual_developer",
+      "not_anatomical_landmarks": true,
+      "policy": "positive_negative"
+    }
+  ],
+  "sam_model_scores": [
+    0.5696645379066467,
+    0.7057596445083618
+  ],
+  "mask_diagnostics": {
+    "area_px": [
+      21661,
+      33185
+    ],
+    "intersection_px": 1271,
+    "pair_mask_iou": 0.02372375174988334,
+    "identity_verified": false,
+    "not_ground_truth_metric": true
+  },
+  "identity_verified": false,
+  "automatic_masks_from_box_assisted_pose": false,
+  "developer_assisted": true,
+  "prompt_condition": "positive_negative",
+  "video_id": "msa-iDEgKUs",
+  "source_frame_index": 204,
+  "not_ground_truth": true,
+  "elapsed_seconds": 0.2730939000030048,
+  "files": {
+    "mask_00001_A.png": "bc5f821ce89a140d882fdbcbf26e365179b7e47e15ea9a9162768c483a399af6",
+    "mask_00001_B.png": "65db8a002c90decaeecaf96e032c3e4d4f4b2c3be17edc88bf1aded1189e767d",
+    "frame_00001.jpg": "f7e01cdeac96490312209ebe9e620d2c58b1f71325f75baa99b71abb0f300906"
+  },
+  "preview_sha256": "f7e01cdeac96490312209ebe9e620d2c58b1f71325f75baa99b71abb0f300906"
+}

@@ -1,0 +1,78 @@
+{
+  "verified_artifact_counts": {
+    "extension_warning_shadow_v1": 6,
+    "rtmo_latency_abba_v1": 102,
+    "rtmo_device_abba_v1": 102,
+    "extension_realtime_replay_v1": 13,
+    "extension_realtime_replay_v2": 17,
+    "extension_realtime_replay_v3": 17
+  },
+  "observations": 84,
+  "group_leg_slots": 404,
+  "raw_angles_available": 275,
+  "baseline_positive_frame_legs": 6,
+  "shadow_events": {
+    "quality_static_shadow": 1,
+    "quality_predictive_shadow": 3
+  },
+  "operational_unknown_slots": 404,
+  "operational_coverage": 0.0,
+  "independent_reference_available": false,
+  "injury_accuracy": null,
+  "event_recall": null,
+  "false_alerts_per_min": null,
+  "early_lead_time": null,
+  "device_benchmark": {
+    "cpu": {
+      "n": 48,
+      "median_ms": 329.06960000036634,
+      "p95_ms": 462.6726450000205,
+      "mean_ms": 344.9189437502203
+    },
+    "dml0": {
+      "n": 48,
+      "median_ms": 47.21074999906705,
+      "p95_ms": 57.46993499906239,
+      "mean_ms": 47.5799229165356
+    }
+  },
+  "gpu_max_ordered_coordinate_delta_px": 0.00308990478515625,
+  "paced_replays": {
+    "extension_realtime_replay_v1": {
+      "processed": 63,
+      "dropped": 21,
+      "stale_outputs": 10,
+      "median_ms": 153.38279999923543,
+      "p95_ms": 186.34623999969335,
+      "age_p95_ms": 268.72321999872923,
+      "inference_share": null
+    },
+    "extension_realtime_replay_v2": {
+      "processed": 71,
+      "dropped": 13,
+      "stale_outputs": 2,
+      "median_ms": 134.07619999998133,
+      "p95_ms": 155.37260000201059,
+      "age_p95_ms": 236.44864999956283,
+      "inference_share": 0.9755676881311778
+    },
+    "extension_realtime_replay_v3": {
+      "processed": 62,
+      "dropped": 22,
+      "stale_outputs": 11,
+      "median_ms": 158.19249999913154,
+      "p95_ms": 177.4715900015508,
+      "age_p95_ms": 273.4664300011357,
+      "inference_share": 0.9811038913542166
+    }
+  },
+  "source_manifest_hashes": {
+    "extension_warning_shadow_v1": "6e9ab16611b6e7ac5d17e83a756bf79ff6ec3cbd49574fc815077451a8754807",
+    "rtmo_latency_abba_v1": "8749221b8138fb6b56d9fdce50f9916ef50dde1c0bd63975c33b96b1f559d7d0",
+    "rtmo_device_abba_v1": "0e371ab469d3ee0f351118a70373e9a6237f37de427305bb68b40c17f1a8f774",
+    "extension_realtime_replay_v1": "b91ea262368a636ad7579a7d6f78f77dd08d107adcaabac171c01333c9bf5b56",
+    "extension_realtime_replay_v2": "33c844657028a1f55894849525382aa22d2ae7fd82b61f0d8b4181eb91749138",
+    "extension_realtime_replay_v3": "e45e9e3cc680d44ed5f144b376aba695d6eb0edb1a19815aa265d2fd1ffeb0b8"
+  },
+  "code_sha256": "51a00c8c4c27d655e9075e5804cc82b2e5a4e6f9b1d88aa55eac50bbb0e8e597"
+}

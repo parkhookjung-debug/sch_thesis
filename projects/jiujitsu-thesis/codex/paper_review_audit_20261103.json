@@ -1,0 +1,967 @@
+{
+  "protocol": "paper_review_protocol_20261103.md",
+  "primary_counts": {
+    "opponent_swap": 369,
+    "correct": 1097,
+    "position_drift": 247,
+    "missing": 51
+  },
+  "oracle_counts": {
+    "position_drift": 281,
+    "correct": 1323,
+    "opponent_swap": 100,
+    "missing": 60
+  },
+  "swap_by_occlusion": {
+    "L0": {
+      "swap": 261,
+      "n": 1346,
+      "rate": 0.19390787518573552
+    },
+    "L1": {
+      "swap": 42,
+      "n": 201,
+      "rate": 0.208955223880597
+    },
+    "L2": {
+      "swap": 66,
+      "n": 217,
+      "rate": 0.30414746543778803
+    }
+  },
+  "exploratory_paired_group_contrasts": {
+    "L2_minus_L1": {
+      "difference": 0.09519224155719103,
+      "ci": [
+        -0.03493737640079106,
+        0.23531890442443978
+      ],
+      "valid_resamples": 2000
+    },
+    "L2_minus_L0": {
+      "difference": 0.11023959025205252,
+      "ci": [
+        0.03498886564545514,
+        0.205481709082003
+      ],
+      "valid_resamples": 2000
+    }
+  },
+  "bootstrap": {
+    "groups": 38,
+    "resamples": 2000,
+    "seed": 1103
+  },
+  "oracle_swap_evidence": {
+    "own_gt_near_opponent_slot_only": 35,
+    "both": 10,
+    "own_prediction_near_opponent_gt": 55
+  },
+  "oracle_own_prediction_availability": {
+    "matched_joint_present": 89,
+    "no_linked_instance": 11
+  },
+  "oracle_swap_rows": [
+    {
+      "group": "G01",
+      "frame": 1948,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G01",
+      "frame": 3566,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "both",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G03",
+      "frame": 480,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G03",
+      "frame": 1738,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G03",
+      "frame": 1738,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G04",
+      "frame": 1986,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G04",
+      "frame": 1986,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G04",
+      "frame": 2030,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G04",
+      "frame": 2075,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G04",
+      "frame": 2255,
+      "athlete": "A",
+      "joint": "right_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G04",
+      "frame": 2255,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G04",
+      "frame": 2255,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G05",
+      "frame": 1343,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 2,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G05",
+      "frame": 1343,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G05",
+      "frame": 1630,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G05",
+      "frame": 1630,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G05",
+      "frame": 1918,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G05",
+      "frame": 1918,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "G05",
+      "frame": 2062,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G05",
+      "frame": 2206,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 4735,
+      "athlete": "A",
+      "joint": "left_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 2,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 4735,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 5634,
+      "athlete": "A",
+      "joint": "right_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 5634,
+      "athlete": "B",
+      "joint": "right_hip",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 5634,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 5994,
+      "athlete": "A",
+      "joint": "left_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 2,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 5994,
+      "athlete": "A",
+      "joint": "right_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 2,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 5994,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 2,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 6174,
+      "athlete": "A",
+      "joint": "right_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 6174,
+      "athlete": "B",
+      "joint": "left_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 3,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G08",
+      "frame": 6174,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 3,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G09",
+      "frame": 4149,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G09",
+      "frame": 4563,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G09",
+      "frame": 4977,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G09",
+      "frame": 4977,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G10",
+      "frame": 926,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G10",
+      "frame": 1004,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G15",
+      "frame": 1828,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G15",
+      "frame": 1828,
+      "athlete": "A",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G15",
+      "frame": 1828,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G15",
+      "frame": 2188,
+      "athlete": "A",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G17",
+      "frame": 4085,
+      "athlete": "A",
+      "joint": "left_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G20",
+      "frame": 4541,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G24",
+      "frame": 620,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G24",
+      "frame": 1106,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 2,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G26",
+      "frame": 624,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G26",
+      "frame": 716,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G26",
+      "frame": 808,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "both",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G26",
+      "frame": 993,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G26",
+      "frame": 993,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G32",
+      "frame": 6592,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 2,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G32",
+      "frame": 6758,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G32",
+      "frame": 6758,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G32",
+      "frame": 6922,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 6,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G32",
+      "frame": 6922,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 6,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G33",
+      "frame": 5688,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "both",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G33",
+      "frame": 5832,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "both",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G36",
+      "frame": 3920,
+      "athlete": "B",
+      "joint": "left_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 4,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G36",
+      "frame": 3920,
+      "athlete": "B",
+      "joint": "right_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 4,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G36",
+      "frame": 3920,
+      "athlete": "B",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 4,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G45",
+      "frame": 7442,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G73",
+      "frame": 1199,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 3,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G73",
+      "frame": 1199,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G73",
+      "frame": 1199,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G73",
+      "frame": 2877,
+      "athlete": "A",
+      "joint": "left_hip",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 5,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G73",
+      "frame": 2877,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 5,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G74",
+      "frame": 929,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G74",
+      "frame": 929,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G74",
+      "frame": 929,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G75",
+      "frame": 20140,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 629,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "both",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 629,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "both",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 629,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "both",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 629,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "both",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 779,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 779,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 779,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "G76",
+      "frame": 779,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "G76",
+      "frame": 1214,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 1214,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G76",
+      "frame": 1431,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "G77",
+      "frame": 3200,
+      "athlete": "A",
+      "joint": "right_hip",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G79",
+      "frame": 4615,
+      "athlete": "A",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 4,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G79",
+      "frame": 4855,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "both",
+      "linked_instance": 7,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G79",
+      "frame": 4855,
+      "athlete": "B",
+      "joint": "left_hip",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 6,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G79",
+      "frame": 4855,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 6,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G80",
+      "frame": 810,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G80",
+      "frame": 810,
+      "athlete": "B",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G80",
+      "frame": 1020,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "G80",
+      "frame": 1020,
+      "athlete": "B",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "V01",
+      "frame": 4953,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "V01",
+      "frame": 4953,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "V02",
+      "frame": 300473,
+      "athlete": "B",
+      "joint": "left_ankle",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 0,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "V02",
+      "frame": 303804,
+      "athlete": "A",
+      "joint": "left_knee",
+      "evidence": "both",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "V02",
+      "frame": 304266,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_prediction_near_opponent_gt",
+      "linked_instance": 1,
+      "matched_prediction_present": true
+    },
+    {
+      "group": "V03",
+      "frame": 604354,
+      "athlete": "A",
+      "joint": "left_hip",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "V03",
+      "frame": 604354,
+      "athlete": "A",
+      "joint": "right_hip",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "V03",
+      "frame": 701622,
+      "athlete": "A",
+      "joint": "right_knee",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "V03",
+      "frame": 701622,
+      "athlete": "A",
+      "joint": "left_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    },
+    {
+      "group": "V03",
+      "frame": 701622,
+      "athlete": "A",
+      "joint": "right_ankle",
+      "evidence": "own_gt_near_opponent_slot_only",
+      "linked_instance": null,
+      "matched_prediction_present": false
+    }
+  ],
+  "note": "Exploratory review diagnostics; not a preregistered replacement for the paper analyses. No original files modified."
+}

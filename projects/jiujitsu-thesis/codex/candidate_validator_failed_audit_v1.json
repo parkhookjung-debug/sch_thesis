@@ -1,0 +1,10 @@
+{
+  "failure": "in-memory diagnostic frame keys were integers, serialized JSON keys strings",
+  "affected": "audit summary comparison only; model training and saved report unchanged",
+  "correction": "JSON round-trip for JSON summary comparison; strict tensor and optimizer comparison unchanged",
+  "optimizer_updates_main_model": 0,
+  "disposable_resume_verification_updates": 40,
+  "cached_head_pair_forwards": 76,
+  "new_full_backbone_forwards": 0,
+  "independent_accuracy": null
+}

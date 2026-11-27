@@ -1,0 +1,10 @@
+{
+  "failed_command": "nonjoint_experiment_v1.py --stage report",
+  "reason": "Development uses separate per-owner detector crops; some physical head patches lie outside another owner's crop. Strict training union-crop patch projection intentionally rejects that.",
+  "training_artifacts_changed": false,
+  "additional_optimizer_updates": 0,
+  "additional_full_backbone_forwards": 0,
+  "report_written_before_failure": false,
+  "replacement_report": "nonjoint_report_v1.py",
+  "repair": "Skip out-of-crop diagnostic owner-map projections and explicitly report coverage, never clamp to crop border. Training projection remains strict and frozen."
+}

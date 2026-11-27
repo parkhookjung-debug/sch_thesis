@@ -1,0 +1,168 @@
+{
+  "index": 39,
+  "clip": "gym_inverted",
+  "frame": 11993,
+  "track_ids": [
+    1,
+    2
+  ],
+  "boxes": [
+    [
+      136.17807006835938,
+      0.0,
+      476.7895812988281,
+      320.3705139160156
+    ],
+    [
+      163.08872985839844,
+      54.73893737792969,
+      482.990478515625,
+      360.0
+    ]
+  ],
+  "identity_verified": false,
+  "independent_accuracy": null,
+  "measurement_eligible": false,
+  "risk_warning": null,
+  "conditions": {
+    "upper_mask": {
+      "prompts": [
+        {
+          "xy": [
+            [
+              366.6207580566406,
+              67.19275665283203
+            ],
+            [
+              293.33929443359375,
+              86.8157958984375
+            ]
+          ],
+          "joint_indices": [
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        },
+        {
+          "xy": [
+            [
+              295.00421142578125,
+              273.04864501953125
+            ],
+            [
+              356.0776062011719,
+              222.15155029296875
+            ]
+          ],
+          "joint_indices": [
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        }
+      ],
+      "scores": [
+        0.9058815240859985,
+        0.84101802110672
+      ],
+      "decoder_seconds": [
+        0.10433980000379961,
+        0.004873199999565259
+      ],
+      "diagnostics": {
+        "area_px": [
+          16286,
+          12436
+        ],
+        "intersection_px": 10,
+        "pair_mask_iou": 0.00034828643076065756,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    },
+    "visibility_mask": {
+      "prompts": [
+        {
+          "joint_indices": [
+            14,
+            9,
+            13
+          ],
+          "xy": [
+            [
+              285.1971397837822,
+              162.83796936624856
+            ],
+            [
+              364.7926002812394,
+              126.09228669184574
+            ],
+            [
+              318.4607613939852,
+              158.56092283832248
+            ]
+          ],
+          "model_visibility": [
+            0.9903289079666138,
+            0.9886182546615601,
+            0.9870116710662842
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        },
+        {
+          "joint_indices": [
+            17,
+            9,
+            5
+          ],
+          "xy": [
+            [
+              324.7896469366375,
+              252.64475269844786
+            ],
+            [
+              245.41134195360712,
+              230.13153633759873
+            ],
+            [
+              298.7529696798611,
+              279.2604996219927
+            ]
+          ],
+          "model_visibility": [
+            0.9766327142715454,
+            0.9736140966415405,
+            0.9662153720855713
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        }
+      ],
+      "scores": [
+        0.8336758613586426,
+        0.8168598413467407
+      ],
+      "decoder_seconds": [
+        0.005812000003061257,
+        0.005206999994697981
+      ],
+      "diagnostics": {
+        "area_px": [
+          16873,
+          12591
+        ],
+        "intersection_px": 114,
+        "pair_mask_iou": 0.0038841567291311753,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    }
+  },
+  "image_encoder_seconds": 0.013132800013408996
+}

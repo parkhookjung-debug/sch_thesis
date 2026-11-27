@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI 관절 후보 검토</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f6;color:#20272d;font-family:Arial,"Malgun Gothic",sans-serif;font-size:14px;letter-spacing:0}header{padding:14px 20px;border-bottom:1px solid #ccd4da;background:#fff;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:20px;margin:0}#saveState{font-size:13px;color:#56636d}main{max-width:1400px;margin:auto;padding:18px}.bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}button,select,input{font:inherit;min-height:36px;border:1px solid #b9c5cf;border-radius:4px;background:white;color:#20272d;padding:6px 9px}button{cursor:pointer}button:hover{background:#eaf1f4}button:disabled{opacity:.45;cursor:default}button svg{width:18px;height:18px;vertical-align:middle}.icon{width:38px;height:38px;padding:8px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:18px}.scene{min-width:0;overflow:auto}canvas{display:block;width:100%;min-width:640px;aspect-ratio:16/9;background:#dce2e6;touch-action:none;border:1px solid #bdc9d1}aside{border-left:1px solid #ccd4da;padding-left:16px;min-width:0}.field{display:flex;gap:8px;margin:10px 0;align-items:center}.field label{min-width:65px}.field input,.field select{min-width:0;width:100%}.coords{display:grid;grid-template-columns:1fr 1fr;gap:8px}.point-list{display:grid;gap:5px;max-height:320px;overflow:auto;margin:12px 0}.point-list button{text-align:left;width:100%;white-space:normal;overflow-wrap:anywhere;font-size:13px}.point-list button[aria-pressed=true]{outline:2px solid #007d91;background:#e5f4f6}.owner{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px}.muted{color:#596973;font-size:13px;line-height:1.6}#frameInfo{margin:8px 0;font-size:14px}#legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:13px}.toggle{display:flex;gap:0}.toggle button{border-radius:0}.toggle button[aria-pressed=true]{background:#202d36;color:white}#revisionFile{max-width:200px;font-size:12px}#zoom{width:110px}#status{font-size:13px;margin:12px 0;color:#785016}#frameSelect{max-width:360px;min-width:220px}#sourceInfo{overflow-wrap:anywhere}.zoom-label{font-size:13px}@media(max-width:800px){main{padding:12px}.layout{grid-template-columns:minmax(0,1fr)}aside{border-left:0;border-top:1px solid #ccd4da;padding:12px 0}.point-list{max-height:210px}canvas{min-width:0}#frameSelect{flex:1;min-width:170px;max-width:100%}header{padding:12px}h1{font-size:18px}}
+.coords input{min-width:0;width:100%}
+</style>
+<header><h1>AI 관절 후보 검토</h1><span id="saveState">AI 원본</span></header>
+<main>
+<div class="bar">
+<button id="prev" class="icon" title="이전 장면" aria-label="이전 장면"><i data-lucide="chevron-left"></i></button>
+<select id="frameSelect" aria-label="장면"></select>
+<button id="next" class="icon" title="다음 장면" aria-label="다음 장면"><i data-lucide="chevron-right"></i></button>
+<div class="toggle"><button id="viewAI" aria-pressed="false">AI 원본</button><button id="viewEdit" aria-pressed="true">수정본</button></div>
+<button id="undo" class="icon" title="실행 취소" aria-label="실행 취소"><i data-lucide="undo-2"></i></button>
+<button id="export" class="icon" title="수정본 내보내기" aria-label="수정본 내보내기"><i data-lucide="download"></i></button>
+<button id="reset" class="icon" title="수정본 초기화" aria-label="수정본 초기화"><i data-lucide="rotate-ccw"></i></button>
+<input id="revisionFile" type="file" accept="application/json,.json" aria-label="수정본 불러오기">
+<label class="zoom-label" for="zoom">확대</label><input id="zoom" type="range" min="100" max="220" step="20" value="100">
+</div>
+<div class="layout">
+<section class="scene"><div id="frameInfo"></div><canvas id="canvas" width="640" height="360" aria-label="관절 후보 영상"></canvas>
+<div id="legend"><span><b class="owner" style="background:#007d91"></b>A</span><span><b class="owner" style="background:#c45500"></b>B</span><span><b class="owner" style="background:#666"></b>소유권 보류</span></div>
+<p id="sourceInfo" class="muted"></p><p id="status" role="status"></p></section>
+<aside>
+<strong id="selectionName">관절 후보</strong>
+<div class="field"><label for="owner">선수</label><select id="owner"><option value="A">A</option><option value="B">B</option><option value="">보류</option></select></div>
+<div class="field"><label for="kind">부위</label><select id="kind"><option value="knee">무릎</option><option value="ankle">발목</option></select></div>
+<div class="field"><label for="visibility">상태</label><select id="visibility"><option value="visible">보임</option><option value="owner_uncertain">소유권 보류</option><option value="withheld">가림 / 판단 보류</option></select></div>
+<div class="coords"><input id="coordX" type="number" step="1" aria-label="X 좌표"><input id="coordY" type="number" step="1" aria-label="Y 좌표"></div>
+<div class="field"><label for="radius">오차 반경</label><input id="radius" type="number" min="1" max="64" step="1" value="12"></div>
+<div class="bar"><button id="add" class="icon" title="관절 후보 추가" aria-label="관절 후보 추가"><i data-lucide="plus"></i></button><button id="remove" class="icon" title="선택 후보 삭제" aria-label="선택 후보 삭제"><i data-lucide="trash-2"></i></button></div>
+<div id="pointList" class="point-list"></div>
+<div class="muted">AI 가안 · 독립 정답 아님<br>좌우 미확정 · 위험 라벨 없음<br>학습 사용 권한 미확인</div>
+</aside></div></main>
+<script>__ICONS__</script>
+<script>
+'use strict';
+const payload=__PAYLOAD__;
+const original=payload.document;
+const clone=v=>JSON.parse(JSON.stringify(v));
+const $=id=>document.getElementById(id);
+const key='bjj-ai-candidate:'+payload.parent_sha256;
+const colors={A:'#007d91',B:'#c45500','':'#666666'};
+let working=clone(original),frameIndex=0,selection={type:'point',index:0},originalView=false,history=[];
+let persistAvailable=true;
+function validImport(d){
+ if(d.dataset_kind!==original.dataset_kind||d.label_origin!=='user_revision_of_AI_candidate'||d.parent_ai_sha256!==payload.parent_sha256)throw Error('다른 원본의 수정본');
+ if(d.training_eligible!==false||d.independent_ground_truth!==false||d.identity_verified!==false||d.coco_pose_export_eligible!==false||d.independent_accuracy!==null||d.risk_label!==null||d.split!==original.split)throw Error('정답 / 학습 승격 불가');
+ if(!Array.isArray(d.frames)||d.frames.length!==original.frames.length)throw Error('장면 수 불일치');
+ const ids=new Set();
+ d.frames.forEach((f,i)=>{
+  const src=original.frames[i];
+  for(const k of Object.keys(src).filter(k=>!['points','athletes'].includes(k)))if(JSON.stringify(f[k])!==JSON.stringify(src[k]))throw Error('원본 정보 변경');
+  if(Object.keys(f.athletes).sort().join('')!=='AB')throw Error('선수 정보 오류');
+  const xy=v=>v===null||(Array.isArray(v)&&v.length===2&&v.every(Number.isFinite)&&v[0]>=0&&v[0]<f.width&&v[1]>=0&&v[1]<f.height);
+  for(const o of ['A','B']){if(f.athletes[o].appearance!==src.athletes[o].appearance||f.athletes[o].identity_scope!==src.athletes[o].identity_scope||!xy(f.athletes[o].head)||!xy(f.athletes[o].torso))throw Error('상체 후보 오류');}
+  if(!Array.isArray(f.points))throw Error('후보 목록 오류');
+  for(const p of f.points){if(ids.has(p.id))throw Error('중복 후보 ID');ids.add(p.id);
+   if(!['A','B',null].includes(p.owner)||!['knee','ankle'].includes(p.kind)||!['visible','owner_uncertain','withheld'].includes(p.status)||p.side!=='unknown'||!['AI_visual_approximation','user_candidate_edit'].includes(p.review_origin))throw Error('후보 속성 오류');
+   if(p.status==='withheld'){if(p.xy!==null||p.uncertainty_radius_px!==null)throw Error('가린 좌표');}
+   else if(p.xy===null||!xy(p.xy)||!Number.isFinite(p.uncertainty_radius_px)||p.uncertainty_radius_px<1||p.uncertainty_radius_px>64||(p.status==='visible'&&p.owner===null)||(p.status==='owner_uncertain'&&p.owner!==null))throw Error('후보 좌표 / 소유권 오류');
+  }
+ });
+ return d;
+}
+try{const stored=localStorage.getItem(key);if(stored)working=validImport(JSON.parse(stored));}catch(e){persistAvailable=false;$('status').textContent='임시 저장을 불러오지 못했습니다. JSON 내보내기는 가능합니다.';}
+const images={};
+for(const [id,src] of Object.entries(payload.images)){const img=new Image();img.src=src;img.onload=()=>draw();images[id]=img;}
+function frame(){return (originalView?original:working).frames[frameIndex];}
+function selected(){const f=frame();return selection.type==='point'?f.points[selection.index]:null;}
+function selectedXY(){const f=frame();return selection.type==='point'?selected()?.xy:f.athletes[selection.owner][selection.key];}
+function save(){
+ working.label_origin='user_revision_of_AI_candidate';working.parent_ai_sha256=payload.parent_sha256;
+ working.revision_author='user_candidate_not_expert_GT';
+ try{localStorage.setItem(key,JSON.stringify(working));$('saveState').textContent='기기 내 수정본 저장됨';}catch(e){persistAvailable=false;$('saveState').textContent='임시 저장 불가 · 내보내기 필요';}
+}
+function edit(action){if(originalView)return;history.push(clone(working));if(history.length>60)history.shift();action();save();render();}
+function draw(){
+ const f=frame(),canvas=$('canvas'),ctx=canvas.getContext('2d');ctx.clearRect(0,0,640,360);
+ if(images[f.id]?.complete)ctx.drawImage(images[f.id],0,0,640,360);
+ for(const o of ['A','B']){
+  const a=f.athletes[o];ctx.strokeStyle=colors[o];ctx.lineWidth=1;
+  if(a.head&&a.torso){ctx.setLineDash([3,4]);ctx.beginPath();ctx.moveTo(...a.head);ctx.lineTo(...a.torso);ctx.stroke();ctx.setLineDash([]);}
+  for(const k of ['head','torso'])if(a[k]){const [x,y]=a[k];ctx.fillStyle=colors[o];ctx.fillRect(x-3,y-3,6,6);if(selection.type==='anchor'&&selection.owner===o&&selection.key===k){ctx.strokeStyle='white';ctx.strokeRect(x-6,y-6,12,12);}}
+ }
+ f.points.forEach((p,i)=>{if(!p.xy)return;const[x,y]=p.xy;ctx.strokeStyle=colors[p.owner||''];ctx.lineWidth=selection.type==='point'&&selection.index===i?3:2;ctx.setLineDash(p.owner?[]:[4,3]);ctx.beginPath();ctx.arc(x,y,p.uncertainty_radius_px,0,Math.PI*2);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle=ctx.strokeStyle;ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fill();ctx.font='bold 12px Arial';const t=(p.owner||'?')+' '+(p.kind==='knee'?'K':'A');ctx.lineWidth=3;ctx.strokeStyle='white';ctx.strokeText(t,x+7,y-7);ctx.fillText(t,x+7,y-7);});
+}
+function render(){
+ const f=frame();if(selection.type==='point'&&!f.points[selection.index])selection={type:'point',index:0};
+ $('frameSelect').value=String(frameIndex);$('prev').disabled=frameIndex===0;$('next').disabled=frameIndex===working.frames.length-1;
+ $('frameInfo').textContent=`${frameIndex+1} / ${working.frames.length} · ${f.video_id} · f${f.source_frame_index} · ${f.pts_s.toFixed(2)} s`;
+ $('sourceInfo').textContent=`A: ${f.athletes.A.appearance} | B: ${f.athletes.B.appearance}`;
+ $('viewAI').setAttribute('aria-pressed',String(originalView));$('viewEdit').setAttribute('aria-pressed',String(!originalView));
+ $('undo').disabled=originalView||!history.length;
+ const p=selected(),anchor=selection.type==='anchor',xy=selectedXY();
+ $('selectionName').textContent=anchor?`${selection.owner} · ${selection.key==='head'?'머리':'몸통'}`:(p?`${p.owner||'?'} · ${p.kind==='knee'?'무릎':'발목'}`:'관절 후보');
+ $('owner').value=anchor?selection.owner:p?.owner||'';$('kind').value=p?.kind||'knee';$('visibility').value=anchor?(xy?'visible':'withheld'):p?.status||'withheld';
+ $('coordX').value=xy?xy[0]:'';$('coordY').value=xy?xy[1]:'';$('radius').value=p?.uncertainty_radius_px||12;
+ for(const id of ['owner','kind','radius','remove'])$(id).disabled=originalView||anchor||!p;
+ for(const id of ['visibility','coordX','coordY'])$(id).disabled=originalView||(!anchor&&!p);
+ $('add').disabled=originalView;
+ $('pointList').replaceChildren();
+ function item(text,color,active,choose){const b=document.createElement('button');b.type='button';const dot=document.createElement('span');dot.className='owner';dot.style.background=color;b.append(dot,document.createTextNode(text));b.setAttribute('aria-pressed',String(active));b.onclick=()=>{choose();render();};$('pointList').append(b);}
+ for(const o of ['A','B'])for(const k of ['head','torso'])item(`${o} · ${k==='head'?'머리':'몸통'}`,colors[o],anchor&&selection.owner===o&&selection.key===k,()=>{selection={type:'anchor',owner:o,key:k};});
+ f.points.forEach((v,i)=>item(`${v.owner||'?'} · ${v.kind==='knee'?'무릎':'발목'} · ${v.status==='withheld'?'보류':v.status==='owner_uncertain'?'소유권 보류':'보임'}`,colors[v.owner||''],!anchor&&selection.index===i,()=>{selection={type:'point',index:i};}));
+ draw();
+}
+function setXY(x,y){
+ const f=working.frames[frameIndex];const xy=[Math.max(0,Math.min(f.width-1,Math.round(x))),Math.max(0,Math.min(f.height-1,Math.round(y)))];
+ if(selection.type==='anchor')f.athletes[selection.owner][selection.key]=xy;
+ else{const p=f.points[selection.index];if(!p)return;p.xy=xy;p.status=p.owner?'visible':'owner_uncertain';p.uncertainty_radius_px=p.uncertainty_radius_px||12;p.review_origin='user_candidate_edit';}
+}
+function canvasXY(e){const r=$('canvas').getBoundingClientRect();return[(e.clientX-r.left)*640/r.width,(e.clientY-r.top)*360/r.height];}
+let dragging=false,dragHistory=false;
+$('canvas').onpointerdown=e=>{
+ if(originalView)return;const xy=canvasXY(e),f=frame();let best=16,hit=null;
+ f.points.forEach((p,i)=>{if(p.xy){const d=Math.hypot(p.xy[0]-xy[0],p.xy[1]-xy[1]);if(d<best){best=d;hit={type:'point',index:i};}}});
+ for(const o of ['A','B'])for(const k of ['head','torso']){const a=f.athletes[o][k];if(a){const d=Math.hypot(a[0]-xy[0],a[1]-xy[1]);if(d<best){best=d;hit={type:'anchor',owner:o,key:k};}}}
+ if(hit){selection=hit;render();}else edit(()=>setXY(...xy));
+ dragging=true;dragHistory=false;$('canvas').setPointerCapture(e.pointerId);
+};
+$('canvas').onpointermove=e=>{if(!dragging||originalView)return;if(!dragHistory){history.push(clone(working));dragHistory=true;}setXY(...canvasXY(e));draw();};
+function finish(){if(dragging&&dragHistory){save();render();}dragging=false;dragHistory=false;}
+$('canvas').onpointerup=finish;$('canvas').onpointercancel=finish;
+$('owner').onchange=()=>edit(()=>{const p=working.frames[frameIndex].points[selection.index];p.owner=$('owner').value||null;if(p.xy)p.status=p.owner?'visible':'owner_uncertain';p.review_origin='user_candidate_edit';});
+$('kind').onchange=()=>edit(()=>{const p=working.frames[frameIndex].points[selection.index];p.kind=$('kind').value;p.review_origin='user_candidate_edit';});
+$('visibility').onchange=()=>{
+ const status=$('visibility').value;
+ if(status!=='withheld'&&!selectedXY()){$('status').textContent='좌표를 지정한 뒤 보임 상태로 변경할 수 있습니다.';render();return;}
+ if(selection.type==='anchor'&&status==='owner_uncertain'){render();return;}
+ edit(()=>{if(selection.type==='anchor'){if(status==='withheld')working.frames[frameIndex].athletes[selection.owner][selection.key]=null;return;}
+ const p=working.frames[frameIndex].points[selection.index];p.status=status;if(status==='withheld'){p.xy=null;p.uncertainty_radius_px=null;}else if(status==='owner_uncertain')p.owner=null;else p.owner=p.owner||'A';p.review_origin='user_candidate_edit';});
+};
+for(const id of ['coordX','coordY'])$(id).onchange=()=>{if($('coordX').value===''||$('coordY').value==='')return;const x=Number($('coordX').value),y=Number($('coordY').value);if(Number.isFinite(x)&&Number.isFinite(y))edit(()=>setXY(x,y));};
+$('radius').onchange=()=>{const value=Number($('radius').value);if(value>=1&&value<=64&&selected()?.xy)edit(()=>{const p=working.frames[frameIndex].points[selection.index];p.uncertainty_radius_px=value;p.review_origin='user_candidate_edit';});else render();};
+$('add').onclick=()=>edit(()=>{const f=working.frames[frameIndex];f.points.push({id:f.id+'_user_'+crypto.randomUUID(),owner:'A',kind:'knee',xy:null,uncertainty_radius_px:null,side:'unknown',status:'withheld',review_origin:'user_candidate_edit'});selection={type:'point',index:f.points.length-1};});
+$('remove').onclick=()=>edit(()=>{working.frames[frameIndex].points.splice(selection.index,1);selection={type:'point',index:0};});
+$('undo').onclick=()=>{if(history.length){working=history.pop();save();render();}};
+function changeFrame(i){frameIndex=Math.max(0,Math.min(working.frames.length-1,i));selection={type:'point',index:0};render();}
+$('prev').onclick=()=>changeFrame(frameIndex-1);$('next').onclick=()=>changeFrame(frameIndex+1);$('frameSelect').onchange=()=>changeFrame(Number($('frameSelect').value));
+$('viewAI').onclick=()=>{originalView=true;render();};$('viewEdit').onclick=()=>{originalView=false;render();};
+$('zoom').oninput=()=>{const z=Number($('zoom').value)/100;$('canvas').style.width=(100*z)+'%';};
+$('reset').onclick=()=>{if(confirm('기기 내 수정본을 AI 원본으로 초기화할까요?')){history.push(clone(working));working=clone(original);originalView=false;save();render();}};
+$('export').onclick=()=>{save();validImport(working);const blob=new Blob([JSON.stringify(working,null,2)+'\n'],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='annotations_user_candidate.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+$('revisionFile').onchange=async()=>{try{const f=$('revisionFile').files[0];if(!f)return;const candidate=validImport(JSON.parse(await f.text()));history.push(clone(working));working=candidate;originalView=false;save();render();$('status').textContent='수정본을 불러왔습니다.';}catch(e){$('status').textContent='불러오기 실패: '+e.message;}};
+working.frames.forEach((f,i)=>{const o=document.createElement('option');o.value=i;o.textContent=`${i+1}. ${f.video_id} / f${f.source_frame_index}`;$('frameSelect').append(o);});
+lucide.createIcons();if(working.label_origin==='user_revision_of_AI_candidate')$('saveState').textContent='기기 내 수정본';render();
+</script></html>

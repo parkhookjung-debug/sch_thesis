@@ -1,0 +1,27 @@
+{
+  "review_type": "developer_visual_audit",
+  "not_independent_ground_truth": true,
+  "run": "cotracker3_six_second_diagnostics_v1",
+  "observations": [
+    {
+      "point_id": "A-000",
+      "source_frame_index": 180,
+      "initial_region": "A back clothing",
+      "predicted_region": "B upper torso clothing",
+      "same_athlete": false,
+      "model_visible": false,
+      "evidence": "point_pairs_A.jpg, first cell; original full-frame context",
+      "scope": "Single inspected frame, not failure onset or duration"
+    },
+    {
+      "point_id": "B-040",
+      "source_frame_index": 180,
+      "initial_region": "B head",
+      "predicted_region": "A head",
+      "same_athlete": false,
+      "model_visible": false,
+      "evidence": "point_pairs_B.jpg, fourth cell; original full-frame context",
+      "scope": "Single inspected frame, not failure onset or duration"
+    }
+  ]
+}

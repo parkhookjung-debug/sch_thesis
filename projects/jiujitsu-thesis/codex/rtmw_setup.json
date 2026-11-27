@@ -1,0 +1,21 @@
+{
+  "checked_date": "2026-09-15",
+  "model_description": "RTMW 2D WholeBody 384x288, official rtmw-dw-x-l ONNX export",
+  "paper_url": "https://arxiv.org/abs/2407.08634",
+  "archive_url": "https://huggingface.co/Tau-J/RTMPose/resolve/cd4d7095f5cfc9cfc4f46289bee91ea4a1e1d9fd/rtmw/onnx_sdk/rtmw-dw-x-l_simcc-cocktail14_270e-384x288_20231122.zip",
+  "archive_bytes": 213433855,
+  "archive_sha256": "a87e1af41a0a067776dba7d46e1c21c8f6e9f18e247e0e606718dd1f31e96ffd",
+  "onnx_sha256": "bd033156e5104c4f5d2edfe0453e02661e30a2f3da453ec93c8764d561b83054",
+  "relative_model_path": "data/derived/two_athlete/models/rtmw_dw_x_l_384x288/end2end.onnx",
+  "actual_graph_input": ["batch", 3, 384, 288],
+  "actual_simcc_lengths_xy": [576, 768],
+  "metadata_warning": "Archive affine/input_shape retains 192x256, inconsistent with graph and postprocess 288x384. Original metadata preserved; runner checks graph dimensions.",
+  "vendor_url": "https://github.com/Tau-J/rtmlib",
+  "vendor_commit": "03a1693e59e4f7cd84582c0fb30459b3bf18ad42",
+  "environment": "Existing .venv-topdown CPU environment; no packages installed this phase",
+  "color_order": "RGB before library mean/std normalization",
+  "package_versions": "Recorded in rtmw_rotation_v1/checkpoint.json provenance",
+  "license_scope": "rtmlib code Apache-2.0; model/training-data and source-video terms need separate review before redistribution or formal dataset use. No blanket commercial permission asserted.",
+  "not_ground_truth": true,
+  "research_accuracy_measured": false
+}

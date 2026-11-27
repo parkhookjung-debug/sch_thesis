@@ -1,0 +1,45 @@
+{
+  "schema": 2,
+  "label_origin": "AI_temporal_visual_estimate_not_expert_GT",
+  "independent_ground_truth": false,
+  "clinical_risk_labels": false,
+  "weak_weight": 0.35,
+  "confidence_is_calibrated": false,
+  "enabled_events": ["heel_hook_grip_visible"],
+  "label_selection_before_model_scores": true,
+  "clips": [
+    {"key":"sweep_first","video_id":"OB5Z-2nZnzg","start_s":7.2,"end_s":14.7,"role":"weak_train","group":"strong_for_life_demo_OB5Z","intervals":[
+      {"event":"heel_hook_grip_visible","state":"negative","start_s":7.4,"end_s":10.6,"evidence":"standing guard/sweep setup, no visible heel encirclement; preserved prior developer estimate"},
+      {"event":"heel_hook_grip_visible","state":"positive","start_s":12.6,"end_s":14.4,"evidence":"forearm/hand-foot grip in leg-control context; heel detail uncertain, preserved weak hypothesis only"}
+    ]},
+    {"key":"sweep_second","video_id":"OB5Z-2nZnzg","start_s":15.4,"end_s":23.5,"role":"weak_train","group":"strong_for_life_demo_OB5Z","intervals":[
+      {"event":"heel_hook_grip_visible","state":"negative","start_s":15.6,"end_s":19.8,"evidence":"standing guard/sweep setup before sustained hand-foot grip; preserved prior developer estimate"},
+      {"event":"heel_hook_grip_visible","state":"positive","start_s":21.8,"end_s":23.3,"evidence":"sustained hands/forearm around controlled foot; heel detail uncertain, preserved weak hypothesis only"}
+    ]},
+    {"key":"battle_first","video_id":"NltrDyH8PLQ","start_s":68.0,"end_s":85.2,"role":"weak_train","group":"battlebeetle_penco_session","intervals":[
+      {"event":"heel_hook_grip_visible","state":"negative","start_s":68.0,"end_s":70.5,"evidence":"raw screen shows top athlete controlling torso/knee before rolling, hands not around an exposed heel; developer weak estimate"},
+      {"event":"heel_hook_grip_visible","state":"positive","start_s":79.5,"end_s":84.5,"evidence":"dense native RGB shows white-shirt athlete's hands and forearm cupping opposing foot/heel while legs are entangled; exact lock identity remains uncertain"}
+    ]},
+    {"key":"battle_repeat","video_id":"NltrDyH8PLQ","start_s":122.0,"end_s":143.0,"role":"weak_train","group":"battlebeetle_penco_session","intervals":[
+      {"event":"heel_hook_grip_visible","state":"negative","start_s":122.0,"end_s":125.5,"evidence":"open guard setup with hands controlling thigh rather than heel; developer weak estimate"},
+      {"event":"heel_hook_grip_visible","state":"positive","start_s":137.0,"end_s":140.5,"evidence":"dense repeated demonstration shows visible hand/forearm-foot grip in leg entanglement; weak hypothesis, same source/session as first repetition"}
+    ]},
+    {"key":"battle_kneebar_context","video_id":"ezlxJG2AA4E","start_s":32.0,"end_s":40.0,"role":"weak_train","group":"battlebeetle_penco_session","intervals":[
+      {"event":"heel_hook_grip_visible","state":"negative","start_s":33.0,"end_s":39.0,"evidence":"raw RGB shows green-shirt athlete leaning across thigh/hip while hands are away from heel; not a negative inferred from kneebar title, finishing segment excluded"}
+    ]},
+    {"key":"cobrinha_footlock_probe","video_id":"7v9tVMKWzz4","start_s":0.0,"end_s":8.0,"role":"unlabeled_development_probe","group":"cobrinha_footlock_7v9t","intervals":[]},
+    {"key":"dan_legcontrol_probe","video_id":"RLfzQWYDT78","start_s":12.0,"end_s":30.0,"role":"unlabeled_development_probe","group":"dan_practice_session","intervals":[]},
+    {"key":"dan_repeat_probe","video_id":"RLfzQWYDT78","start_s":44.0,"end_s":62.0,"role":"unlabeled_development_probe","group":"dan_practice_session","intervals":[]}
+  ],
+  "observations": {
+    "OB5Z-2nZnzg":"Prior weak intervals retained; one original source, foreground pair plus background athletes; metadata40s versus native82.149s black tail excluded.",
+    "NltrDyH8PLQ":"Coarse4s and dense0.5s native screens viewed before new scores. Hand/forearm-foot grip visible but lock identity still weak. Two repeated demonstrations share session/channel, not independent bouts. Bystanders visible at edge, no referee, not an exactly-two-person recognition benchmark.",
+    "ezlxJG2AA4E":"Same publisher/athletes/background as heel demonstration; connected into same session group. Only directly observed pre-finish hands-away-from-heel context given weak negative; title alone is not label.",
+    "RLfzQWYDT78":"Camera behind controlling athlete; foot detail often occluded, background bystanders. Entire selected leg-control sequences unknown. Never assigned a positive/negative from video title or model score.",
+    "7v9tVMKWzz4":"Prior portrait probe retained; all targets unknown. Not an independent labeled negative test."
+  },
+  "reviewer_kind":"AI_developer_nonblind_screening_not_independent_expert",
+  "training_permission_basis":"Publisher CC Attribution signals retained, title/author/source URL attributed; copyright chain not independently certified",
+  "tap_status":"not_visually_established_not_trained",
+  "warnings":["Exact heel-grip semantics may be mislabeled", "Session-group cross-validation uses AI estimates, NOT independent accuracy", "Do not tune hyperparameters on competition transfer", "No injury, force or clinical labels"]
+}

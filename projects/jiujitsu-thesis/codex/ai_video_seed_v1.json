@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "annotation_author": "Codex_AI_visual_review",
+  "review_method": "Original twelve 640x360 PNGs inspected individually; approximate visible point regions, not clinical joint centers or expert GT.",
+  "date": "2026-10-03",
+  "sources": [
+    {
+      "video_id": "w-W0ug7Edag",
+      "receipt": "data/derived/environment_video_batch_v2/w-W0ug7Edag/receipt.json",
+      "athletes": {"A": "Striped long sleeves, light grey shorts", "B": "Short sleeves, green trim shorts"},
+      "frames": [
+        {"index": 1199, "pose": "seated_entanglement", "anchors": [[146,112],[181,230],[458,65],[480,176]], "points": [[null,"knee",369,207,14],[null,"knee",297,161,14],[null,"ankle",254,164,14]], "withheld": [["A","ankle"],["B","ankle"]]},
+        {"index": 2999, "pose": "seated_entanglement", "anchors": [[122,104],[163,171],[478,104],[440,203]], "points": [["A","knee",296,211,12],["A","ankle",328,315,10],["B","knee",512,236,10],[null,"ankle",72,290,14]], "withheld": [["B","ankle"]]},
+        {"index": 4799, "pose": "inverted_entanglement", "anchors": [[338,322],[370,253],[92,66],[179,85]], "points": [["B","ankle",388,77,10],[null,"knee",257,56,14],[null,"ankle",308,45,14]], "withheld": [["A","knee"],["A","ankle"],["B","knee"]]},
+        {"index": 6599, "pose": "close_entanglement_cropped_head", "anchors": [[213,151],[287,217],null,[582,43]], "points": [["A","knee",491,110,12],["A","ankle",554,136,10],["B","ankle",623,315,12],[null,"knee",540,94,14]], "withheld": [["B","knee"]]},
+        {"index": 8399, "pose": "reclined_entanglement", "anchors": [[235,79],[282,162],[513,38],[517,147]], "points": [["A","knee",422,171,12],["A","ankle",438,214,12],["B","knee",560,176,10],[null,"ankle",252,188,14]], "withheld": [["B","ankle"]]},
+        {"index": 10199, "pose": "reclined_entanglement", "anchors": [[112,203],[181,261],[507,55],[491,151]], "points": [["A","knee",357,188,12],["A","ankle",422,159,12],["B","knee",509,211,10],["B","ankle",465,318,10]], "withheld": []}
+      ]
+    },
+    {
+      "video_id": "7k9gz9O2CWE",
+      "receipt": "data/derived/environment_video_batch_v2/7k9gz9O2CWE/receipt.json",
+      "athletes": {"A": "Bald head, grey long sleeves, black blue-trim shorts", "B": "White long sleeves, black long trousers"},
+      "frames": [
+        {"index": 2984, "pose": "separated_seated", "anchors": [[210,132],[194,203],[391,149],[395,211]], "points": [["A","knee",268,249,10],["A","knee",239,264,10],["A","ankle",173,264,10],["B","knee",339,217,12],["B","knee",419,234,12],["B","ankle",330,254,10]], "withheld": []},
+        {"index": 7462, "pose": "kneeling_and_seated", "anchors": [[208,45],[214,128],[387,147],[389,211]], "points": [["A","knee",182,205,10],["A","knee",224,259,10],["A","ankle",182,312,8],["A","ankle",152,247,10],["B","knee",405,250,12],["B","knee",340,192,12],["B","ankle",323,264,10]], "withheld": []},
+        {"index": 11939, "pose": "crouched_over_inverted", "anchors": [[391,144],[325,154],[336,286],[363,260]], "points": [["A","knee",319,210,12],["A","ankle",278,269,10],["B","ankle",246,172,12],[null,"knee",407,228,14]], "withheld": [["B","knee"]]},
+        {"index": 16416, "pose": "bent_over_grounded", "anchors": [[254,151],[281,116],[433,227],[434,195]], "points": [["A","knee",287,155,12],["A","ankle",241,249,10],[null,"ankle",316,191,14],[null,"knee",372,182,14]], "withheld": [["B","knee"],["B","ankle"]]},
+        {"index": 20894, "pose": "standing_over_supine", "anchors": [[356,91],[280,118],[403,249],[351,266]], "points": [["A","knee",218,209,10],["A","ankle",200,278,10],["B","knee",304,232,12],["B","ankle",263,209,12]], "withheld": []},
+        {"index": 25371, "pose": "reclined_leg_control", "anchors": [[134,92],[175,137],[418,131],[391,170]], "points": [["A","knee",270,155,12],["A","ankle",348,126,12],[null,"ankle",214,149,14]], "withheld": [["B","knee"],["B","ankle"]]}
+      ]
+    }
+  ],
+  "excluded_original_user_video_ids": ["msa-iDEgKUs", "goucySLD3Os", "7oqDK4kk4-I", "Ob6Jm8cmB_Q", "hC6CdluNUy8", "vghk73Trxtk"],
+  "exclusion_reason": "Fixed preview samples contain a referee, other people, or severe crops; not admitted to this strict two-person pilot. Not a whole-video rejection.",
+  "side_policy": "unknown; do not infer anatomical left/right from screen position",
+  "usage_policy": "Preserve receipt usage-unverified training block; annotation preparation is not permission clearance.",
+  "independent_accuracy": null,
+  "risk_label": null
+}

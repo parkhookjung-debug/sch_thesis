@@ -1,0 +1,370 @@
+{
+  "provenance": {
+    "settings": {
+      "seed": 1003,
+      "total_steps": 96,
+      "head_lr": 1e-05,
+      "adapter_lr": 0.001,
+      "ranking_weight": 0.005,
+      "checkpoint_every": 24,
+      "frozen_backbone": true,
+      "frozen_batchnorm_statistics": true,
+      "local_weak_only": true,
+      "automatic_deployment": false,
+      "independent_validation": false,
+      "injection_before_zero_based_block": 9,
+      "remaining_frozen_blocks": 3,
+      "spatial_loss_weight": 0.0005,
+      "current_upper_only": true,
+      "shared_rgb": true,
+      "full_backbone_training": false
+    },
+    "reference_sha256": "c3d026a18f209e0f31c23b66aebb9e9a53e0b9430a3e3ce09500ce62b97ad78c",
+    "code": {
+      "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+      "bjj_training_data.py": "a894e1045d5e6229b0d95df9183cc26ed4fc1d9c44249c072ad45813c9be885c",
+      "contact_pose_learning.py": "6d5f1abc6bec06abd4094ba48b9cd32637d5b5d47baf588ab2fa095ab1a06197",
+      "cross_video_pose_probe.py": "f813d70740063651f13c6e02c5f63f56c58074c77da7457d92ce0fc87fa55dc0",
+      "early_upper_conditioning.py": "b0f244989942b777a64612e1c2798e521c97308939c2cd8f9e5b888f19d16496",
+      "early_upper_experiment.py": "09cfe59e0c6629af3fc849f37d38a3081afb0394185e475f28585f5029365f0a",
+      "expanded_weak_train.py": "290d38574af8df13609cc428f32c2cd9903bd850ebeaeae01ba421f83f469e45",
+      "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+      "prompt_feature_adapter.py": "cf2d6a65f4ba9c693a27ba0d2d4ba6200a129727e7b9d93daf03f95436f1a13d",
+      "prompt_feature_experiment.py": "4560ca0ea459ddd4e965131dcd884bfc2e62709e5715b6410cda362e3784dcc7",
+      "prompt_ownership_loss.py": "199c160ac2caffdd52c2e985b4ad4d1121ca4ee73882acac367a8388c7c5959d",
+      "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19",
+      "public_mask_packet.py": "3dadb9c43be1cba1747a9330c74c6522c9e73ac17bb4ea147d084eda19e3f23c",
+      "publisher_weak_data.py": "8d847f666cc152aa4acf85a99c748ae5602138533ea6065c5812fea98963ff68",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+      "spatial_weak_loss.py": "8bba4621b90cd63a4a4a057d9d08cffabd02ae449f76490e1313c704ec7acb28",
+      "temporal_flow_probe.py": "96cf08ebfd7018bcbdeddb6316273524c254f5a59642ee048ae5819fcc1ea726",
+      "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+      "torso_paf_probe.py": "a35dce07e425bb6c547a91be49ad6c9d5f294feb30d5342cb7ece942b1d8ae6a",
+      "torso_temporal.py": "7685bc6821d91a41fbde86bc9614305203eab4fed690ae6bb781ecdd8bad7f4e",
+      "training_readiness.py": "e49c03e30b4400293f244b923c9e917131301f18ab47f0020dd588b6f278bf2f",
+      "vicos_expansion.py": "c6d26604e165eead36659977bea2673b09e902bd1d07fe792d8dd6ac643df165",
+      "vicos_hard_packet.py": "d9630449719a1defacd72a86f459273a7c669374dde37ee986f76986ec2081eb",
+      "weak_adaptation.py": "a677978c625d46ed93580601477d0f2e359ec779f3996cf237f9376a692091bc",
+      "weak_loader_probe.py": "611eae200615fc33ffb1b2ea8b897855dc3b225247c5b550d414329a9966fb46"
+    }
+  },
+  "files": {
+    "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+    "bjj_training_data.py": "a894e1045d5e6229b0d95df9183cc26ed4fc1d9c44249c072ad45813c9be885c",
+    "contact_pose_learning.py": "6d5f1abc6bec06abd4094ba48b9cd32637d5b5d47baf588ab2fa095ab1a06197",
+    "cross_video_pose_probe.py": "f813d70740063651f13c6e02c5f63f56c58074c77da7457d92ce0fc87fa55dc0",
+    "early_upper_conditioning.py": "b0f244989942b777a64612e1c2798e521c97308939c2cd8f9e5b888f19d16496",
+    "early_upper_experiment.py": "09cfe59e0c6629af3fc849f37d38a3081afb0394185e475f28585f5029365f0a",
+    "expanded_weak_train.py": "290d38574af8df13609cc428f32c2cd9903bd850ebeaeae01ba421f83f469e45",
+    "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+    "prompt_feature_adapter.py": "cf2d6a65f4ba9c693a27ba0d2d4ba6200a129727e7b9d93daf03f95436f1a13d",
+    "prompt_feature_experiment.py": "4560ca0ea459ddd4e965131dcd884bfc2e62709e5715b6410cda362e3784dcc7",
+    "prompt_ownership_loss.py": "199c160ac2caffdd52c2e985b4ad4d1121ca4ee73882acac367a8388c7c5959d",
+    "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19",
+    "public_mask_packet.py": "3dadb9c43be1cba1747a9330c74c6522c9e73ac17bb4ea147d084eda19e3f23c",
+    "publisher_weak_data.py": "8d847f666cc152aa4acf85a99c748ae5602138533ea6065c5812fea98963ff68",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+    "spatial_weak_loss.py": "8bba4621b90cd63a4a4a057d9d08cffabd02ae449f76490e1313c704ec7acb28",
+    "temporal_flow_probe.py": "96cf08ebfd7018bcbdeddb6316273524c254f5a59642ee048ae5819fcc1ea726",
+    "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+    "torso_paf_probe.py": "a35dce07e425bb6c547a91be49ad6c9d5f294feb30d5342cb7ece942b1d8ae6a",
+    "torso_temporal.py": "7685bc6821d91a41fbde86bc9614305203eab4fed690ae6bb781ecdd8bad7f4e",
+    "training_readiness.py": "e49c03e30b4400293f244b923c9e917131301f18ab47f0020dd588b6f278bf2f",
+    "vicos_expansion.py": "c6d26604e165eead36659977bea2673b09e902bd1d07fe792d8dd6ac643df165",
+    "vicos_hard_packet.py": "d9630449719a1defacd72a86f459273a7c669374dde37ee986f76986ec2081eb",
+    "weak_adaptation.py": "a677978c625d46ed93580601477d0f2e359ec779f3996cf237f9376a692091bc",
+    "weak_loader_probe.py": "611eae200615fc33ffb1b2ea8b897855dc3b225247c5b550d414329a9966fb46",
+    "entry_000.pt": "997811b73fc696c50113b147bc94b9436bd2cc63deff37f94df222be08326b24",
+    "entry_001.pt": "0633e459d09de04e6c6990887a200173403672f17c843313d3bf7f39844a77bb",
+    "entry_002.pt": "3e3cdd0b589b18e96bde78b4c1739875f2b524a273935389392daf940ccdc6f0",
+    "entry_003.pt": "743d26bb82ef87adbcdb58a0948165aeaa1934e80dab63c541fc6557b4665dcb",
+    "entry_004.pt": "3c357da8b33fac9ee773d98ee45d2efd3ee3bc49a618f2b6a50f18303a38acfe",
+    "entry_005.pt": "8d99acd65addc99b3aa031acb07db072d523104c892619e7e88fd8763338b1a7",
+    "entry_006.pt": "ab4bc9c7af350e8c671fada69b8873076d506c6057ac84564c2da3846b6fb406",
+    "entry_007.pt": "b28510f2c5290f25a30e00d18d779cda001f33ee66a654615e84d518c0b03c71",
+    "entry_008.pt": "cb31d639384e6537aa58297fa5c846fe95143a39ac509e47037a4fb960e55926",
+    "entry_009.pt": "3ca7bb8749a36f6bf06d37ef70f87b9fbddad0b33e7d42356fdcdc82c53d39e4",
+    "entry_010.pt": "8666f5e77edc3eb1a677fb26f0dca94e8be58e268ffd6ce592969f140364358e",
+    "entry_011.pt": "20d46d41de40c4067acbe889ad700d90708bcc48842ee05627db0f442d08abc2",
+    "entry_012.pt": "6c7a782ad1605f0df693f21155b60fe78b9cbb91c113e518405f43802dffbd32",
+    "entry_013.pt": "ba42ffd3551304eaf1119b2b993bc686e0ad2c33e593e07953274e3b90017865",
+    "entry_014.pt": "ae205a8d4ed87eedf010246030448d97610f16a5430fcb1991fe3647707d053d",
+    "entry_015.pt": "d50fb631f42a2167bae28d8559a5f1b6eda5871d37cf5e0a187f9d1044356690",
+    "entry_016.pt": "26b6446a6c574635b9813b9475f592598c9b96a7456c828161088f43bb4d7963",
+    "entry_017.pt": "80b5cb500a99f63f3df765c3a81684629257d7c6f4fe0f58fee7d8a7abe95912",
+    "entry_018.pt": "dd1d30b505e430c1f685de0e1486512f5c63d48c270ea237d9083fa47ab4fa2b",
+    "entry_019.pt": "f81186b4f69940a50073cb4dab00b8602be1dc92d42aeba1443f84084ff79262",
+    "entry_020.pt": "7ec39ff1aec95de4947100494f424dc8e99933d687a1c38e09dee6c82b5dffc4",
+    "entry_021.pt": "4141a3d793814a1a216667b195e8c7c56f12420d89971b0908ccbda4a1d965f9",
+    "entry_022.pt": "5a610f5ef86fa0f42cde0160e4f264570e35ba78131e94594a094304e40f7598",
+    "entry_023.pt": "4dcd49449626ecb071d79cea7c13460e487e57799b7dcaa5e2eeb5589d15745a",
+    "entry_024.pt": "0e83ca2bae9768ffd272cb82936cb820f8160fc5b19ccce081266044fe8f5750",
+    "entry_025.pt": "1802cff1fdd252a3021e669e3c0c7a58092ec871d445795c6c4c963a65c2d01c",
+    "entry_026.pt": "4bbb21f66bd103f2b5728322f008dd7975e9f625a8a38a2808a1c0ef60f698b2",
+    "entry_027.pt": "75130283be118e51818726db6949332b8fee0aaf8afee86eb0e4d1b066bd5b5f",
+    "entry_028.pt": "1e6e8889674244fab91c1ba9f1e267db674ed5a75292cecb8118364cc0ed1f5c",
+    "entry_029.pt": "c6b62c77560e592212464db4a77eaf967c2a2879355e97ebd022cfaf9a756337",
+    "entry_030.pt": "6568ccdb902221b6854705e16b55aa1855ca698375b0831b41e42483f6c1b5e8",
+    "entry_031.pt": "2f09a112d496b0b079abfdf156b9f6fae7698b18e5f60084faf9f841e88e1ce6"
+  },
+  "entries": [
+    {
+      "index": 0,
+      "image_id": "0002945",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 1,
+      "image_id": "0002945",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 2,
+      "image_id": "0003712",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 3,
+      "image_id": "0003712",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 4,
+      "image_id": "0004976",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 5,
+      "image_id": "0004976",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 6,
+      "image_id": "0008130",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 7,
+      "image_id": "0008130",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 8,
+      "image_id": "0100739",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 9,
+      "image_id": "0100739",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 10,
+      "image_id": "0102694",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 11,
+      "image_id": "0102694",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 12,
+      "image_id": "0106471",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 13,
+      "image_id": "0106471",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 14,
+      "image_id": "0107048",
+      "flip": false,
+      "split": "image_holdout_not_subject_independent",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 15,
+      "image_id": "0107048",
+      "flip": true,
+      "split": "image_holdout_not_subject_independent",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 16,
+      "image_id": "0201757",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 17,
+      "image_id": "0201757",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 18,
+      "image_id": "0204401",
+      "flip": false,
+      "split": "image_holdout_not_subject_independent",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 19,
+      "image_id": "0204401",
+      "flip": true,
+      "split": "image_holdout_not_subject_independent",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 20,
+      "image_id": "0206439",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 21,
+      "image_id": "0206439",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 22,
+      "image_id": "0206961",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 23,
+      "image_id": "0206961",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 24,
+      "image_id": "0301625",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 25,
+      "image_id": "0301625",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 26,
+      "image_id": "0306382",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 27,
+      "image_id": "0306382",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 28,
+      "image_id": "0306728",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 29,
+      "image_id": "0306728",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 30,
+      "image_id": "0506778",
+      "flip": false,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    },
+    {
+      "index": 31,
+      "image_id": "0506778",
+      "flip": true,
+      "split": "weak_train",
+      "exact_reference_features": true,
+      "exact_suffix_replay": true
+    }
+  ],
+  "step": 0,
+  "status": "complete"
+}

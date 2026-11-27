@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "image_id": "0004976",
+      "prior_mask_exclusion": "Upper prompts lose wrapped legs; distributed prompts merge athletes. Exclude from BOTH training arms.",
+      "weak_body_points": 30,
+      "weak_lower_points": 12,
+      "upper_prompt_counts": [
+        3,
+        3
+      ],
+      "shared_crop_prompt_eligible": true,
+      "identity_verified": false,
+      "optimization_authorized": false,
+      "independent_ground_truth": false
+    },
+    {
+      "image_id": "0008130",
+      "prior_mask_exclusion": "Both automatic mask conditions merge athletes. Exclude from BOTH training arms.",
+      "weak_body_points": 29,
+      "weak_lower_points": 12,
+      "upper_prompt_counts": [
+        3,
+        2
+      ],
+      "shared_crop_prompt_eligible": true,
+      "identity_verified": false,
+      "optimization_authorized": false,
+      "independent_ground_truth": false
+    },
+    {
+      "image_id": "0106471",
+      "prior_mask_exclusion": "Both automatic mask conditions mix limbs/athletes. Exclude from BOTH training arms.",
+      "weak_body_points": 26,
+      "weak_lower_points": 9,
+      "upper_prompt_counts": [
+        3,
+        3
+      ],
+      "shared_crop_prompt_eligible": true,
+      "identity_verified": false,
+      "optimization_authorized": false,
+      "independent_ground_truth": false
+    },
+    {
+      "image_id": "0206439",
+      "prior_mask_exclusion": "Wrong wrapped-leg association or merged mask. Exclude from BOTH training arms.",
+      "weak_body_points": 33,
+      "weak_lower_points": 12,
+      "upper_prompt_counts": [
+        3,
+        3
+      ],
+      "shared_crop_prompt_eligible": true,
+      "identity_verified": false,
+      "optimization_authorized": false,
+      "independent_ground_truth": false
+    },
+    {
+      "image_id": "0206961",
+      "prior_mask_exclusion": "Wrong wrapped-leg association or merged mask. Exclude from BOTH training arms.",
+      "weak_body_points": 31,
+      "weak_lower_points": 12,
+      "upper_prompt_counts": [
+        3,
+        3
+      ],
+      "shared_crop_prompt_eligible": true,
+      "identity_verified": false,
+      "optimization_authorized": false,
+      "independent_ground_truth": false
+    },
+    {
+      "image_id": "0301625",
+      "prior_mask_exclusion": "Intertwined limbs remain mixed in automatic masks. Exclude from BOTH training arms.",
+      "weak_body_points": 25,
+      "weak_lower_points": 9,
+      "upper_prompt_counts": [
+        3,
+        2
+      ],
+      "shared_crop_prompt_eligible": true,
+      "identity_verified": false,
+      "optimization_authorized": false,
+      "independent_ground_truth": false
+    }
+  ],
+  "point_exclusions_preserved": [
+    "0303966",
+    "0401994",
+    "0403685",
+    "0404316",
+    "0406388",
+    "0502246",
+    "0503106",
+    "0504409"
+  ],
+  "optimizer_updates": 0,
+  "accuracy": null,
+  "training_authorized": false,
+  "provenance": {
+    "config\\weak_expansion_review_v2.json": "7bb763706639359dea850a5e74fe1d409437b8996e6c9b2ef7d8e0592304d418",
+    "config\\mask_training_review_v1.json": "26bfdaa91a961319e038c0b348aedc620119859d794662367aaf6329a0a8cb47",
+    "config\\weak_training_scope_v1.json": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+    "data\\external\\vicos_bjj_v1\\expansion_v1\\progress.json": "2f1d93f0f7c72e63b794e2cbb51f0fa3331c1039265da5669944450a0a7494b5"
+  },
+  "code_sha256": "d9630449719a1defacd72a86f459273a7c669374dde37ee986f76986ec2081eb",
+  "files": {
+    "candidate_00.npz": "7a9479e93fed00dbbaaf2e78e7ad148aebbf29a5a8b86701f8e2da035ec42972",
+    "candidate_01.npz": "4ac0b9e0b2144671e53e678e2830b29f1c7e4e10ae1046179c3515b2f18111d6",
+    "candidate_02.npz": "58d65cdf6de4136f93d1d08d5b248bc5c8d681e9cf483c0c98d8222ee58ed623",
+    "candidate_03.npz": "c2a954f00c8a9193af62dcbc6cd68255170ac742a16a7ce11383af9146ae06da",
+    "candidate_04.npz": "087944d6b54c90cc9574a9b48530ce40dc69b6360b674daff9ed928d061667d0",
+    "candidate_05.npz": "3728c46359c0b0a1faaca0e36e17110f46de259e9095b0d88934066d19036cf0",
+    "case_00.jpg": "079955d415ca88e3b0a937cdf652c28c5dcb3850ea97e5b586ad3861d1d871d1",
+    "case_00.json": "06a04df2d2d93eb6112f156e8ecdbb78aa2190ff3ec33a010fb51517edad72ff",
+    "case_01.jpg": "a716661152a401946453eb2b397e1e4cebc30ef27dea2343bbe349e3b1d564ac",
+    "case_01.json": "a7183937893ab22679192a4ac85703afc6574bf796ba52e64cba0ede83f53651",
+    "case_02.jpg": "83243565a2b0eb94b10d80f14a05d78da72d9dcf86ffaab9d359bde57b86816d",
+    "case_02.json": "06b82f2fd4682c0b3c397fabd191e4bbf70c3f03013c9532fafd1b8529ec1eaa",
+    "case_03.jpg": "73c654bb8cfbb08ea6a0cb5ec92e3a2a9ae3482ff5b230a35d43fcbb14bec713",
+    "case_03.json": "25982bd834172f769c6c05fc94095d27c45e9244faae8116522604846ba3cde5",
+    "case_04.jpg": "5ad8a19d3204725c242dc9ce83046b6b87294bed147ab02bba5c67291f7d4412",
+    "case_04.json": "c2d7409f0dd9cab0b68977d807dd76e6dcd3d836a79007aae955ebf723c79969",
+    "case_05.jpg": "5dcb3428f5922577d438d85219f6ac9eaafa2520a595f9bc9b2a30c99e1d7dda",
+    "case_05.json": "7627c16f2bfa579a27caeca0c82965264bff5f0386620179980e4e99dab61f42",
+    "sheet_0.jpg": "204e67a1cf09c331d95cc22d2cd1726fb53bc01ad29ab2d1a474137823c86da7",
+    "sheet_1.jpg": "2ec11d8d5d4d3780472924866e197ea5819f6c8191288f9cb01d2e87bef8d5d6"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "source_manifest_sha256": "032358a46fa7208c81ea1cc4789c63e161c74018366b3b00e184b7350ca9f8ef",
+  "reviewer_kind": "AI_developer_nonblind_quality_screen_not_expert_GT",
+  "score_threshold": 0.5,
+  "usage_clearance": "pending_scope_review",
+  "optimization_authorized": false,
+  "review_semantics": "keep means plausible for a weak-label trial, not independently verified ownership, visibility or anatomical accuracy. All other channels are held. Original coordinates are never corrected here.",
+  "rows": [
+    {"image_id":"0305648","publisher_instance_id":"pose1","bbox_xyxy":[450,200,720,400],"owner_hypothesis":"foreground blue sleeves, back toward camera","keep_indices":[0,1,2,3,4,5,6,7,8,9],"hold_reason":"Crossed/hidden lower limbs cannot be reliably assigned; wrapped wrist also uncertain."},
+    {"image_id":"0305648","publisher_instance_id":"pose2","bbox_xyxy":[335,175,720,395],"owner_hypothesis":"rear black shirt facing camera","keep_indices":[0,1,2,3,4,6,8,10],"hold_reason":"Hidden lower limbs and far arm ownership ambiguous; do not supervise hips/knees/ankles."},
+    {"image_id":"0400453","publisher_instance_id":"pose1","bbox_xyxy":[380,235,625,365],"owner_hypothesis":"lower blue-sleeved person, head at right","keep_indices":[0,1,2,3,4,5,7,9],"hold_reason":"Lower body covered by upper person; far arm and hips uncertain."},
+    {"image_id":"0400453","publisher_instance_id":"pose2","bbox_xyxy":[355,185,625,365],"owner_hypothesis":"upper black shirt and white shorts","keep_indices":[0,1,2,3,4,5,7,9,13,14,15],"hold_reason":"Far arm, hips and tucked ankle overlap; retained leg points remain weak publisher candidates."},
+    {"image_id":"0502802","publisher_instance_id":"pose1","bbox_xyxy":[105,58,285,174],"owner_hypothesis":"upper blue-sleeved person","keep_indices":[0,1,2,3,4,5,7,9,14,15,16],"hold_reason":"Low resolution and thigh/hip overlap; near knee candidate inside contact region held."},
+    {"image_id":"0502802","publisher_instance_id":"pose2","bbox_xyxy":[115,78,300,174],"owner_hypothesis":"lower black shirt and white shorts","keep_indices":[0,1,2,3,4,6,8,10,15],"hold_reason":"Raised wrist and hidden hips/knees cannot be confidently associated; distal ankle remains weak."},
+    {"image_id":"0005785","publisher_instance_id":"pose1","bbox_xyxy":[345,155,640,420],"owner_hypothesis":"lower blue-sleeved person with raised legs","keep_indices":[0,1,2,3,4,5,13,14,15,16],"hold_reason":"Wrapped arms and hidden hips uncertain; crossed legs retain publisher left/right as unverified weak labels."},
+    {"image_id":"0005785","publisher_instance_id":"pose2","bbox_xyxy":[345,230,620,420],"owner_hypothesis":"upper black-shirt person leaning down","keep_indices":[0,1,2,3,4,5,6,8,10,14],"hold_reason":"Far arm and lower leg hidden; hips overlap raised legs."},
+    {"image_id":"0108132","publisher_instance_id":"pose1","bbox_xyxy":[350,215,635,430],"owner_hypothesis":"inverted upper person with black shorts and feet near floor","keep_indices":[0,1,2,3,4,5,7,9,14,16],"hold_reason":"Deep overlap near head/near knee; hips and near ankle held."},
+    {"image_id":"0108132","publisher_instance_id":"pose2","bbox_xyxy":[325,170,575,425],"owner_hypothesis":"lower blue-sleeved person with white shorts and raised feet","keep_indices":[0,1,2,3,4,6,8,15,16],"hold_reason":"Middle of body and wrapped arm hidden; raised distal feet retained as weak publisher candidates."}
+  ]
+}

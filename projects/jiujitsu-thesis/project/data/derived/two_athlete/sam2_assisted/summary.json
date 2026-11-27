@@ -1,0 +1,44 @@
+{
+  "created_at": "2026-09-11T18:06:03.144855+00:00",
+  "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+  "model_sha256": "f1a9cf2dd69d84bb463b5ad98246d03e2d47a130a9295db0ec967e6cd95e2e47",
+  "prompt_sha256": "7eb446a08c0e7b7f57ed4d0eb07c045dab2e1fab135efa14345f2a204010918b",
+  "code_sha256": "2c8f4260131d527a85f8564f70473840e5d5393ac4761bc8860141ea9b8f87a2",
+  "precision": 16,
+  "frames": 2418,
+  "fps": 29.97002997002997,
+  "mode": "prompt-assisted SAM2 video object segmentation; no biometric identification",
+  "packages": {
+    "ultralytics": "8.4.147",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "numpy": "2.4.6",
+    "opencv-python": "5.0.0.93"
+  },
+  "state_counts": {
+    "A:tracked_unverified": 2398,
+    "B:tracked_unverified": 2415,
+    "A:missing": 9,
+    "A:review": 11,
+    "B:review": 3
+  },
+  "manual_prompt_frames": [
+    0,
+    480,
+    599,
+    719,
+    959,
+    1199,
+    1439,
+    1798,
+    2098
+  ],
+  "non_overlap_memory": true,
+  "limitations": [
+    "Masks are estimates, not verified anatomical ownership",
+    "Fixed slots do not establish zero ID switches",
+    "No independent expert ground truth or injury analysis",
+    "Only configured manual resets; no automatic shot detector",
+    "Mask non-overlap is imposed, not a measured success rate"
+  ]
+}

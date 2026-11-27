@@ -1,0 +1,189 @@
+{
+  "results": {
+    "low": [
+      {
+        "counts": {
+          "no_unique_current_body_link_or_anchored_bridge": 6,
+          "unverified_output_not_proven_correct": 72,
+          "assignment_margin_or_temporal_consistency": 6
+        },
+        "first_examples": {
+          "no_unique_current_body_link_or_anchored_bridge": {
+            "index": 0,
+            "source_frame": 51,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "msa-iDEgKUs"
+          },
+          "unverified_output_not_proven_correct": {
+            "index": 0,
+            "source_frame": 51,
+            "slot": [
+              "B",
+              "right"
+            ],
+            "video": "msa-iDEgKUs"
+          },
+          "assignment_margin_or_temporal_consistency": {
+            "index": 1,
+            "source_frame": 54,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "msa-iDEgKUs"
+          }
+        },
+        "opportunities": 84
+      },
+      {
+        "counts": {
+          "peaks_exist_but_no_supported_leg_chain": 12,
+          "candidates_claimed_by_other_body_link": 6,
+          "unverified_output_not_proven_correct": 4,
+          "assignment_margin_or_temporal_consistency": 4,
+          "missing_at_least_one_joint_peak": 22,
+          "no_unique_current_body_link_or_anchored_bridge": 36
+        },
+        "first_examples": {
+          "peaks_exist_but_no_supported_leg_chain": {
+            "index": 21,
+            "source_frame": 42,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "goucySLD3Os"
+          },
+          "candidates_claimed_by_other_body_link": {
+            "index": 21,
+            "source_frame": 42,
+            "slot": [
+              "A",
+              "left"
+            ],
+            "video": "goucySLD3Os"
+          },
+          "unverified_output_not_proven_correct": {
+            "index": 21,
+            "source_frame": 42,
+            "slot": [
+              "B",
+              "left"
+            ],
+            "video": "goucySLD3Os"
+          },
+          "assignment_margin_or_temporal_consistency": {
+            "index": 22,
+            "source_frame": 45,
+            "slot": [
+              "B",
+              "right"
+            ],
+            "video": "goucySLD3Os"
+          },
+          "missing_at_least_one_joint_peak": {
+            "index": 23,
+            "source_frame": 48,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "goucySLD3Os"
+          },
+          "no_unique_current_body_link_or_anchored_bridge": {
+            "index": 29,
+            "source_frame": 66,
+            "slot": [
+              "A",
+              "left"
+            ],
+            "video": "goucySLD3Os"
+          }
+        },
+        "opportunities": 84
+      }
+    ],
+    "high": [
+      {
+        "counts": {
+          "no_unique_current_body_link_or_anchored_bridge": 8,
+          "unverified_output_not_proven_correct": 67,
+          "assignment_margin_or_temporal_consistency": 9
+        },
+        "first_examples": {
+          "no_unique_current_body_link_or_anchored_bridge": {
+            "index": 0,
+            "source_frame": 51,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "msa-iDEgKUs"
+          },
+          "unverified_output_not_proven_correct": {
+            "index": 0,
+            "source_frame": 51,
+            "slot": [
+              "B",
+              "right"
+            ],
+            "video": "msa-iDEgKUs"
+          },
+          "assignment_margin_or_temporal_consistency": {
+            "index": 0,
+            "source_frame": 51,
+            "slot": [
+              "B",
+              "left"
+            ],
+            "video": "msa-iDEgKUs"
+          }
+        },
+        "opportunities": 84
+      },
+      {
+        "counts": {
+          "missing_at_least_one_joint_peak": 60,
+          "no_unique_current_body_link_or_anchored_bridge": 12,
+          "peaks_exist_but_no_supported_leg_chain": 12
+        },
+        "first_examples": {
+          "missing_at_least_one_joint_peak": {
+            "index": 21,
+            "source_frame": 42,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "goucySLD3Os"
+          },
+          "no_unique_current_body_link_or_anchored_bridge": {
+            "index": 33,
+            "source_frame": 78,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "goucySLD3Os"
+          },
+          "peaks_exist_but_no_supported_leg_chain": {
+            "index": 35,
+            "source_frame": 84,
+            "slot": [
+              "A",
+              "right"
+            ],
+            "video": "goucySLD3Os"
+          }
+        },
+        "opportunities": 84
+      }
+    ]
+  },
+  "independent_ground_truth": false,
+  "accuracy": null,
+  "disclaimer": "Decoder bottlenecks, not actual visibility, correctness or total video coverage."
+}

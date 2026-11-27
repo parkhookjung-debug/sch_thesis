@@ -1,0 +1,19 @@
+{
+  "not_ground_truth": true,
+  "condition": "no_mask",
+  "selection": "Before inference: first, third and sixth existing development samples per video",
+  "box_policy": "Developer visible-body extent, approximately 10px margin, clipped to image; no hidden-body completion",
+  "identity_scope": "A/B are input targets within each video, never verified output identities or cross-video identities",
+  "videos": {
+    "msa-iDEgKUs": {"A": "red clothing", "B": "dark clothing", "source_sha256": "2c3c0847733f9f06ceb25bec6681e80e52641fd8beae263d72c34e83130a78e2"},
+    "goucySLD3Os": {"A": "green top and burgundy shorts", "B": "black and white top", "source_sha256": "c74dad19d9ece758ee525e7194b1aa13b1d145a95e80000f583ee965cb056116"}
+  },
+  "tasks": [
+    {"video_id": "msa-iDEgKUs", "frame": 51, "targets": ["A", "B"], "boxes": [[200, 430, 570, 660], [300, 390, 640, 685]]},
+    {"video_id": "msa-iDEgKUs", "frame": 204, "targets": ["A", "B"], "boxes": [[128, 434, 330, 659], [160, 384, 466, 662]]},
+    {"video_id": "msa-iDEgKUs", "frame": 434, "targets": ["A", "B"], "boxes": [[44, 510, 534, 696], [187, 479, 630, 695]]},
+    {"video_id": "goucySLD3Os", "frame": 42, "targets": ["A", "B"], "boxes": [[45, 720, 558, 1151], [169, 369, 720, 1140]]},
+    {"video_id": "goucySLD3Os", "frame": 169, "targets": ["A", "B"], "boxes": [[127, 707, 639, 1180], [232, 440, 720, 1108]]},
+    {"video_id": "goucySLD3Os", "frame": 359, "targets": ["A", "B"], "boxes": [[0, 592, 620, 1110], [283, 700, 720, 1190]]}
+  ]
+}

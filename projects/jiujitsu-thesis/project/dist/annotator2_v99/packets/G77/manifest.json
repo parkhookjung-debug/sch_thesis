@@ -1,0 +1,40 @@
+{
+ "schema_version": 2,
+ "source_sha256": "82bf9581f3a6e13068d6d8df287b9acc8f007111f93a822efe4bc3f2f1c997f8",
+ "dataset_role": "holdout_v96_independent_test",
+ "source_group": "G77",
+ "video_id": "Bp5mNn6h4UA",
+ "source_url": "https://www.youtube.com/watch?v=Bp5mNn6h4UA",
+ "channel": "Atlantic Jiu Jitsu Sligo",
+ "license": "Creative Commons Attribution license (reuse allowed)",
+ "condition": "holdout_live",
+ "attire": "gi",
+ "note": "European Championship final, distant camera",
+ "model_annotations_included": false,
+ "selection": "pick frame 64s + 5 evenly spaced test keyframes in 72-100s; chosen from thumbnail sheets, no model output",
+ "images": [
+  {
+   "source_frame_index": 3950,
+   "decoded_pts_s": 79.0,
+   "width": 1280,
+   "height": 720,
+   "sha256": "70d959ba8b2ab634d510d3a98c71c56c422c77ae054b490fad8bb205451ef5a2",
+   "role": "test"
+  },
+  {
+   "source_frame_index": 4650,
+   "decoded_pts_s": 93.0,
+   "width": 1280,
+   "height": 720,
+   "sha256": "9facc356c596ba9a3ae7a4392625ffb195d742389d11da44255276748efcace6",
+   "role": "test"
+  }
+ ],
+ "annotator2_subset_v89": {
+  "frames": [
+   3950,
+   4650
+  ],
+  "parent_manifest_sha256": "49502fcf81843e5e72ece98eec80a1708c79fa7ab0b57558c6c6f391c1ab8d0f"
+ }
+}

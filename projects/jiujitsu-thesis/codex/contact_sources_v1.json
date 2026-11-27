@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "purpose": "new-source development stress comparison; no training or independent GT",
+  "created": "2026-10-03",
+  "selection_before_model_outputs": true,
+  "fractions": [0.10, 0.25, 0.40, 0.55, 0.70, 0.85],
+  "sources": [
+    {
+      "video_id": "K2-kYHZA0jg",
+      "url": "https://www.youtube.com/watch?v=K2-kYHZA0jg",
+      "title": "Heel Hook x Craig Jones | B-Team Jiu Jitsu #shorts",
+      "channel": "The B-Team",
+      "duration_s": 20,
+      "candidate_environment": "vertical short; heel hook; close training contact",
+      "known_participants": ["Craig Jones"],
+      "leakage_group": "bteam_training_unresolved_pool",
+      "permission": "unverified; public access is not training or republication permission"
+    },
+    {
+      "video_id": "c2JcG8fy18g",
+      "url": "https://www.youtube.com/watch?v=c2JcG8fy18g",
+      "title": "32 HIGH LEVEL No-Gi Submissions | B-TEAM x BJJ HACKS",
+      "channel": "BJJ Hacks TV",
+      "duration_s": 696,
+      "candidate_environment": "landscape training compilation; multiple submissions and cuts",
+      "known_participants": ["Craig Jones", "Nicky Rod", "Nicky Ryan", "Ethan Crelinsten", "Izaak Michell", "Damien Anderson"],
+      "leakage_group": "bteam_training_unresolved_pool",
+      "permission": "unverified; public access is not training or republication permission"
+    }
+  ],
+  "selection_limitations": [
+    "Both sources may share athletes or training footage: same conservative leakage group.",
+    "New to this project, not verified absent from pretrained models.",
+    "Compilation includes non-heel-hook movements; no technique or injury labels inferred from title.",
+    "Each frame uses one camera; cuts and replays cannot be linked as continuous motion.",
+    "Sources diversify development comparison only; weak training uses licensed ViCoS data separately."
+  ]
+}

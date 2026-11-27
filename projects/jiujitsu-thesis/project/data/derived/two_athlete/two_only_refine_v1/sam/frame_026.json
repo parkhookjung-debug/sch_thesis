@@ -1,0 +1,173 @@
+{
+  "index": 26,
+  "clip": "gym_inverted",
+  "frame": 11954,
+  "track_ids": [
+    1,
+    2
+  ],
+  "boxes": [
+    [
+      229.24349975585938,
+      66.35198974609375,
+      416.1441955566406,
+      289.881591796875
+    ],
+    [
+      184.59463500976562,
+      128.4580841064453,
+      448.4026184082031,
+      360.0
+    ]
+  ],
+  "identity_verified": false,
+  "independent_accuracy": null,
+  "measurement_eligible": false,
+  "risk_warning": null,
+  "conditions": {
+    "upper_mask": {
+      "prompts": [
+        {
+          "xy": [
+            [
+              364.3017578125,
+              154.72251892089844
+            ],
+            [
+              368.59063720703125,
+              116.99813842773438
+            ],
+            [
+              316.1217956542969,
+              131.4636688232422
+            ]
+          ],
+          "joint_indices": [
+            0,
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        },
+        {
+          "xy": [
+            [
+              292.6082763671875,
+              287.5094909667969
+            ],
+            [
+              373.61456298828125,
+              276.4051818847656
+            ]
+          ],
+          "joint_indices": [
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        }
+      ],
+      "scores": [
+        0.810199499130249,
+        0.7785686254501343
+      ],
+      "decoder_seconds": [
+        0.10385179999866523,
+        0.0049845000030472875
+      ],
+      "diagnostics": {
+        "area_px": [
+          16124,
+          12191
+        ],
+        "intersection_px": 4,
+        "pair_mask_iou": 0.00014128783864928826,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    },
+    "visibility_mask": {
+      "prompts": [
+        {
+          "joint_indices": [
+            20,
+            17,
+            19
+          ],
+          "xy": [
+            [
+              404.8522137951977,
+              142.42693912771358
+            ],
+            [
+              338.93775010747686,
+              124.14795535487593
+            ],
+            [
+              345.7581099584362,
+              125.08706642803918
+            ]
+          ],
+          "model_visibility": [
+            0.9940695762634277,
+            0.9928842782974243,
+            0.9926474094390869
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        },
+        {
+          "joint_indices": [
+            9,
+            10,
+            6
+          ],
+          "xy": [
+            [
+              241.45957572625866,
+              186.59501658611293
+            ],
+            [
+              344.9214022731659,
+              221.16400071792486
+            ],
+            [
+              382.7093127720142,
+              277.2938617259275
+            ]
+          ],
+          "model_visibility": [
+            0.9795342087745667,
+            0.9761476516723633,
+            0.9706898927688599
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        }
+      ],
+      "scores": [
+        0.8013042211532593,
+        0.7854920625686646
+      ],
+      "decoder_seconds": [
+        0.0048611999955028296,
+        0.0055370999907609075
+      ],
+      "diagnostics": {
+        "area_px": [
+          15702,
+          12019
+        ],
+        "intersection_px": 3,
+        "pair_mask_iou": 0.00010823291723789595,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    }
+  },
+  "image_encoder_seconds": 0.01051259999803733
+}

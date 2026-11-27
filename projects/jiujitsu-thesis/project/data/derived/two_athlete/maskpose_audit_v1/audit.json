@@ -1,0 +1,111 @@
+{
+  "run_checkpoint_sha256": "580d88a05ba60bca5ded707f330fa69da597b3bb27f2722c53f011a36e469c9a",
+  "samples": [
+    {
+      "frame": 30,
+      "body_coordinate_change_vs_no_mask": {
+        "sam2_unverified": {
+          "median_px": 1.9381747196870012,
+          "max_px": 4.299131830601551
+        },
+        "developer_coarse": {
+          "median_px": 2.3582542545959253,
+          "max_px": 6.151878347291017
+        }
+      },
+      "raw_body_score_min_max": [
+        0.6828017234802246,
+        0.9909276366233826
+      ],
+      "mask_areas": {
+        "no_mask": [
+          921600,
+          921600
+        ],
+        "sam2_unverified": [
+          108067,
+          81785
+        ],
+        "developer_coarse": [
+          118228,
+          83497
+        ]
+      }
+    },
+    {
+      "frame": 120,
+      "body_coordinate_change_vs_no_mask": {
+        "sam2_unverified": {
+          "median_px": 14.351526489247988,
+          "max_px": 30.262606177175176
+        },
+        "developer_coarse": {
+          "median_px": 26.343994603626278,
+          "max_px": 147.59249910391068
+        }
+      },
+      "raw_body_score_min_max": [
+        0.0533207431435585,
+        0.6481436491012573
+      ],
+      "mask_areas": {
+        "no_mask": [
+          921600,
+          921600
+        ],
+        "sam2_unverified": [
+          8219,
+          51105
+        ],
+        "developer_coarse": [
+          22244,
+          43476
+        ]
+      }
+    },
+    {
+      "frame": 180,
+      "body_coordinate_change_vs_no_mask": {
+        "sam2_unverified": {
+          "median_px": 116.9985112664526,
+          "max_px": 304.77524563592425
+        },
+        "developer_coarse": {
+          "median_px": 112.77120054991134,
+          "max_px": 318.88298004735486
+        }
+      },
+      "raw_body_score_min_max": [
+        0.255234956741333,
+        0.7975891828536987
+      ],
+      "mask_areas": {
+        "no_mask": [
+          921600,
+          921600
+        ],
+        "sam2_unverified": [
+          14973,
+          109967
+        ],
+        "developer_coarse": [
+          138330,
+          116995
+        ]
+      }
+    }
+  ],
+  "inference_seconds_excluding_model_load": 1.4509975999935705,
+  "official_masking_contract_checks": {
+    "foreground_unchanged": true,
+    "background_retained_fraction": 0.75,
+    "missing_mask_raises": true
+  },
+  "metric_warning": "Coordinate changes measure conditioning sensitivity, not ground-truth error, accuracy gain, or temporal tracking.",
+  "source_code_hashes": {
+    "maskpose_audit.py": "ff45105acabce2d7342ee7b1709cdd4cb15049f47130a2825610e83171060819",
+    "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+    "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f"
+  }
+}

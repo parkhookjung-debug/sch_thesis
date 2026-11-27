@@ -1,0 +1,198 @@
+{
+  "task": {
+    "index": 22,
+    "video_id": "7k9gz9O2CWE",
+    "cohort": "new",
+    "sample_slot": 2,
+    "frame": 11939,
+    "pts_s": 397.966667,
+    "width": 640,
+    "height": 360,
+    "image": "C:\\Users\\parkh\\Documents\\ChatGPT\\\uc8fc\uc9d3\uc218 \ub17c\ubb38\\output\\environment_video_batch_v2\\7k9gz9O2CWE\\frames\\11939.png",
+    "image_sha256": "fc0bbea5efb27f7f7046d4b537aa59263186ad2fe21d641dc390de09ebf7d90c"
+  },
+  "mode": "paf",
+  "candidates": [
+    {
+      "xy": [
+        [
+          382.50000000000006,
+          166.30434782608697
+        ],
+        [
+          392.2826086956522,
+          166.30434782608697
+        ],
+        [
+          384.45652173913044,
+          156.52173913043478
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          376.63043478260875,
+          133.04347826086956
+        ],
+        [
+          362.9347826086957,
+          136.95652173913044
+        ],
+        [
+          333.5869565217392,
+          135.0
+        ],
+        [
+          370.76086956521743,
+          193.69565217391306
+        ],
+        [
+          282.71739130434787,
+          193.69565217391306
+        ],
+        [
+          396.19565217391306,
+          197.60869565217394
+        ],
+        [
+          298.3695652173913,
+          254.34782608695653
+        ],
+        [
+          312.0652173913044,
+          164.34782608695653
+        ],
+        [
+          263.1521739130435,
+          150.6521739130435
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          284.6739130434783,
+          189.7826086956522
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          255.32608695652175,
+          223.0434782608696
+        ]
+      ],
+      "scores": [
+        0.8805626034736633,
+        0.6871966123580933,
+        0.9577478766441345,
+        -1.0,
+        0.9706682562828064,
+        0.1956147700548172,
+        0.6499515771865845,
+        0.5174295902252197,
+        0.7448915839195251,
+        0.6721881628036499,
+        0.6924853324890137,
+        0.14708036184310913,
+        0.4476863443851471,
+        -1.0,
+        0.13512097299098969,
+        -1.0,
+        0.23918397724628448
+      ],
+      "grouped_score": 16.84434626306947,
+      "connection_audit": {
+        "shoulder_neck_supported": true,
+        "edges": {
+          "0": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.6850981153767547,
+            "fraction": 1.0
+          },
+          "1": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.3525266608592712,
+            "fraction": 1.0
+          },
+          "6": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.48663058408414167,
+            "fraction": 1.0
+          },
+          "7": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.6261270437045341,
+            "fraction": 1.0
+          },
+          "8": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.0983142252244342,
+            "fraction": 0.9
+          },
+          "9": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.46119389474131156,
+            "fraction": 1.0
+          },
+          "10": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "11": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          }
+        },
+        "legs": {
+          "right": {
+            "torso_and_chain_supported": true,
+            "chain_supported": true,
+            "edge_ids": [
+              6,
+              7,
+              8
+            ],
+            "measurement_eligible": false
+          },
+          "left": {
+            "torso_and_chain_supported": false,
+            "chain_supported": false,
+            "edge_ids": [
+              9,
+              10,
+              11
+            ],
+            "measurement_eligible": false
+          }
+        }
+      }
+    }
+  ],
+  "diagnostics": {
+    "all_person_candidates": 1,
+    "all_person_lower_available": 4,
+    "all_person_complete_leg_chains": 1,
+    "accuracy": null,
+    "athlete_detection_rate": null,
+    "identity_verified": false
+  },
+  "elapsed_seconds": 0.25567430001683533,
+  "timing_scope": "preprocess, forward, decode; excludes load and save",
+  "accuracy": null,
+  "automatic_tracking": false,
+  "verified_identity": false,
+  "training_steps": 0
+}

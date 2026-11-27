@@ -1,0 +1,78 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 80,
+    "checkpoint_steps": [
+      20,
+      40,
+      80
+    ],
+    "common_start": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+    "optimizer": "fresh AdamW in BOTH arms; previous optimizer state not reused",
+    "new_data_budget": "expanded18 replaces every fourth old input (step%4==2) with a new-frame input; 20/80 updates",
+    "head_lr": 0.0001,
+    "module_lr": 1e-05,
+    "independent_accuracy": null,
+    "automatic_deployment": false
+  },
+  "training_fit_only": {
+    "common_start": {
+      "old": {
+        "partial_region_mse": 0.06262556383652347,
+        "teacher_anchor": 1.8034920750713873e-05,
+        "weak_ownership_margin": 0.01745130239786314
+      },
+      "new": {
+        "partial_region_mse": 0.06516034295782447,
+        "teacher_anchor": 1.0844368603102339e-05,
+        "weak_ownership_margin": 0.03826812834449811
+      }
+    },
+    "control14": {
+      "old": {
+        "partial_region_mse": 0.05787225706236703,
+        "teacher_anchor": 4.909783696608169e-05,
+        "weak_ownership_margin": 0.013097580505668052
+      },
+      "new": {
+        "partial_region_mse": 0.06471041915938258,
+        "teacher_anchor": 2.6569827923594858e-05,
+        "weak_ownership_margin": 0.03622048097895458
+      }
+    },
+    "expanded18": {
+      "old": {
+        "partial_region_mse": 0.05864038757447686,
+        "teacher_anchor": 4.058109392904693e-05,
+        "weak_ownership_margin": 0.013260061459732242
+      },
+      "new": {
+        "partial_region_mse": 0.06052117422223091,
+        "teacher_anchor": 2.6248874974044156e-05,
+        "weak_ownership_margin": 0.029180561716202646
+      }
+    }
+  },
+  "old_frames": 14,
+  "new_frames": 4,
+  "screened_raw_frames": 6,
+  "excluded": [
+    "0001436",
+    "0101326"
+  ],
+  "new_AI_regions": 21,
+  "new_independent_athlete_groups": 0,
+  "main_optimizer_updates": {
+    "control14": 80,
+    "expanded18": 80
+  },
+  "new_data_updates": {
+    "control14": 0,
+    "expanded18": 20
+  },
+  "cache_full_model_forwards": 8,
+  "external_development_frames": 6,
+  "independent_accuracy": null,
+  "default_pipeline_changed": false,
+  "risk_warning": null
+}

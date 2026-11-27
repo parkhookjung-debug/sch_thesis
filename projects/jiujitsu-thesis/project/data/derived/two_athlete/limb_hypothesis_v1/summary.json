@@ -1,0 +1,148 @@
+{
+  "clips": {
+    "gym_seated": {
+      "baseline": {
+        "limb_opportunities": 84,
+        "full_candidate_chains": 35,
+        "partial_candidate_chains": 0,
+        "withheld_chains": 49
+      },
+      "temporal_chain": {
+        "limb_opportunities": 84,
+        "status_bootstrap_tentative": 7,
+        "withheld_chains": 51,
+        "status_no_unambiguous_history": 42,
+        "status_motion_or_alternative_ambiguous": 2,
+        "status_current_chain_unverified": 33,
+        "full_candidate_chains": 33,
+        "nonrepresentative_sources": 4,
+        "gained_current_chain_when_baseline_incomplete": 1,
+        "partial_candidate_chains": 0
+      },
+      "image_chain": {
+        "limb_opportunities": 84,
+        "status_bootstrap_tentative": 5,
+        "withheld_chains": 48,
+        "status_no_unambiguous_history": 42,
+        "status_motion_or_alternative_ambiguous": 1,
+        "status_current_chain_unverified": 36,
+        "full_candidate_chains": 36,
+        "nonrepresentative_sources": 9,
+        "gained_current_chain_when_baseline_incomplete": 3,
+        "partial_candidate_chains": 0
+      }
+    },
+    "gym_inverted": {
+      "baseline": {
+        "limb_opportunities": 88,
+        "full_candidate_chains": 60,
+        "partial_candidate_chains": 1,
+        "withheld_chains": 27
+      },
+      "temporal_chain": {
+        "limb_opportunities": 88,
+        "status_bootstrap_tentative": 20,
+        "withheld_chains": 37,
+        "status_no_unambiguous_history": 3,
+        "status_motion_or_alternative_ambiguous": 12,
+        "status_current_chain_unverified": 51,
+        "full_candidate_chains": 51,
+        "nonrepresentative_sources": 20,
+        "gained_current_chain_when_baseline_incomplete": 5,
+        "status_upper_unavailable": 2,
+        "partial_candidate_chains": 0
+      },
+      "image_chain": {
+        "limb_opportunities": 88,
+        "status_bootstrap_tentative": 30,
+        "withheld_chains": 68,
+        "status_no_unambiguous_history": 7,
+        "status_image_correspondence_unavailable": 24,
+        "status_current_chain_unverified": 20,
+        "full_candidate_chains": 20,
+        "nonrepresentative_sources": 9,
+        "gained_current_chain_when_baseline_incomplete": 1,
+        "status_upper_unavailable": 2,
+        "status_motion_or_alternative_ambiguous": 5,
+        "partial_candidate_chains": 0
+      }
+    },
+    "competition_referee": {
+      "baseline": {
+        "limb_opportunities": 160,
+        "full_candidate_chains": 21,
+        "partial_candidate_chains": 0,
+        "withheld_chains": 139
+      },
+      "temporal_chain": {
+        "limb_opportunities": 160,
+        "status_bootstrap_tentative": 25,
+        "withheld_chains": 151,
+        "status_no_unambiguous_history": 6,
+        "status_no_current_knee_ankle_chain": 94,
+        "status_motion_or_alternative_ambiguous": 16,
+        "status_upper_unavailable": 10,
+        "status_current_chain_unverified": 9,
+        "full_candidate_chains": 9,
+        "nonrepresentative_sources": 1,
+        "gained_current_chain_when_baseline_incomplete": 0,
+        "partial_candidate_chains": 0
+      },
+      "image_chain": {
+        "limb_opportunities": 160,
+        "status_bootstrap_tentative": 26,
+        "withheld_chains": 154,
+        "status_no_unambiguous_history": 6,
+        "status_no_current_knee_ankle_chain": 94,
+        "status_image_correspondence_unavailable": 15,
+        "status_upper_unavailable": 10,
+        "status_motion_or_alternative_ambiguous": 3,
+        "status_current_chain_unverified": 6,
+        "full_candidate_chains": 6,
+        "nonrepresentative_sources": 0,
+        "gained_current_chain_when_baseline_incomplete": 0,
+        "partial_candidate_chains": 0
+      }
+    },
+    "competition_merged": {
+      "baseline": {
+        "limb_opportunities": 72,
+        "full_candidate_chains": 13,
+        "partial_candidate_chains": 1,
+        "withheld_chains": 58
+      },
+      "temporal_chain": {
+        "limb_opportunities": 72,
+        "status_upper_unavailable": 10,
+        "withheld_chains": 71,
+        "status_bootstrap_tentative": 19,
+        "status_no_current_knee_ankle_chain": 22,
+        "status_motion_or_alternative_ambiguous": 18,
+        "status_current_chain_unverified": 1,
+        "full_candidate_chains": 1,
+        "nonrepresentative_sources": 0,
+        "gained_current_chain_when_baseline_incomplete": 0,
+        "status_no_unambiguous_history": 2,
+        "partial_candidate_chains": 0
+      },
+      "image_chain": {
+        "limb_opportunities": 72,
+        "status_upper_unavailable": 10,
+        "withheld_chains": 72,
+        "status_bootstrap_tentative": 18,
+        "status_no_current_knee_ankle_chain": 22,
+        "status_image_correspondence_unavailable": 8,
+        "status_motion_or_alternative_ambiguous": 12,
+        "status_no_unambiguous_history": 2,
+        "full_candidate_chains": 0,
+        "partial_candidate_chains": 0
+      }
+    }
+  },
+  "new_model_forwards": 0,
+  "training_steps": 0,
+  "new_human_labels": 0,
+  "independent_reference_available": false,
+  "accuracy": null,
+  "note": "Current candidate coverage and consistency only. Model errors and referee identities can persist."
+}

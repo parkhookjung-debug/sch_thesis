@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "label_origin": "AI_visual_approximate_regions_not_expert_GT",
+  "source": "ViCoS Brazilian Jiu-Jitsu Positions Dataset",
+  "source_url": "https://www2.vicos.si/resources/jiujitsu/",
+  "publisher_license": "CC BY-NC-SA 4.0",
+  "coordinate_space": "existing aspect-preserving 640x360 letterbox pixel centers",
+  "independent_ground_truth": false,
+  "identity_verified": false,
+  "side": "unknown",
+  "review_method": "Eight full letterboxed source frames inspected individually, with upper-only publisher row 0/1 markers; no lower prediction overlay. Local row owners are visual hypotheses, not independent identity truth.",
+  "owner_appearance": {"0": "blue black rashguard, black shorts", "1": "black rashguard, light trousers"},
+  "pool": "ViCoS_BJJ:unresolved_subject_pool",
+  "frames": [
+    {"image_id": "0003712", "points": [[0,"knee",390,181,8],[0,"ankle",390,242,8],[1,"knee",287,185,8],[1,"knee",338,214,8]], "uncertain": [["ankle",320,198],["ankle",346,191]]},
+    {"image_id": "0008130", "points": [[0,"knee",374,226,8],[0,"ankle",431,240,8],[1,"ankle",231,116,8],[1,"ankle",339,138,8]], "uncertain": [["knee",237,161],["knee",334,176]]},
+    {"image_id": "0102694", "points": [[0,"knee",369,196,8],[0,"ankle",365,230,8],[1,"knee",309,188,8]], "uncertain": [["ankle",327,230]]},
+    {"image_id": "0107048", "points": [[0,"knee",305,196,8],[0,"ankle",331,231,8],[1,"ankle",397,194,10]], "uncertain": [["knee",354,191]]},
+    {"image_id": "0204401", "points": [[0,"knee",407,224,8],[0,"ankle",394,265,8],[0,"knee",370,216,8],[0,"ankle",355,266,8],[1,"knee",347,220,8]], "uncertain": [["ankle",363,269]]},
+    {"image_id": "0206961", "points": [[0,"knee",350,150,10],[0,"ankle",430,102,8],[0,"ankle",434,87,8],[1,"knee",382,248,8],[1,"ankle",467,238,8]], "uncertain": []},
+    {"image_id": "0306728", "points": [[0,"knee",340,168,8],[0,"ankle",305,196,8],[0,"ankle",332,221,8],[1,"knee",250,193,8],[1,"ankle",284,221,8]], "uncertain": [["knee",366,184]]},
+    {"image_id": "0506778", "points": [[0,"knee",318,181,8],[0,"ankle",315,235,10],[1,"knee",349,217,8],[1,"knee",449,211,8],[1,"ankle",387,244,10]], "uncertain": [["ankle",363,239]]}
+  ],
+  "risk_label": null,
+  "clinical_joint_angles": null,
+  "radius_note": "AI-chosen approximate marker extent, not measured error or confidence interval",
+  "no_multicamera_fusion": true,
+  "all_sources_training_only": true
+}

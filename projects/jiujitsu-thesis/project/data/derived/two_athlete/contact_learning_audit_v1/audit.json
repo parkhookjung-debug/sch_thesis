@@ -1,0 +1,120 @@
+{
+  "pair_cache_records": 32,
+  "unique_source_images": 16,
+  "unique_train_images": 14,
+  "unique_diagnostic_holdout_images": 2,
+  "hard_contact_images": 6,
+  "source_frame_views_including_flip": 32,
+  "synthetic_cutouts": 32,
+  "fresh_training_backbone_forwards": 44,
+  "clean_feature_cache_reuses": 20,
+  "selected_weak_body_points_including_flips": 1006,
+  "selected_weak_lower_points_including_flips": 360,
+  "actual_optimizer_updates": 576,
+  "experimental_conditions": 5,
+  "replication_conditions": 1,
+  "matched_initialization": true,
+  "matched_trainable_parameters": 2663191,
+  "resumed_48_plus_48_equals_direct_96_model_optimizer_history": true,
+  "lower_weak_peak_distance_heatmap_table": {
+    "contact_head_easy_v1": {
+      "contact_train_clean": 7.510676145553589,
+      "contact_train_synthetic_occluded": 7.211102485656738,
+      "old_image_holdout_not_subject_independent_clean": 2.2360680103302,
+      "old_image_holdout_not_subject_independent_synthetic_occluded": 2.9208096265792847
+    },
+    "contact_head_clean_v1": {
+      "contact_train_clean": 8.573164463043213,
+      "contact_train_synthetic_occluded": 7.211102485656738,
+      "old_image_holdout_not_subject_independent_clean": 2.2360680103302,
+      "old_image_holdout_not_subject_independent_synthetic_occluded": 3.081138849258423
+    },
+    "contact_head_occlusion_v1": {
+      "contact_train_clean": 8.602325439453125,
+      "contact_train_synthetic_occluded": 7.071067810058594,
+      "old_image_holdout_not_subject_independent_clean": 2.2360680103302,
+      "old_image_holdout_not_subject_independent_synthetic_occluded": 3.0
+    },
+    "contact_head_spatial_clean_v1": {
+      "contact_train_clean": 6.95965313911438,
+      "contact_train_synthetic_occluded": 6.95965313911438,
+      "old_image_holdout_not_subject_independent_clean": 2.2360680103302,
+      "old_image_holdout_not_subject_independent_synthetic_occluded": 3.0
+    },
+    "contact_head_spatial_occlusion_v1": {
+      "contact_train_clean": 6.7082037925720215,
+      "contact_train_synthetic_occluded": 6.7082037925720215,
+      "old_image_holdout_not_subject_independent_clean": 2.2360680103302,
+      "old_image_holdout_not_subject_independent_synthetic_occluded": 2.532247543334961
+    },
+    "contact_head_occlusion_direct_v1": {
+      "contact_train_clean": 8.602325439453125,
+      "contact_train_synthetic_occluded": 7.071067810058594,
+      "old_image_holdout_not_subject_independent_clean": 2.2360680103302,
+      "old_image_holdout_not_subject_independent_synthetic_occluded": 3.0
+    }
+  },
+  "probes": {
+    "contact_new_video_probe_v2": {
+      "summary": {
+        "frames": 12,
+        "new_videos": 2,
+        "rtmo_forwards": 12,
+        "maskpose_backbone_forwards": 9,
+        "predicted_upper_pairs": 9,
+        "withheld_frames": 3,
+        "accuracy": null,
+        "athlete_pair_accuracy": null,
+        "independent_ground_truth": false,
+        "automatic_deployment": false
+      },
+      "progress_sha256": "625c5a776c179775503a2f6158da216a19aff461808c63cfde2edf35ec84b67e"
+    },
+    "contact_new_video_probe_v3": {
+      "summary": {
+        "frames": 12,
+        "new_videos": 2,
+        "rtmo_forwards": 12,
+        "maskpose_backbone_forwards": 9,
+        "head_batch2_forwards": 45,
+        "predicted_upper_pairs": 9,
+        "withheld_frames": 3,
+        "accuracy": null,
+        "athlete_pair_accuracy": null,
+        "independent_ground_truth": false,
+        "automatic_deployment": false
+      },
+      "progress_sha256": "08b46d30f8e0eb018b5b7b7d7e4eb33babd3ecb13d3a94ac8f7a523c9e7c0622"
+    }
+  },
+  "new_unique_videos": 2,
+  "new_unique_sampled_frames": 12,
+  "probe_frame_executions": 24,
+  "new_rtmo_forwards": 24,
+  "new_probe_backbone_forwards": 18,
+  "new_probe_head_batch2_forwards": 90,
+  "independent_accuracy": null,
+  "athlete_tracking_accuracy": null,
+  "clinical_warning_validation": null,
+  "automatic_deployment": false,
+  "new_human_annotations": 0,
+  "protected_files_sha256": {
+    "data/derived/two_athlete/models/MaskPose-s-1.1.0.pth": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+    "data/annotations/landmark_review_v1/reviewer_1/head.json": "d83aa4cbf8c27eeb26bb7f28309a807294c6ea0a7407fa385b76c0a2e958a863",
+    "data/annotations/landmark_review_v1/reviewer_2/head.json": "44fa758fbf404d2859585b8a7eca3e0476831d6fba94f480e5a0c1c2d0b4b9cb",
+    "data/annotations/identity_feedback_v1/head.json": "87da71ec527c500819a69584e5fd755a5bf5cba58c299dbda74f2eb9fc3400d5"
+  },
+  "conclusion": "No demonstrated independent tracking or injury-warning improvement; retain experimental checkpoints only.",
+  "provenance": {
+    "cache_sha256": "c3d026a18f209e0f31c23b66aebb9e9a53e0b9430a3e3ce09500ce62b97ad78c",
+    "training_progress_sha256": {
+      "contact_head_easy_v1": "a9da3ee9c74b88dc9bfef8dd08c32c3d59d4ff2c5bc3156c402111e561d79916",
+      "contact_head_clean_v1": "810d034f305cd60d48624fd6c06537edc616b3d37684aa6dfbdcd7ecadff5dff",
+      "contact_head_occlusion_v1": "7bf455cf6a0be3e976e6751d435cc138fd0dae4955bb95e7904f4a61c650211b",
+      "contact_head_spatial_clean_v1": "0922f8092e4f837351e513bbf52545377f47107271f4b8c397926f064e67f44c",
+      "contact_head_spatial_occlusion_v1": "75a5e9554aa2ed5ba4be62b275c6ade75285956f5035b17c7681094a6f708148",
+      "contact_head_occlusion_direct_v1": "edf039e341a2b90114321a575ef04908e306715b4cd3c15f1c9154c30d0edf2e"
+    },
+    "audit_code_sha256": "c9987a92a724bd0b2499436a0775fd1880549747cebea4dfca7b1f9b569b6533"
+  }
+}

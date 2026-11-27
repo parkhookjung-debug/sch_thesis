@@ -1,0 +1,38 @@
+{
+  "initial": {
+    "weak_train": {
+      "pairs": 16,
+      "objective": 0.0021523383911699057,
+      "weak": 0.0021523383911699057,
+      "lower_weak": 0.0007715067913522944
+    },
+    "image_holdout_not_subject_independent": {
+      "pairs": 4,
+      "objective": 0.0021850745542906225,
+      "weak": 0.0021850745542906225,
+      "lower_weak": 0.0006586949748452753
+    }
+  },
+  "final": {
+    "weak_train": {
+      "pairs": 16,
+      "objective": 0.0017827297269832343,
+      "weak": 0.0017819727145251818,
+      "lower_weak": 0.0006577587409992702
+    },
+    "image_holdout_not_subject_independent": {
+      "pairs": 4,
+      "objective": 0.0018169459071941674,
+      "weak": 0.0018163707864005119,
+      "lower_weak": 0.0005869568121852353
+    }
+  },
+  "trainable_parameters": 34816,
+  "base_model_unchanged": true,
+  "initial_adapter_fingerprint": "007c3be7e2d46075c1c9eb9ca286f090953c5b7c4c82878d034e40556063885b",
+  "final_adapter_fingerprint": "18b04f7491fd23e6173d896341e8d4136f1b341d6f5a94a4109d95aae25904ff",
+  "actual_updates": 96,
+  "accuracy": null,
+  "independent_validation": false,
+  "automatic_deployment": false
+}

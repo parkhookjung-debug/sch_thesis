@@ -1,0 +1,131 @@
+{
+ "all": {
+  "J0": {
+   "n": 1764,
+   "correct": 974,
+   "opponent_swap": 325,
+   "position_drift": 394,
+   "missing": 71
+  },
+  "J1": {
+   "n": 1764,
+   "correct": 1044,
+   "opponent_swap": 186,
+   "position_drift": 452,
+   "missing": 82
+  },
+  "J2": {
+   "n": 1764,
+   "correct": 1072,
+   "opponent_swap": 161,
+   "position_drift": 450,
+   "missing": 81
+  },
+  "J2over": {
+   "n": 1764,
+   "correct": 1234,
+   "opponent_swap": 176,
+   "position_drift": 275,
+   "missing": 79
+  }
+ },
+ "unclicked": {
+  "J0": {
+   "n": 1072,
+   "correct": 547,
+   "opponent_swap": 196,
+   "position_drift": 258,
+   "missing": 71
+  },
+  "J1": {
+   "n": 1072,
+   "correct": 533,
+   "opponent_swap": 143,
+   "position_drift": 314,
+   "missing": 82
+  },
+  "J2": {
+   "n": 1072,
+   "correct": 517,
+   "opponent_swap": 138,
+   "position_drift": 336,
+   "missing": 81
+  },
+  "J2over": {
+   "n": 1072,
+   "correct": 542,
+   "opponent_swap": 176,
+   "position_drift": 275,
+   "missing": 79
+  }
+ },
+ "clicked": {
+  "J0": {
+   "n": 692,
+   "correct": 427,
+   "opponent_swap": 129,
+   "position_drift": 136,
+   "missing": 0
+  },
+  "J1": {
+   "n": 692,
+   "correct": 511,
+   "opponent_swap": 43,
+   "position_drift": 138,
+   "missing": 0
+  },
+  "J2": {
+   "n": 692,
+   "correct": 555,
+   "opponent_swap": 23,
+   "position_drift": 114,
+   "missing": 0
+  },
+  "J2over": {
+   "n": 692,
+   "correct": 692,
+   "opponent_swap": 0,
+   "position_drift": 0,
+   "missing": 0
+  }
+ },
+ "transitions_unclicked_J0_to_J2": {
+  "opponent_swap->correct": 9,
+  "position_drift->opponent_swap": 19,
+  "position_drift->correct": 27,
+  "correct->opponent_swap": 7,
+  "opponent_swap->position_drift": 65,
+  "correct->position_drift": 59,
+  "missing->opponent_swap": 4,
+  "opponent_swap->missing": 14
+ },
+ "unclicked_vs_J0": {
+  "J1": {
+   "swap_diff": -0.04944029850746268,
+   "swap_ci": [
+    -0.08177339901477831,
+    -0.021875000000000006
+   ],
+   "acc_diff": -0.013059701492537268,
+   "acc_ci": [
+    -0.043209876543209846,
+    0.009857612267250848
+   ]
+  },
+  "J2": {
+   "swap_diff": -0.05410447761194029,
+   "swap_ci": [
+    -0.09148550724637682,
+    -0.024144869215291742
+   ],
+   "acc_diff": -0.027985074626865614,
+   "acc_ci": [
+    -0.05453020134228187,
+    -0.005307855626326963
+   ]
+  }
+ },
+ "gate_to_stage_c": false,
+ "groups": 38,
+ "n_clicked_joints": 692
+}

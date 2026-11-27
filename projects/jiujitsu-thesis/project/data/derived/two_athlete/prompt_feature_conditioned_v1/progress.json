@@ -1,0 +1,69 @@
+{
+  "provenance": {
+    "cache": "dce2b0951bef16fb009960efb57e774baaae100a55c383d781a9274b9a90b0c8",
+    "settings": {
+      "seed": 928,
+      "total_steps": 96,
+      "learning_rate": 0.001,
+      "hidden": 32,
+      "checkpoint_every": 24,
+      "prompt_sigma": 1.25,
+      "anchor_weight": 0.1,
+      "same_rgb_for_both": true,
+      "frozen_backbone": true,
+      "frozen_head": true,
+      "conditioning_joint_ids": [
+        0,
+        5,
+        6
+      ],
+      "weak_score_threshold": 0.5,
+      "identity_verified": false,
+      "automatic_deployment": false
+    },
+    "arm": "conditioned",
+    "code": {
+      "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+      "bjj_training_data.py": "a894e1045d5e6229b0d95df9183cc26ed4fc1d9c44249c072ad45813c9be885c",
+      "cross_video_pose_probe.py": "f813d70740063651f13c6e02c5f63f56c58074c77da7457d92ce0fc87fa55dc0",
+      "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+      "prompt_feature_adapter.py": "cf2d6a65f4ba9c693a27ba0d2d4ba6200a129727e7b9d93daf03f95436f1a13d",
+      "prompt_feature_experiment.py": "e15edb57bdf39011210a017bf967682882e584c7ee6e9960eb0a85758e15761f",
+      "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19",
+      "publisher_weak_data.py": "8d847f666cc152aa4acf85a99c748ae5602138533ea6065c5812fea98963ff68",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+      "temporal_flow_probe.py": "96cf08ebfd7018bcbdeddb6316273524c254f5a59642ee048ae5819fcc1ea726",
+      "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+      "torso_paf_probe.py": "a35dce07e425bb6c547a91be49ad6c9d5f294feb30d5342cb7ece942b1d8ae6a",
+      "torso_temporal.py": "7685bc6821d91a41fbde86bc9614305203eab4fed690ae6bb781ecdd8bad7f4e",
+      "training_readiness.py": "e49c03e30b4400293f244b923c9e917131301f18ab47f0020dd588b6f278bf2f",
+      "weak_adaptation.py": "a677978c625d46ed93580601477d0f2e359ec779f3996cf237f9376a692091bc",
+      "weak_loader_probe.py": "611eae200615fc33ffb1b2ea8b897855dc3b225247c5b550d414329a9966fb46"
+    }
+  },
+  "step": 96,
+  "status": "complete",
+  "files": {
+    "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+    "bjj_training_data.py": "a894e1045d5e6229b0d95df9183cc26ed4fc1d9c44249c072ad45813c9be885c",
+    "cross_video_pose_probe.py": "f813d70740063651f13c6e02c5f63f56c58074c77da7457d92ce0fc87fa55dc0",
+    "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+    "prompt_feature_adapter.py": "cf2d6a65f4ba9c693a27ba0d2d4ba6200a129727e7b9d93daf03f95436f1a13d",
+    "prompt_feature_experiment.py": "e15edb57bdf39011210a017bf967682882e584c7ee6e9960eb0a85758e15761f",
+    "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19",
+    "publisher_weak_data.py": "8d847f666cc152aa4acf85a99c748ae5602138533ea6065c5812fea98963ff68",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+    "temporal_flow_probe.py": "96cf08ebfd7018bcbdeddb6316273524c254f5a59642ee048ae5819fcc1ea726",
+    "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+    "torso_paf_probe.py": "a35dce07e425bb6c547a91be49ad6c9d5f294feb30d5342cb7ece942b1d8ae6a",
+    "torso_temporal.py": "7685bc6821d91a41fbde86bc9614305203eab4fed690ae6bb781ecdd8bad7f4e",
+    "training_readiness.py": "e49c03e30b4400293f244b923c9e917131301f18ab47f0020dd588b6f278bf2f",
+    "weak_adaptation.py": "a677978c625d46ed93580601477d0f2e359ec779f3996cf237f9376a692091bc",
+    "weak_loader_probe.py": "611eae200615fc33ffb1b2ea8b897855dc3b225247c5b550d414329a9966fb46",
+    "step_00024.pt": "ac1f805642122b77e1dc51f34b3ac60fd50f9334f2d6ab77c8d7eb6bca5b22fd",
+    "step_00048.pt": "5fa6d8650a2946876073c9912451f560b0957e9f199b8ff72415fd2683489334",
+    "step_00072.pt": "fa561b55e3cad1f7efaf7d22f324bcd7b51db26224749956811f5fc782ca8ad8",
+    "step_00096.pt": "d8146e452342f71ff0328aab5eb7879274738b22ed6d2e23bd12f5b693d9b19f",
+    "summary.json": "d630fca4d278da775e66ba980f4a3b93143b2e7568a58ea9c3873d0dc7012f69"
+  }
+}

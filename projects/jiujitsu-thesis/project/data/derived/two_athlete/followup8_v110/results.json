@@ -1,0 +1,254 @@
+{
+ "rtmw": {
+  "summary": {
+   "n": 1764,
+   "accuracy": 0.6218820861678005,
+   "ci": [
+    0.5469512195121952,
+    0.6943339960238568
+   ],
+   "position_only": 0.75,
+   "swap": 0.20918367346938777,
+   "drift": 0.14002267573696145,
+   "missing": 0.02891156462585034,
+   "n_swap": 369,
+   "n_drift": 247,
+   "n_missing": 51,
+   "occ": {
+    "L0": {
+     "n": 1346,
+     "acc": 0.6641901931649331,
+     "swap": 0.19390787518573552
+    },
+    "L1": {
+     "n": 201,
+     "acc": 0.5472636815920398,
+     "swap": 0.208955223880597
+    },
+    "L2": {
+     "n": 217,
+     "acc": 0.42857142857142855,
+     "swap": 0.30414746543778803
+    }
+   }
+  }
+ },
+ "replace|tau=0.05": {
+  "summary": {
+   "n": 1764,
+   "accuracy": 0.6105442176870748,
+   "ci": [
+    0.5270440251572327,
+    0.6925985953538628
+   ],
+   "position_only": 0.7545351473922902,
+   "swap": 0.20521541950113378,
+   "drift": 0.15532879818594103,
+   "missing": 0.02891156462585034,
+   "n_swap": 362,
+   "n_drift": 274,
+   "n_missing": 51,
+   "occ": {
+    "L0": {
+     "n": 1346,
+     "acc": 0.6404160475482912,
+     "swap": 0.19910846953937592
+    },
+    "L1": {
+     "n": 201,
+     "acc": 0.572139303482587,
+     "swap": 0.1791044776119403
+    },
+    "L2": {
+     "n": 217,
+     "acc": 0.4608294930875576,
+     "swap": 0.2672811059907834
+    }
+   }
+  },
+  "flagged_joints_all_boxes": 1571,
+  "transitions": {
+   "correct->opponent_swap": 57,
+   "correct->position_drift": 33,
+   "opponent_swap->correct": 41,
+   "opponent_swap->position_drift": 34,
+   "position_drift->correct": 29,
+   "position_drift->opponent_swap": 11
+  },
+  "acc_diff": {
+   "diff": -0.01133786848072571,
+   "lo": -0.030267062314540016,
+   "hi": 0.00974658869395717
+  },
+  "swap_diff": {
+   "diff": -0.003968253968253982,
+   "lo": -0.01993957703927493,
+   "hi": 0.010456796917996669
+  }
+ },
+ "replace|tau=0.1": {
+  "summary": {
+   "n": 1764,
+   "accuracy": 0.6167800453514739,
+   "ci": [
+    0.533175355450237,
+    0.6965811965811965
+   ],
+   "position_only": 0.7562358276643991,
+   "swap": 0.20861678004535147,
+   "drift": 0.14569160997732428,
+   "missing": 0.02891156462585034,
+   "n_swap": 368,
+   "n_drift": 257,
+   "n_missing": 51,
+   "occ": {
+    "L0": {
+     "n": 1346,
+     "acc": 0.650074294205052,
+     "swap": 0.20059435364041606
+    },
+    "L1": {
+     "n": 201,
+     "acc": 0.5671641791044776,
+     "swap": 0.18407960199004975
+    },
+    "L2": {
+     "n": 217,
+     "acc": 0.45622119815668205,
+     "swap": 0.28110599078341014
+    }
+   }
+  },
+  "flagged_joints_all_boxes": 1118,
+  "transitions": {
+   "correct->opponent_swap": 44,
+   "correct->position_drift": 19,
+   "opponent_swap->correct": 30,
+   "opponent_swap->position_drift": 24,
+   "position_drift->correct": 24,
+   "position_drift->opponent_swap": 9
+  },
+  "acc_diff": {
+   "diff": -0.005102040816326592,
+   "lo": -0.023031601499732157,
+   "hi": 0.012137203166226906
+  },
+  "swap_diff": {
+   "diff": -0.0005668934240362911,
+   "lo": -0.01445922498554078,
+   "hi": 0.013605442176870708
+  }
+ },
+ "drop|tau=0.05": {
+  "summary": {
+   "n": 1764,
+   "accuracy": 0.5617913832199547,
+   "ci": [
+    0.47615979381443296,
+    0.6465191581219644
+   ],
+   "position_only": 0.7018140589569161,
+   "swap": 0.19727891156462585,
+   "drift": 0.10374149659863946,
+   "missing": 0.13718820861678005,
+   "n_swap": 348,
+   "n_drift": 183,
+   "n_missing": 242,
+   "occ": {
+    "L0": {
+     "n": 1346,
+     "acc": 0.5980683506686478,
+     "swap": 0.19167904903417535
+    },
+    "L1": {
+     "n": 201,
+     "acc": 0.5124378109452736,
+     "swap": 0.15422885572139303
+    },
+    "L2": {
+     "n": 217,
+     "acc": 0.3824884792626728,
+     "swap": 0.271889400921659
+    }
+   }
+  },
+  "flagged_joints_all_boxes": 1571,
+  "transitions": {
+   "correct->missing": 52,
+   "correct->opponent_swap": 49,
+   "correct->position_drift": 7,
+   "opponent_swap->correct": 2,
+   "opponent_swap->missing": 61,
+   "opponent_swap->position_drift": 10,
+   "position_drift->missing": 78,
+   "position_drift->opponent_swap": 3
+  },
+  "acc_diff": {
+   "diff": -0.0600907029478458,
+   "lo": -0.0799001248439451,
+   "hi": -0.04078014184397161
+  },
+  "swap_diff": {
+   "diff": -0.011904761904761918,
+   "lo": -0.027348394768133166,
+   "hi": 0.004191616766467066
+  }
+ },
+ "drop|tau=0.1": {
+  "summary": {
+   "n": 1764,
+   "accuracy": 0.5867346938775511,
+   "ci": [
+    0.5029842647856755,
+    0.6687054026503568
+   ],
+   "position_only": 0.7205215419501134,
+   "swap": 0.20238095238095238,
+   "drift": 0.1145124716553288,
+   "missing": 0.0963718820861678,
+   "n_swap": 357,
+   "n_drift": 202,
+   "n_missing": 170,
+   "occ": {
+    "L0": {
+     "n": 1346,
+     "acc": 0.6240713224368499,
+     "swap": 0.19390787518573552
+    },
+    "L1": {
+     "n": 201,
+     "acc": 0.5323383084577115,
+     "swap": 0.17412935323383086
+    },
+    "L2": {
+     "n": 217,
+     "acc": 0.4055299539170507,
+     "swap": 0.28110599078341014
+    }
+   }
+  },
+  "flagged_joints_all_boxes": 1118,
+  "transitions": {
+   "correct->missing": 25,
+   "correct->opponent_swap": 34,
+   "correct->position_drift": 7,
+   "opponent_swap->correct": 2,
+   "opponent_swap->missing": 39,
+   "opponent_swap->position_drift": 7,
+   "position_drift->correct": 2,
+   "position_drift->missing": 55,
+   "position_drift->opponent_swap": 2
+  },
+  "acc_diff": {
+   "diff": -0.035147392290249435,
+   "lo": -0.04988913525498895,
+   "hi": -0.021276595744680882
+  },
+  "swap_diff": {
+   "diff": -0.006802721088435382,
+   "lo": -0.019756838905775065,
+   "hi": 0.0070806100217864765
+  }
+ },
+ "stage2_candidate": null
+}

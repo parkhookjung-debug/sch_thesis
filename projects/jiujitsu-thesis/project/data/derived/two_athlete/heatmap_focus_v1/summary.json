@@ -1,0 +1,123 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 80,
+    "checkpoint_steps": [
+      20,
+      40,
+      80
+    ],
+    "arms": [
+      "mse",
+      "weighted_mse",
+      "weighted_awing"
+    ],
+    "alpha": 2.1,
+    "omega": 14.0,
+    "epsilon": 1.0,
+    "theta": 0.5,
+    "foreground_dilation": 3,
+    "foreground_threshold": 0.2,
+    "foreground_extra_weight": 10.0,
+    "weighted_reduction": "sum(mask*weight*loss)/sum(mask*weight)",
+    "awing_scale": "divide by omega=14, explicitly NOT the original full loss scale",
+    "anchor_weight": 0.1,
+    "ownership_weight": 0.1,
+    "grad_clip": 1.0,
+    "initial_checkpoint": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+    "scope": "last stage4 module Conv and residual head; BN frozen",
+    "input_order": "same expanded18 80-step order in every arm",
+    "ground_truth": false,
+    "automatic_deployment": false,
+    "paper": "https://arxiv.org/html/1904.07399v3",
+    "implementation": "Equation 3 loss and Equations 4/5 weighting, partial-mask and normalized-reduction adaptation; NOT full paper reproduction"
+  },
+  "training_fit_only": {
+    "common_start": {
+      "old": {
+        "partial_region_mse": 0.06262556383652347,
+        "teacher_anchor": 1.8034920750713873e-05,
+        "weak_ownership_margin": 0.01745130239786314,
+        "local_peak_mean_distance_heatmap_px": 2.979843729624042,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      },
+      "new": {
+        "partial_region_mse": 0.06516034295782447,
+        "teacher_anchor": 1.0844368603102339e-05,
+        "weak_ownership_margin": 0.03826812834449811,
+        "local_peak_mean_distance_heatmap_px": 3.1349865602595464,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      }
+    },
+    "mse": {
+      "old": {
+        "partial_region_mse": 0.05864038757447686,
+        "teacher_anchor": 4.058109392904693e-05,
+        "weak_ownership_margin": 0.013260061459732242,
+        "local_peak_mean_distance_heatmap_px": 2.8945029339304678,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      },
+      "new": {
+        "partial_region_mse": 0.06052117422223091,
+        "teacher_anchor": 2.6248874974044156e-05,
+        "weak_ownership_margin": 0.029180561716202646,
+        "local_peak_mean_distance_heatmap_px": 3.1366194373085383,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      }
+    },
+    "weighted_mse": {
+      "old": {
+        "partial_region_mse": 0.060235634579190185,
+        "teacher_anchor": 8.242856594214183e-05,
+        "weak_ownership_margin": 0.013053882900359375,
+        "local_peak_mean_distance_heatmap_px": 2.914107134496724,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      },
+      "new": {
+        "partial_region_mse": 0.058350239880383015,
+        "teacher_anchor": 6.654693379459786e-05,
+        "weak_ownership_margin": 0.03023757241317071,
+        "local_peak_mean_distance_heatmap_px": 3.1009732144219533,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      }
+    },
+    "weighted_awing": {
+      "old": {
+        "partial_region_mse": 0.06071698745446546,
+        "teacher_anchor": 9.114210765151906e-05,
+        "weak_ownership_margin": 0.012770342657209508,
+        "local_peak_mean_distance_heatmap_px": 2.9551222263662904,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      },
+      "new": {
+        "partial_region_mse": 0.05819313041865826,
+        "teacher_anchor": 7.447707957908278e-05,
+        "weak_ownership_margin": 0.030163589981384575,
+        "local_peak_mean_distance_heatmap_px": 3.080554669811612,
+        "local_peak_warning": "Within each weak point +/-6 heatmap pixel window; NOT PCK/accuracy"
+      }
+    }
+  },
+  "training_frames": 18,
+  "AI_weak_only": true,
+  "new_video_optimizer_frames": 0,
+  "main_optimizer_updates": {
+    "mse": 80,
+    "weighted_mse": 80,
+    "weighted_awing": 80
+  },
+  "cache_full_forwards": 4,
+  "old_development_frames": 6,
+  "new_source_raw_samples": 8,
+  "new_source_screened_pair_frames": 4,
+  "new_source_upper_condition_eligible": 2,
+  "new_source_upper_condition_failures": [
+    120,
+    1199
+  ],
+  "new_verified_athlete_groups": 0,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "automatic_deployment": false,
+  "conclusion": "Exploratory loss ablation; independent recognition superiority remains unproven."
+}

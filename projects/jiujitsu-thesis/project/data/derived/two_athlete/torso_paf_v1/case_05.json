@@ -1,0 +1,377 @@
+{
+  "case": 5,
+  "task": {
+    "video_id": "msa-iDEgKUs",
+    "frame": 434,
+    "targets": [
+      "A",
+      "B"
+    ],
+    "boxes": [
+      [
+        44,
+        510,
+        534,
+        696
+      ],
+      [
+        187,
+        479,
+        630,
+        695
+      ]
+    ]
+  },
+  "condition": "pair_roi",
+  "crop": [
+    14,
+    449,
+    660,
+    726
+  ],
+  "inference_seconds": 0.528327599997283,
+  "total_seconds": 1.2013656000053743,
+  "candidates": [
+    {
+      "index": 0,
+      "xy_openpose18": [
+        [
+          108.08967391304348,
+          622.125
+        ],
+        [
+          133.6820652173913,
+          599.5434782608695
+        ],
+        [
+          135.1875,
+          608.5760869565217
+        ],
+        [
+          160.7798913043478,
+          631.1576086956522
+        ],
+        null,
+        [
+          135.1875,
+          557.3913043478261
+        ],
+        [
+          186.37228260869566,
+          533.304347826087
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          103.57336956521739,
+          623.6304347826087
+        ],
+        [
+          103.57336956521739,
+          613.0923913043478
+        ],
+        null,
+        [
+          102.06793478260869,
+          595.0271739130435
+        ]
+      ],
+      "joint_ids": [
+        0,
+        1,
+        2,
+        4,
+        -1,
+        10,
+        12,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        19,
+        20,
+        -1,
+        21
+      ],
+      "grouped_score": 6.907894988445345,
+      "shared_keypoint": false,
+      "audit": {
+        "shoulder_neck_supported": true,
+        "edges": {
+          "0": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.17920264711521897,
+            "fraction": 1.0
+          },
+          "1": {
+            "supported": true,
+            "reason": "field_support",
+            "mean": 0.24366788814134385,
+            "fraction": 1.0
+          },
+          "6": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "7": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "8": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "9": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "10": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "11": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          }
+        },
+        "legs": {
+          "right": {
+            "torso_and_chain_supported": false,
+            "chain_supported": false,
+            "edge_ids": [
+              6,
+              7,
+              8
+            ],
+            "measurement_eligible": false
+          },
+          "left": {
+            "torso_and_chain_supported": false,
+            "chain_supported": false,
+            "edge_ids": [
+              9,
+              10,
+              11
+            ],
+            "measurement_eligible": false
+          }
+        }
+      },
+      "identity_verified": false
+    }
+  ],
+  "upper_body_associations": [
+    {
+      "target": "A",
+      "candidate_index": 0,
+      "decision": "unverified_upper_body_candidate",
+      "reason": "unique_upper_match",
+      "identity_verified": false,
+      "normalized_cost": 0.03456236697123303,
+      "supported_legs": [],
+      "measurement_eligible": false
+    },
+    {
+      "target": "B",
+      "candidate_index": null,
+      "decision": "abstain",
+      "reason": "no_unique_upper_match",
+      "identity_verified": false,
+      "supported_legs": [],
+      "measurement_eligible": false
+    }
+  ],
+  "upper_costs": [
+    [
+      0.03456236697123303
+    ],
+    [
+      0.8141227179622579
+    ]
+  ],
+  "baseline_chain_audits": [
+    {
+      "shoulder_neck_supported": false,
+      "edges": {
+        "0": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "1": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.16234685121178616,
+          "fraction": 0.6
+        },
+        "6": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.25034083068573193,
+          "fraction": 0.6
+        },
+        "7": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.07852530615861593,
+          "fraction": 0.1
+        },
+        "8": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "9": {
+          "supported": true,
+          "reason": "field_support",
+          "mean": 0.2820464288486704,
+          "fraction": 0.9
+        },
+        "10": {
+          "supported": true,
+          "reason": "field_support",
+          "mean": 0.2563005734528173,
+          "fraction": 1.0
+        },
+        "11": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.06287365866032091,
+          "fraction": 0.2
+        }
+      },
+      "legs": {
+        "right": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            6,
+            7,
+            8
+          ],
+          "measurement_eligible": false
+        },
+        "left": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            9,
+            10,
+            11
+          ],
+          "measurement_eligible": false
+        }
+      }
+    },
+    {
+      "shoulder_neck_supported": false,
+      "edges": {
+        "0": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "1": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "6": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "7": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.05195434215796101,
+          "fraction": 0.3
+        },
+        "8": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "9": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "10": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.06169993162124098,
+          "fraction": 0.1
+        },
+        "11": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        }
+      },
+      "legs": {
+        "right": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            6,
+            7,
+            8
+          ],
+          "measurement_eligible": false
+        },
+        "left": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            9,
+            10,
+            11
+          ],
+          "measurement_eligible": false
+        }
+      }
+    }
+  ],
+  "accuracy": null,
+  "independent_validation": false,
+  "automatic_identity_tracking": false,
+  "measurement_eligible": false,
+  "actual_input_shape": [
+    1,
+    3,
+    368,
+    864
+  ],
+  "weights_loaded": 250,
+  "training_only_extra_weights": 176
+}

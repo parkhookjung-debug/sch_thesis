@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BJJ 추적 결과 검토</title><link rel="stylesheet" href="/style.css"><script src="/lucide.js" defer></script><script src="/app.js" defer></script></head>
+<body>
+<header><div class="brand"><span class="mark">BJJ</span><h1>추적 결과 검토</h1><span class="tag">사용자 피드백 · 정답 미승인</span></div><div class="savebar"><span id="saveState" role="status">불러오는 중</span><button id="save" class="primary"><i data-lucide="save"></i>저장</button></div></header>
+<div id="notice" role="alert" hidden></div>
+<nav class="filters"><label>영상<select id="clip"><option value="0">01 · 빨강 / 검정</option><option value="1">02 · 노랑 / 검정·흰색</option></select></label><label>분석 조건<select id="method"><option value="upper_motion">부분 상체 · 위치</option><option value="upper_appearance">부분 상체 · 위치 + 색상</option><option value="full_control">기존 몸통 기준</option></select></label><span id="progress"></span><button id="videoOpen" title="현재 시점의 원본 영상" aria-label="원본 영상"><i data-lucide="clapperboard"></i></button><button id="export" title="현재 피드백 JSON 내보내기" aria-label="피드백 내보내기"><i data-lucide="download"></i></button><button id="reload" title="서버 저장본 다시 불러오기" aria-label="저장본 다시 불러오기"><i data-lucide="refresh-cw"></i></button></nav>
+<main>
+<section class="workspace">
+<div class="toolbar"><strong id="frameLabel">프레임 준비 중</strong><div class="tools"><button id="undo" title="실행 취소" aria-label="실행 취소"><i data-lucide="undo-2"></i></button><button id="redo" title="다시 실행" aria-label="다시 실행"><i data-lucide="redo-2"></i></button><button id="edit" title="점 수정" aria-label="점 수정" aria-pressed="true"><i data-lucide="crosshair"></i></button><button id="pan" title="화면 이동" aria-label="화면 이동" aria-pressed="false"><i data-lucide="hand"></i></button><button id="fit" title="선수 영역 맞춤" aria-label="선수 영역 맞춤"><i data-lucide="focus"></i></button><button id="full" title="원본 전체 영역" aria-label="원본 전체 영역"><i data-lucide="maximize"></i></button><label class="zoom"><i data-lucide="zoom-in"></i><input id="zoom" type="range" min="1" max="4" step="0.1" value="1" aria-label="확대 배율"></label></div></div>
+<div class="views"><div class="view"><div class="viewhead">원본</div><div class="surface"><canvas id="raw" aria-label="원본 프레임"></canvas></div></div><div class="view"><div class="viewhead">추적 / 수정<span class="legend"><span>● AI</span><span>◎ 수정</span></span></div><div class="surface"><canvas id="overlay" tabindex="0" aria-label="추적 결과 및 관절 수정"></canvas></div></div></div>
+<div class="timeline"><button id="prev" title="이전 관측 프레임" aria-label="이전 프레임"><i data-lucide="chevron-left"></i></button><button id="play" title="관측 프레임 재생" aria-label="관측 프레임 재생"><i data-lucide="play"></i></button><input id="frameRange" type="range" min="0" max="20" value="0" aria-label="관측 프레임"><button id="next" title="다음 관측 프레임" aria-label="다음 프레임"><i data-lucide="chevron-right"></i></button><output id="frameCount">1 / 21</output><label><input id="slow" type="checkbox" checked>느리게</label></div>
+<div class="display"><label><input id="showAI" type="checkbox" checked>AI 추정</label><label><input id="showLower" type="checkbox">보류된 하체 후보</label><span>3프레임 간격 관측</span></div>
+<label class="notes">프레임 메모<textarea id="notes" rows="2" maxlength="2000"></textarea></label>
+</section>
+<aside>
+<div class="athletes"><button data-athlete="A" aria-pressed="true"><span class="swatch a"></span><span id="labelA">A</span></button><button data-athlete="B" aria-pressed="false"><span class="swatch b"></span><span id="labelB">B</span></button></div>
+<div class="statusline"><span id="trackStatus"></span><button id="swap" title="이 프레임의 A/B ID가 뒤바뀜" aria-label="A B 뒤바뀜 표시"><i data-lucide="arrow-left-right"></i></button></div>
+<label>선수 연결 판정<select id="identity"><option value="unreviewed">미검토</option><option value="correct">맞는 선수</option><option value="wrong_athlete">다른 선수에 연결됨</option><option value="missing">선수 연결이 빠짐</option><option value="uncertain">판단 어려움</option></select></label>
+<label id="ownerField" hidden>이 예측의 실제 선수<select id="owner"><option value="">미지정</option><option value="A">A</option><option value="B">B</option><option value="neither">둘 다 아님</option><option value="uncertain">불확실</option></select></label>
+<button id="bothCorrect" class="quiet"><i data-lucide="check-check"></i>두 선수 연결 맞음</button>
+<div class="sectionhead"><h2>관절 수정</h2><span id="pointCount"></span></div>
+<label>선택 관절<select id="joint"><option value="nose">코</option><option value="neck">목</option><option value="right_shoulder">오른쪽 어깨</option><option value="left_shoulder">왼쪽 어깨</option><option value="right_hip">오른쪽 고관절</option><option value="right_knee">오른쪽 무릎</option><option value="right_ankle">오른쪽 발목</option><option value="left_hip">왼쪽 고관절</option><option value="left_knee">왼쪽 무릎</option><option value="left_ankle">왼쪽 발목</option></select></label>
+<div id="prediction" class="point-info"></div>
+<label>수정점 관측 상태<select id="visibility"><option value="unreviewed">미수정</option><option value="visible">보임 · 좌표 지정</option><option value="occluded">가림</option><option value="out_of_frame">화면 밖</option><option value="uncertain">불확실</option></select></label>
+<div class="coordinates"><label>X<input id="x" type="number" min="0" step="0.1"></label><label>Y<input id="y" type="number" min="0" step="0.1"></label><button id="clearPoint" title="선택 관절 수정 초기화" aria-label="선택 관절 수정 초기화"><i data-lucide="eraser"></i></button></div>
+<button id="keepPoint" class="quiet"><i data-lucide="map-pin-check"></i>선택한 AI 좌표 확인</button>
+</aside>
+</main>
+<dialog id="videoDialog"><div class="dialoghead"><strong>원본 영상</strong><button id="videoClose" title="닫기" aria-label="닫기"><i data-lucide="x"></i></button></div><video id="video" controls muted preload="metadata"></video></dialog>
+</body></html>

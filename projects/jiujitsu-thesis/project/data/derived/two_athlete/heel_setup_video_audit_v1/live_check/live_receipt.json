@@ -1,0 +1,31 @@
+{
+  "readonly": true,
+  "checks": [
+    {
+      "slot": "1",
+      "interval_count": 0,
+      "raw_video_decoded": true,
+      "no_page_errors": true
+    },
+    {
+      "slot": "2",
+      "interval_count": 0,
+      "raw_video_decoded": true,
+      "no_page_errors": true
+    }
+  ],
+  "production_heads_unchanged": {
+    "1": "cd6af979c26201f56f6b1e54bbd63408ad8f0aa643d5ce4862305f34c686ca26",
+    "2": "9574d102bb39ed6e67439cba49f54938e48f88f993447a2efa07016e7735b54e"
+  },
+  "prior_protected_unchanged": {
+    "data/annotations/identity_feedback_v1/head.json": "87da71ec527c500819a69584e5fd755a5bf5cba58c299dbda74f2eb9fc3400d5",
+    "data/annotations/landmark_review_v1/reviewer_1/head.json": "d83aa4cbf8c27eeb26bb7f28309a807294c6ea0a7407fa385b76c0a2e958a863",
+    "data/annotations/landmark_review_v1/reviewer_2/head.json": "44fa758fbf404d2859585b8a7eca3e0476831d6fba94f480e5a0c1c2d0b4b9cb",
+    "data/annotations/small_expert_review_v1/reviewer_1/head.json": "7806884e159c45bc0ff7518e153c66c8f0019723716b7f265725731053e256e8",
+    "data/annotations/small_expert_review_v1/reviewer_2/head.json": "42d570840267f48a1d29694a6059eefe0af8e6082a1a0b2074db5df8ba2dedfc",
+    "data/derived/two_athlete/models/MaskPose-s-1.1.0.pth": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100"
+  },
+  "port": 8790,
+  "clinical_warning": null
+}

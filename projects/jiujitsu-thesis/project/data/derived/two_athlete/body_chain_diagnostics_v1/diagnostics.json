@@ -1,0 +1,700 @@
+{
+  "weak_failure_categories": {
+    "easy_train_clean/hip_nodes": {
+      "emitted_near_weak_triplet": 44,
+      "no_raw_triplet_near_weak_target": 5,
+      "selected_other_triplet": 3,
+      "global_null": 8,
+      "global_ambiguous": 2
+    },
+    "easy_train_clean/chain_edges": {
+      "emitted_near_weak_triplet": 41,
+      "no_raw_triplet_near_weak_target": 5,
+      "selected_other_triplet": 2,
+      "global_null": 12,
+      "global_ambiguous": 2
+    },
+    "easy_train_clean/chain_graph": {
+      "emitted_near_weak_triplet": 40,
+      "no_raw_triplet_near_weak_target": 5,
+      "selected_other_triplet": 2,
+      "global_null": 12,
+      "global_ambiguous": 3
+    },
+    "easy_train_synthetic/hip_nodes": {
+      "emitted_near_weak_triplet": 39,
+      "weak_match_lost_by_local_hip_ranking": 1,
+      "no_raw_triplet_near_weak_target": 13,
+      "selected_other_triplet": 3,
+      "global_ambiguous": 1,
+      "global_null": 5
+    },
+    "easy_train_synthetic/chain_edges": {
+      "global_ambiguous": 2,
+      "emitted_near_weak_triplet": 35,
+      "weak_match_lost_by_local_hip_ranking": 1,
+      "no_raw_triplet_near_weak_target": 13,
+      "selected_other_triplet": 2,
+      "global_null": 9
+    },
+    "easy_train_synthetic/chain_graph": {
+      "global_ambiguous": 2,
+      "emitted_near_weak_triplet": 34,
+      "weak_match_lost_by_local_hip_ranking": 1,
+      "no_raw_triplet_near_weak_target": 13,
+      "selected_other_triplet": 2,
+      "global_null": 10
+    },
+    "hard_train_clean/hip_nodes": {
+      "emitted_near_weak_triplet": 21,
+      "global_null": 11,
+      "no_raw_triplet_near_weak_target": 7,
+      "weak_match_lost_by_local_hip_ranking": 2,
+      "global_ambiguous": 2,
+      "emitted_shank_hip_ambiguous": 1
+    },
+    "hard_train_clean/chain_edges": {
+      "emitted_near_weak_triplet": 20,
+      "global_null": 10,
+      "global_ambiguous": 4,
+      "no_raw_triplet_near_weak_target": 7,
+      "weak_match_lost_by_local_hip_ranking": 3
+    },
+    "hard_train_clean/chain_graph": {
+      "emitted_near_weak_triplet": 20,
+      "global_null": 10,
+      "global_ambiguous": 4,
+      "no_raw_triplet_near_weak_target": 7,
+      "weak_match_lost_by_local_hip_ranking": 3
+    },
+    "hard_train_synthetic/hip_nodes": {
+      "global_null": 13,
+      "emitted_near_weak_triplet": 17,
+      "global_ambiguous": 2,
+      "no_raw_triplet_near_weak_target": 11,
+      "weak_match_lost_by_local_hip_ranking": 1
+    },
+    "hard_train_synthetic/chain_edges": {
+      "global_null": 12,
+      "global_ambiguous": 4,
+      "emitted_near_weak_triplet": 16,
+      "no_raw_triplet_near_weak_target": 11,
+      "weak_match_lost_by_local_hip_ranking": 1
+    },
+    "hard_train_synthetic/chain_graph": {
+      "global_null": 12,
+      "global_ambiguous": 4,
+      "emitted_near_weak_triplet": 16,
+      "no_raw_triplet_near_weak_target": 11,
+      "weak_match_lost_by_local_hip_ranking": 1
+    },
+    "holdout_same_athletes_clean/hip_nodes": {
+      "selected_other_triplet": 1,
+      "global_null": 1,
+      "global_ambiguous": 1,
+      "emitted_near_weak_triplet": 11
+    },
+    "holdout_same_athletes_clean/chain_edges": {
+      "emitted_near_weak_triplet": 12,
+      "global_null": 1,
+      "global_ambiguous": 1
+    },
+    "holdout_same_athletes_clean/chain_graph": {
+      "emitted_near_weak_triplet": 12,
+      "global_null": 1,
+      "global_ambiguous": 1
+    },
+    "holdout_same_athletes_synthetic/hip_nodes": {
+      "no_raw_triplet_near_weak_target": 4,
+      "emitted_near_weak_triplet": 7,
+      "selected_other_triplet": 2,
+      "global_null": 1
+    },
+    "holdout_same_athletes_synthetic/chain_edges": {
+      "no_raw_triplet_near_weak_target": 4,
+      "emitted_near_weak_triplet": 6,
+      "global_null": 2,
+      "global_ambiguous": 1,
+      "selected_other_triplet": 1
+    },
+    "holdout_same_athletes_synthetic/chain_graph": {
+      "no_raw_triplet_near_weak_target": 4,
+      "emitted_near_weak_triplet": 6,
+      "global_null": 2,
+      "global_ambiguous": 1,
+      "selected_other_triplet": 1
+    }
+  },
+  "graph_vs_edges_changed_weak_slots": {
+    "easy_train_clean": 1,
+    "easy_train_synthetic": 1,
+    "hard_train_clean": 0,
+    "hard_train_synthetic": 0,
+    "holdout_same_athletes_clean": 0,
+    "holdout_same_athletes_synthetic": 0
+  },
+  "video_outputs": [
+    {
+      "index": 0,
+      "video_id": "K2-kYHZA0jg",
+      "frame": 60,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 2,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 2
+        },
+        "chain_edges": {
+          "shanks": 3,
+          "persons": [
+            0,
+            1
+          ],
+          "proposed_hips": 3
+        },
+        "chain_graph": {
+          "shanks": 3,
+          "persons": [
+            0,
+            1
+          ],
+          "proposed_hips": 3
+        },
+        "old_torso": {
+          "shanks": 2,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 1,
+      "video_id": "K2-kYHZA0jg",
+      "frame": 151,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 1,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 1
+        },
+        "chain_edges": {
+          "shanks": 1,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 1
+        },
+        "chain_graph": {
+          "shanks": 1,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 1
+        },
+        "old_torso": {
+          "shanks": 2,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 2,
+      "video_id": "K2-kYHZA0jg",
+      "frame": 242,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 3,
+      "video_id": "K2-kYHZA0jg",
+      "frame": 333,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 1,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 1
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 4,
+      "video_id": "K2-kYHZA0jg",
+      "frame": 424,
+      "eligible": false,
+      "outputs": {}
+    },
+    {
+      "index": 5,
+      "video_id": "K2-kYHZA0jg",
+      "frame": 515,
+      "eligible": false,
+      "outputs": {}
+    },
+    {
+      "index": 6,
+      "video_id": "c2JcG8fy18g",
+      "frame": 2088,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 1,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 1
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 3,
+          "persons": [
+            0,
+            1
+          ],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 7,
+      "video_id": "c2JcG8fy18g",
+      "frame": 5220,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 8,
+      "video_id": "c2JcG8fy18g",
+      "frame": 8352,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 9,
+      "video_id": "c2JcG8fy18g",
+      "frame": 11485,
+      "eligible": false,
+      "outputs": {}
+    },
+    {
+      "index": 10,
+      "video_id": "c2JcG8fy18g",
+      "frame": 14617,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 11,
+      "video_id": "c2JcG8fy18g",
+      "frame": 17749,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 12,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 1248,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 13,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 3122,
+      "eligible": false,
+      "outputs": {}
+    },
+    {
+      "index": 14,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 4995,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 2,
+          "persons": [
+            0,
+            1
+          ],
+          "proposed_hips": 2
+        },
+        "chain_edges": {
+          "shanks": 2,
+          "persons": [
+            1
+          ],
+          "proposed_hips": 2
+        },
+        "chain_graph": {
+          "shanks": 2,
+          "persons": [
+            1
+          ],
+          "proposed_hips": 2
+        },
+        "old_torso": {
+          "shanks": 1,
+          "persons": [
+            1
+          ],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 15,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 6868,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 16,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 8741,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 1,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 17,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 10614,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 18,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 11239,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 2,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 2
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 2,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 19,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 11738,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 1,
+          "persons": [
+            0
+          ],
+          "proposed_hips": 0
+        }
+      }
+    },
+    {
+      "index": 20,
+      "video_id": "aX0xVlO-MjU",
+      "frame": 12238,
+      "eligible": true,
+      "outputs": {
+        "hip_nodes": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_edges": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "chain_graph": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        },
+        "old_torso": {
+          "shanks": 0,
+          "persons": [],
+          "proposed_hips": 0
+        }
+      }
+    }
+  ],
+  "independent_accuracy": null,
+  "weak_only": true,
+  "new_training": 0,
+  "new_pose_forwards": 0,
+  "protected_files_sha256": {
+    "data/derived/two_athlete/models/MaskPose-s-1.1.0.pth": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+    "data/annotations/landmark_review_v1/reviewer_1/head.json": "d83aa4cbf8c27eeb26bb7f28309a807294c6ea0a7407fa385b76c0a2e958a863",
+    "data/annotations/landmark_review_v1/reviewer_2/head.json": "44fa758fbf404d2859585b8a7eca3e0476831d6fba94f480e5a0c1c2d0b4b9cb",
+    "data/annotations/identity_feedback_v1/head.json": "87da71ec527c500819a69584e5fd755a5bf5cba58c299dbda74f2eb9fc3400d5"
+  },
+  "input_sha256": {
+    "output\\body_chain_packet_v1\\progress.json": "225076169ded793a663f4cfbdda53bbe77611c00b1865b3182a6a43842584201",
+    "output\\body_chain_fit_v1\\progress.json": "45a8a636bc75ee736c27d9bedf5b5f482c4484009eb00f0430183e2e5a797668",
+    "output\\body_chain_compare_v1\\progress.json": "2b49d9f8e76790470e518724fd34b27e622d102b14a4745848164d15dce6c329"
+  },
+  "code_sha256": "bedf0ee08be77335c862735df331939f6b26933a0f8a9ae8864ff066cd6aa9b3"
+}

@@ -1,0 +1,289 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 100,
+    "checkpoint_every": 20,
+    "lr": 0.01,
+    "weight_decay": 0.0,
+    "patch_offsets": [
+      -1,
+      0,
+      1
+    ],
+    "margins": [
+      0.0,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "display_margin": 0.5,
+    "fit_normalization": "licensed training samples only",
+    "inputs": "48 conditional feature channels; no xy, owner ID or image ID",
+    "automatic_deployment": false,
+    "independent_accuracy": null
+  },
+  "training": {
+    "samples_sha256": "b0420c8c7b1fb7ee55a822da9f782050e48245434e82dcb112562ecc24698020",
+    "source_frames": 14,
+    "distinct_AI_locations": 91,
+    "feature_samples": 364,
+    "class_counts": [
+      104,
+      112,
+      148
+    ],
+    "augmentation": "original/mirror and both owner conditions; not independent data",
+    "new_backbone_forwards": 0,
+    "new_training_videos": 0,
+    "independent_accuracy": null
+  },
+  "weak_label_training_fit_only": {
+    "linear": {
+      "weak_label_training_confusion": [
+        [
+          84,
+          9,
+          11
+        ],
+        [
+          1,
+          94,
+          17
+        ],
+        [
+          3,
+          5,
+          140
+        ]
+      ],
+      "curves": [
+        {
+          "margin": 0.0,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 178,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 140
+        },
+        {
+          "margin": 0.5,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 160,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 144
+        },
+        {
+          "margin": 1.0,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 151,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 144
+        },
+        {
+          "margin": 2.0,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 130,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 148
+        }
+      ],
+      "independent_accuracy": null,
+      "role": "training_fit_only_not_accuracy"
+    },
+    "mlp": {
+      "weak_label_training_confusion": [
+        [
+          90,
+          8,
+          6
+        ],
+        [
+          7,
+          99,
+          6
+        ],
+        [
+          2,
+          6,
+          140
+        ]
+      ],
+      "curves": [
+        {
+          "margin": 0.0,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 189,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 140
+        },
+        {
+          "margin": 0.5,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 184,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 143
+        },
+        {
+          "margin": 1.0,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 177,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 146
+        },
+        {
+          "margin": 2.0,
+          "weak_positive_samples": 216,
+          "weak_positive_retained": 162,
+          "weak_nonjoint_samples": 148,
+          "weak_nonjoint_rejected": 147
+        }
+      ],
+      "independent_accuracy": null,
+      "role": "training_fit_only_not_accuracy"
+    }
+  },
+  "development_candidate_counts": {
+    "linear": {
+      "0.0": {
+        "raw": 302,
+        "retained": 229
+      },
+      "0.5": {
+        "raw": 302,
+        "retained": 223
+      },
+      "1.0": {
+        "raw": 302,
+        "retained": 210
+      },
+      "2.0": {
+        "raw": 302,
+        "retained": 194
+      }
+    },
+    "mlp": {
+      "0.0": {
+        "raw": 302,
+        "retained": 219
+      },
+      "0.5": {
+        "raw": 302,
+        "retained": 216
+      },
+      "1.0": {
+        "raw": 302,
+        "retained": 213
+      },
+      "2.0": {
+        "raw": 302,
+        "retained": 199
+      }
+    }
+  },
+  "development_frames": 38,
+  "development_clips": 2,
+  "new_independent_athlete_groups": 0,
+  "old_vs_new_exact_feature_cache_checks": 6,
+  "external_AI_head_diagnostics": {
+    "2": {
+      "raw_nonjoint_head": {
+        "raw_near_AI_head_patch": 1,
+        "retained_near_AI_head_patch": 1
+      },
+      "linear": {
+        "raw_near_AI_head_patch": 1,
+        "retained_near_AI_head_patch": 0
+      },
+      "mlp": {
+        "raw_near_AI_head_patch": 1,
+        "retained_near_AI_head_patch": 0
+      }
+    },
+    "11": {
+      "raw_nonjoint_head": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "linear": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "mlp": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      }
+    },
+    "20": {
+      "raw_nonjoint_head": {
+        "raw_near_AI_head_patch": 1,
+        "retained_near_AI_head_patch": 1
+      },
+      "linear": {
+        "raw_near_AI_head_patch": 1,
+        "retained_near_AI_head_patch": 0
+      },
+      "mlp": {
+        "raw_near_AI_head_patch": 1,
+        "retained_near_AI_head_patch": 0
+      }
+    },
+    "23": {
+      "raw_nonjoint_head": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "linear": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "mlp": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      }
+    },
+    "32": {
+      "raw_nonjoint_head": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "linear": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "mlp": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      }
+    },
+    "41": {
+      "raw_nonjoint_head": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "linear": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      },
+      "mlp": {
+        "raw_near_AI_head_patch": 0,
+        "retained_near_AI_head_patch": 0
+      }
+    }
+  },
+  "actual_main_optimizer_updates": {
+    "linear": 100,
+    "mlp": 100
+  },
+  "trainable_parameters": {
+    "linear": 147,
+    "mlp": 1667
+  },
+  "new_full_backbone_forwards": 0,
+  "head_cached_pair_forwards": 76,
+  "no_new_video_download": true,
+  "independent_accuracy": null,
+  "default_pipeline_changed": false,
+  "identity_verified": false,
+  "clinical_angles": null,
+  "risk_warning": null,
+  "caveat": "Retention is not precision/recall. AI training labels and development head patches are not independent GT."
+}

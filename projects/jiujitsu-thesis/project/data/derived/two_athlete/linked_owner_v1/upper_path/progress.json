@@ -1,0 +1,174 @@
+{
+  "provenance": {
+    "contract": {
+      "previous": {
+        "previous": {
+          "previous": {
+            "settings": {
+              "seed": 10031,
+              "steps": 80,
+              "checkpoint_every": 20,
+              "head_lr": 0.0001,
+              "feature_lr": 1e-05,
+              "grad_clip": 1.0,
+              "feature_scope": "stage4[-1].branches[0] convolution weights only",
+              "batch_norm": "all statistics and affine parameters frozen",
+              "external_indices": [
+                2,
+                11,
+                20,
+                23,
+                32,
+                41
+              ],
+              "independent_accuracy": null,
+              "automatic_deployment": false
+            },
+            "code": {
+              "contact_feature_v2.py": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+              "hard_contact_acquire.py": "b68b8a9a1fa1a20f87618bce49427cf5ea53e2c154c736cd0c7398a3f606438c",
+              "contact_feature_labels_v1.json": "6037e1216e7aa9f57e869abc5a4c7cc229cd7f45b019174b4795629211fbf69a",
+              "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+              "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+              "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+              "buctd_core.py": "4ea3c9303390b83f089f4d3358416a9981d5e0976b8e9a1311e0ff7e59bcef8b",
+              "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+              "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+              "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+              "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+              "two_only_refine.py": "fc688214b44dcd52b494c0defc18aa63453c456d5d305f8372149987d3c0e6f5",
+              "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19"
+            },
+            "intake_sha256": "d626436b6767f1a1435335858adf926527810bac4cc1db0660f8155e20e4348f",
+            "previous_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+            "domain_pairs_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+            "packet_sha256": "af81917a7d5e6f598daad1970d8bee909819a91117e2f7303d4ae84d645e5921",
+            "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+            "official_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+            "vendor": {
+              "lib/models/pose_hrnet.py": "7fc6760014096970f63ea29bc5d83ddede975e851711a1599e2f3c1b6f77fbdc",
+              "lib/config/default.py": "64f9c450f4dd70784c0c6f9ee56ff24513bb8a236b603e0e8a31d83efb7253d1",
+              "lib/dataset/JointsDataset.py": "25d8cb1192167094c7eca81a910ca9437088e38d1a9a22367386ecf9bc496b2c",
+              "lib/utils/transforms.py": "8905da86a267e9ddd358c72d96797c9ecfa4acf3bf449aadaeedf15e14acc645",
+              "lib/core/inference.py": "d8e21ef46916ac8e20db900ba063121846e2473a4c605123571b49ec60959519",
+              "experiments/coco/hrnet/w48_384x288_adam_lr1e-3.yaml": "75f2ce37f43289fe4056dab4d58a053ddc280a50748f43534310f81e557d940c"
+            },
+            "independent_ground_truth": false,
+            "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+            "external_role": "previously used gym development; NOT blind evaluation"
+          },
+          "cache_sha256": "14881b2684703299b5c78cec28957de7211e7ee9f7cc9efce52e8e49c0d9baa5",
+          "settings": {
+            "steps": 80,
+            "checkpoint_every": 20,
+            "negative_cap": 0.05,
+            "negative_weight": 1.0,
+            "contrast_margin": 0.1,
+            "contrast_weight": 0.1,
+            "minimum_mask_radius_heatmap_px": 1.0,
+            "independent_accuracy": null,
+            "automatic_deployment": false
+          },
+          "code": {
+            "nonjoint_experiment_v1.py": "0c080aa5156c64f6c6ddaf26bb609431d056799d74b531bab1f276a377c3be5a",
+            "nonjoint_loss_v1.py": "0313aabe15b1f42ee883d09562349bc21360aad9f7e71b67c2460eaa90382da9",
+            "nonjoint_seed_v1.json": "bec67af44dd09d4806ba0ef3b8b7d755c46480d5c6e82d869c7287ece775fac7"
+          },
+          "frozen_previous_code_sha256": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+          "prepared_source_sha256": "a632fea10ccb9f6d02f72aa4d5939f2c9d19e312cc82bf7279e1f7fd9b103b7e",
+          "independent_accuracy": null,
+          "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+          "default_pipeline_changed": false
+        },
+        "settings": {
+          "seed": 10031,
+          "steps": 100,
+          "checkpoint_every": 20,
+          "lr": 0.01,
+          "weight_decay": 0.0,
+          "patch_offsets": [
+            -1,
+            0,
+            1
+          ],
+          "margins": [
+            0.0,
+            0.5,
+            1.0,
+            2.0
+          ],
+          "display_margin": 0.5,
+          "fit_normalization": "licensed training samples only",
+          "inputs": "48 conditional feature channels; no xy, owner ID or image ID",
+          "automatic_deployment": false,
+          "independent_accuracy": null
+        },
+        "code": {
+          "candidate_validator_v1.py": "24ec64dd63f614ca24f99557b38a944c3854eade4c90dbb3384bd5985ed734fa",
+          "candidate_validator_experiment_v1.py": "3e23fd5e95f58bf93cf811b5902c6e8720dbd8cf46c7dde252a52624d6d2c652"
+        },
+        "negative_manifest_sha256": "c99a8ab4dc61b9e6cfa2453c20d5ef70fec115830e03501418187e7971fbf781",
+        "negative_head_sha256": "021ee6d24dd010462d4f437e6987e9ba22028feaa34e2e89fb3d7cff1a9ff9b5",
+        "domain_cache_sha256": "7bfc8cb1e3494e62134249e8526f9bfe760e6657d99333b19c010a842047e460",
+        "training_group": "ViCoS_BJJ:unresolved_subject_pool",
+        "external_role": "previously used development, not independent test",
+        "independent_ground_truth": false,
+        "default_pipeline_changed": false
+      },
+      "settings": {
+        "seed": 10031,
+        "steps": 100,
+        "lr": 0.01,
+        "checkpoint_every": 20,
+        "owner_margins": [
+          0.0,
+          0.5,
+          1.0,
+          2.0
+        ],
+        "display_margin": 0.5,
+        "path_samples": 9,
+        "duplicate_radius_px": 6.0,
+        "capacity_per_owner_kind": 2,
+        "confirmations": 3,
+        "max_gap_s": 0.25,
+        "motion_shoulder_scale": 0.45,
+        "minimum_shoulder_span_px": 4.0,
+        "no_future_frames": true,
+        "interpolation": false,
+        "measured_pelvis": false,
+        "identity_verified": false,
+        "automatic_deployment": false,
+        "independent_accuracy": null
+      },
+      "code": {
+        "linked_owner_v1.py": "99654518a3965fe144756f5ba0014d3127da29f6b6cbdde0b750d7aaebfb697d",
+        "linked_owner_experiment_v1.py": "c1bc22a2f92eaa81155e58c7446e999612a54bbe3436a7534464b19b832573ef"
+      },
+      "validator_manifest_sha256": "a16063c0cd7e6364f219b31b8b9036839c5bbaa9ef55885da418498a1fe1dc28",
+      "validator_model_sha256": "2f0ce72c8eb96fbbae786b59f749347a53e2f01cb62225cbf03beeb4054517fd",
+      "packages": {
+        "torch": "2.11.0+cu128",
+        "numpy": "2.4.6"
+      },
+      "publisher_AI_weak_only": true,
+      "independent_accuracy": null,
+      "default_pipeline_changed": false
+    },
+    "arm": "upper_path",
+    "samples_sha256": "c447a33dcc0e9ef663715a947fe64f6242f92f5dba5dbcc6feb0ba3ad8f8d444"
+  },
+  "status": "complete",
+  "step": 100,
+  "files": {
+    "state_020.pt": "ecb5b9b95274f3309f584fb0888e891e172d745c4d0051c083ed94a23fd1399f",
+    "state_040.pt": "5f15383be0c031a4484a17298d497ddb85bd7f52098cbd8af954ce646220c3ec",
+    "state_060.pt": "9410f38b5f63256fd3d9e8e7a5f5f735e3815d3844e09c58c887019253ecc94b",
+    "state_080.pt": "48a929e887dfc38d04a4e91180ecdb5921cae71fc2852b97788eed886f5fa7f0",
+    "state_100.pt": "fe83b60135ca09eed3ed63bfa708e0f224120265b83e9bb6348a459fe38870ca"
+  },
+  "state_file": "state_100.pt",
+  "trainable_parameters": 144,
+  "initial_fingerprint": "dcfb9da03b89e5f760b730b4a3d350534762e547c080cd563ae4964f6c2c291b",
+  "final_fingerprint": "cf88ab7dd3840534a297eea5f3d93f3e107bae8444047dcfb044607119a2e146"
+}

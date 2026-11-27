@@ -1,0 +1,101 @@
+{
+  "contract": {
+    "base": {
+      "cache_progress_sha256": "7bfc8cb1e3494e62134249e8526f9bfe760e6657d99333b19c010a842047e460",
+      "prepared_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+      "publisher_source": {
+        "packet_sha256": "2f1d93f0f7c72e63b794e2cbb51f0fa3331c1039265da5669944450a0a7494b5",
+        "review_sha256": "7bb763706639359dea850a5e74fe1d409437b8996e6c9b2ef7d8e0592304d418",
+        "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1"
+      },
+      "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+      "model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa"
+    },
+    "labels_sha256": "1295612b8fe21420d423d4af4a43e2da49908a9368bc41cde90d597436348a6a",
+    "settings": {
+      "seed": 10031,
+      "steps": 120,
+      "adapter_lr": 0.0001,
+      "checkpoint_every": 20,
+      "anchor_weight": 0.1,
+      "ownership_weight": 0.1,
+      "ownership_margin": 0.1,
+      "minimum_rival_separation_heatmap_px": 6.0,
+      "grad_clip": 1.0,
+      "input_conditions": "publisher upper 0..10 only, existing frozen cache",
+      "output": "unordered knee and ankle evidence, not COCO17 anatomical pose",
+      "independent_accuracy": null,
+      "automatic_deployment": false
+    },
+    "code": {
+      "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+      "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+      "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+      "ai_owner_inspect.py": "4072329ea91ba1ba43da302059891ab0a6c3d2ff16c53ce1e7f366fd0f8eb5b2",
+      "ai_owner_seed_v1.json": "1295612b8fe21420d423d4af4a43e2da49908a9368bc41cde90d597436348a6a"
+    },
+    "original_cache_code": {
+      "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+      "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+      "buctd_domain_model.py": "f94174418768bd95097dff367f9e99d825426743ce68a232f8e2772760df057b"
+    },
+    "label_summary": {
+      "images": 8,
+      "video_sequences": 5,
+      "visible_AI_regions": 34,
+      "owner_uncertain_excluded": 9,
+      "independent_subject_groups_verified": false,
+      "independent_ground_truth": false
+    },
+    "independent_ground_truth": false,
+    "local_noncommercial_only": true,
+    "automatic_deployment": false
+  },
+  "training_progress_sha256": {
+    "AI_regions": "1fddf521757706197bafe1789dfbae5346e2168654d00193689236de7b640314",
+    "AI_ownership": "26ff43b69738c4bd56917328e3bf56cb45740247f236ec925dd4528e0a987b2e"
+  },
+  "files": {
+    "summary.json": "3b5295a7844df5001c7d4308a14d33b7ebadbb6662f158d298d4bdc4e6c23af6",
+    "external_002.json": "79e69f9aab0449b50894eca16a9157c778465280842e7434ce707aa31edf47ca",
+    "external_003.json": "225879e9c871c7ca87858e8c757843bfa580112aec8e8842545d7fe7a82992f1",
+    "external_004.json": "eccc94e7d634b9b8d103b6ac1285d8c85767a2f1cdf5c19563e0889dfb76499e",
+    "external_005.json": "24b09122b98776330dfcea55b7be2c30d0b6ee88aa647d90d5e17e98b435057e",
+    "external_006.json": "a2d2ba2a05e84019a41bc244c90c228ef27def36387be2686dd4d4c9129a5e21",
+    "external_007.json": "085a18e9f8972e2ade69b9d8ca79089352c237c0aae3062c63b56adc5ed6d552",
+    "external_008.json": "4071f9698d06646c5be15358c0864f2f4f630755e57764dc2cf290e7dfba73b4",
+    "external_009.json": "c85051ced0aa9932eb34f3b7b09f0bdfbaabc5da4a0f06db8a61683fcb10060c",
+    "external_010.json": "1361added8057e24bd8e565fbac364b90ba8b7977cd7935431c8e7d1fa66352d",
+    "external_011.json": "efb706556c4ad08161fb79efc9fb5bf82c10e3e1a13e0d5dc9c79c186debeef3",
+    "external_012.json": "00b6e6652dc8c985d27474336622168211b8b7ebf6130eada45cae0ea0458dc6",
+    "external_013.json": "7a61a08d04f5037f7d975a444fbf8b86f339a27d3a838499f3d26bd709015db9",
+    "external_014.json": "2497d49bb30d20de9ab13b443eb760b30cdfef1848c32efba3d20513c18477d2",
+    "external_015.json": "e5c32f0e501661a513f3e6fae7fe53689c61c8d1beac9abe572abea3930afc04",
+    "external_016.json": "9b3be6fd4843cb852dfa58ba9a562067998da2c518cb828c0300840d5801f817",
+    "external_017.json": "2fdec6aaf65f76c2811dbd777e909fec08f5756b688422fb42c776d02b9cd4d9",
+    "external_018.json": "3856698a785ba22b12bf503c3629428d15827f2988fa8f85dd7b2fa8d06b04dc",
+    "external_019.json": "7fac69d3a41e507cd81ca84b1e7cc905dd55c2dc08389279d3a88365cdfe78bb",
+    "external_020.json": "9f604ccdddf9144985147112e32a07d39700a4f0d25e49714782ba75491d6d6d",
+    "external_023.json": "9ee1571620529987edad862defe1f1dec02b6a3c2c2a5f6e7fd1253cd7448bc5",
+    "external_024.json": "0d72006e895088810f633288464ec787e4e561484961d1f6d21f3ff4c31965bb",
+    "external_025.json": "f5f4699ed0da4ef4347d5f35dffc50362ec7f9e8c7887d940e6564cd3393236f",
+    "external_026.json": "7ba43d5a90b797c54c3c2b85d98099ad5ff62c0cb3cbccb021c8c6e8efc8370e",
+    "external_027.json": "e8019b69451989a347a9d2a7f61b54e5acedf1caf8ff8d23062189cdb7c01014",
+    "external_028.json": "d19262b35eee010aef5179ca2d274a8d344ce9c3b0b254bc84925a7abe4b730a",
+    "external_029.json": "ea81b8c30373727b278ab2cbd97922ca50a065b200c96b8b43a91dcc8d328fb7",
+    "external_030.json": "d4e4c57e4b3cff84dd3d8557adde6988a1f8095603807aa4e143041a45c12cee",
+    "external_031.json": "6c2efeb9de1f2fe70710af8c43c603fd45dbcd0abf1f77dc613c1a5fccfe1f20",
+    "external_032.json": "0a6f09926397dad1b98b667ea1f13fc32a0558452ab03beef3b94c38096efd68",
+    "external_033.json": "04887fb19cb4807fe652e25c261193c2ab19feebf799099bfa11b36f03f79d4b",
+    "external_034.json": "e7cd15b1edcc11069582c94712cf150a39df064616cae71415c070e2bf1f4864",
+    "external_035.json": "a8e3e87101c415489ea60234bef79452f1ef4fd1e79b2794743dff8d4c173fbb",
+    "external_036.json": "b86b96cdb26dbe3ed3e37038a69021fb2036284588fc044ad1932b8fc2468a29",
+    "external_037.json": "f1c73f611a7fb7381fbc8d04052b1f3edbd612d3816ee1a4ebc86092a31a6e08",
+    "external_038.json": "723d944b19490b9de1022b6193ad347266f82c17de78c511f803113f8cdfb38f",
+    "external_039.json": "76607486844ef99c4f955f5552bf5756e5f4090d6cb120c4c5c1306b6e03ea7b",
+    "external_040.json": "9560d86d2432722521cec38fb6f51619e491401e8b643c3e38def49ce0d161e5",
+    "external_041.json": "0317e39daf48980d2745ffb09cff5ecdb006f7a6374e5f74436b24b8e5ba1c6a",
+    "comparison_002.jpg": "6a13f5550a7395e1b8be47cbece96cb4e6727eea6283be41d47addac1b28f4e7",
+    "comparison_023.jpg": "edefd7bc79b1bb35a1d11a1867d3a02f6ea919af61cc949acdd22bcfc42ef4a6"
+  }
+}

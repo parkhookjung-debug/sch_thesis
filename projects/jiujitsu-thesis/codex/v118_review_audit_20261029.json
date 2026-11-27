@@ -1,0 +1,110 @@
+{
+  "protocol": "review_protocol_20261029.md",
+  "known_results_reproduced": true,
+  "identical_detector_boxes": true,
+  "frames": 370,
+  "instances": 1465,
+  "summaries": {
+    "standard_0.3": {
+      "base": {
+        "n": 1764,
+        "counts": {
+          "opponent_swap": 405,
+          "correct": 991,
+          "position_drift": 248,
+          "missing": 120
+        },
+        "accuracy": 0.5617913832199547,
+        "swap": 0.22959183673469388,
+        "missing": 0.06802721088435375
+      },
+      "new": {
+        "n": 1764,
+        "counts": {
+          "opponent_swap": 383,
+          "correct": 973,
+          "missing": 172,
+          "position_drift": 236
+        },
+        "accuracy": 0.5515873015873016,
+        "swap": 0.2171201814058957,
+        "missing": 0.09750566893424037
+      }
+    },
+    "no_score_gate": {
+      "base": {
+        "n": 1764,
+        "counts": {
+          "opponent_swap": 408,
+          "correct": 1016,
+          "position_drift": 287,
+          "missing": 53
+        },
+        "accuracy": 0.5759637188208617,
+        "swap": 0.23129251700680273,
+        "missing": 0.030045351473922902
+      },
+      "new": {
+        "n": 1764,
+        "counts": {
+          "opponent_swap": 399,
+          "correct": 1021,
+          "position_drift": 287,
+          "missing": 57
+        },
+        "accuracy": 0.578798185941043,
+        "swap": 0.2261904761904762,
+        "missing": 0.03231292517006803
+      }
+    }
+  },
+  "transition_standard": {
+    "opponent_swap -> opponent_swap": 337,
+    "correct -> correct": 929,
+    "opponent_swap -> missing": 23,
+    "correct -> opponent_swap": 24,
+    "position_drift -> position_drift": 192,
+    "missing -> missing": 107,
+    "correct -> missing": 15,
+    "position_drift -> missing": 27,
+    "correct -> position_drift": 23,
+    "position_drift -> opponent_swap": 18,
+    "opponent_swap -> position_drift": 16,
+    "opponent_swap -> correct": 29,
+    "position_drift -> correct": 11,
+    "missing -> opponent_swap": 4,
+    "missing -> correct": 4,
+    "missing -> position_drift": 5
+  },
+  "new_missing_with_gate_removed": {
+    "opponent_swap": 33,
+    "position_drift": 50,
+    "correct": 32,
+    "missing": 57
+  },
+  "common_output_subset": {
+    "base": {
+      "n": 1579,
+      "counts": {
+        "opponent_swap": 382,
+        "correct": 976,
+        "position_drift": 221
+      },
+      "accuracy": 0.6181127295756809,
+      "swap": 0.24192526915769474,
+      "missing": 0.0
+    },
+    "new": {
+      "n": 1579,
+      "counts": {
+        "opponent_swap": 379,
+        "correct": 969,
+        "position_drift": 231
+      },
+      "accuracy": 0.6136795440151995,
+      "swap": 0.24002533248891703,
+      "missing": 0.0
+    }
+  },
+  "note": "Exploratory diagnostics only. No new success criterion, bootstrap, model inference, or independent evaluation."
+}

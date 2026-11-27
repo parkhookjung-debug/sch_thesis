@@ -1,0 +1,92 @@
+{
+  "clips": [
+    {
+      "video": "msa-iDEgKUs",
+      "nonseed_observations": 20,
+      "arms": {
+        "full_control": {
+          "A": {
+            "candidate_observations": 1,
+            "supported_leg_chains": 2,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 0,
+            "supported_leg_chains": 0,
+            "final_decision": "lost"
+          }
+        },
+        "upper_motion": {
+          "A": {
+            "candidate_observations": 17,
+            "supported_leg_chains": 17,
+            "final_decision": "abstain"
+          },
+          "B": {
+            "candidate_observations": 18,
+            "supported_leg_chains": 7,
+            "final_decision": "unverified_candidate"
+          }
+        },
+        "upper_appearance": {
+          "A": {
+            "candidate_observations": 1,
+            "supported_leg_chains": 2,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 15,
+            "supported_leg_chains": 5,
+            "final_decision": "unverified_candidate"
+          }
+        }
+      }
+    },
+    {
+      "video": "goucySLD3Os",
+      "nonseed_observations": 20,
+      "arms": {
+        "full_control": {
+          "A": {
+            "candidate_observations": 3,
+            "supported_leg_chains": 0,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 5,
+            "supported_leg_chains": 1,
+            "final_decision": "lost"
+          }
+        },
+        "upper_motion": {
+          "A": {
+            "candidate_observations": 7,
+            "supported_leg_chains": 0,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 17,
+            "supported_leg_chains": 4,
+            "final_decision": "unverified_candidate"
+          }
+        },
+        "upper_appearance": {
+          "A": {
+            "candidate_observations": 6,
+            "supported_leg_chains": 0,
+            "final_decision": "lost"
+          },
+          "B": {
+            "candidate_observations": 4,
+            "supported_leg_chains": 1,
+            "final_decision": "lost"
+          }
+        }
+      }
+    }
+  ],
+  "accuracy": null,
+  "automatic_deployment": false,
+  "new_inferences": 0,
+  "note": "Assisted initialization; unverified candidate counts, not accuracy."
+}

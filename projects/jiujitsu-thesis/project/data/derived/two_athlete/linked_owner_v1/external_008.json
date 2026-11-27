@@ -1,0 +1,2275 @@
+{
+  "index": 8,
+  "clip": "gym_seated",
+  "frame": 1223,
+  "pts_s": 40.807433,
+  "shot": 0,
+  "provisional_upper_track_ids": [
+    1,
+    2
+  ],
+  "conditions": {
+    "anatomy_only": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.3827438354492,
+          220.0360565185547
+        ],
+        "score": 0.43851515650749207,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 15.848380088806152,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          398.0426940917969,
+          157.617919921875
+        ],
+        "score": 0.38800951838493347,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 21.606210708618164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          310.6573028564453,
+          201.31061553955078
+        ],
+        "score": 0.40437325835227966,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 2.123948335647583,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          641.4734268188477,
+          57.7489013671875
+        ],
+        "score": 0.003113801358267665,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "incomplete_feature_patch",
+        "classifier_logit_margin": null,
+        "predicted_feature_class": null,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          414.6825917561849,
+          216.81730312771265
+        ],
+        "score": 0.3838741183280945,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 16.61233139038086,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          196.5492028130425,
+          107.75060865614148
+        ],
+        "score": 0.281008780002594,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -11.345064163208008,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          282.24446275499133,
+          177.86491224500867
+        ],
+        "score": 0.2473917305469513,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "feature_class_consistent_not_verified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.019345283508301,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          414.6825917561849,
+          138.9125213623047
+        ],
+        "score": 0.11794376373291016,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "joint_kind_disagreement",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": -5.48541259765625,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null
+      }
+    ],
+    "local": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.3827438354492,
+          220.0360565185547
+        ],
+        "score": 0.43851515650749207,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 15.848380088806152,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 0,
+        "assigned_owner": 0,
+        "owner_logit_margin": 5.119611740112305,
+        "owner_logit_contrast": -5.119611740112305,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          398.0426940917969,
+          157.617919921875
+        ],
+        "score": 0.38800951838493347,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "owner_logit_margin_insufficient",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 21.606210708618164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 1,
+        "assigned_owner": null,
+        "owner_logit_margin": 0.11221860349178314,
+        "owner_logit_contrast": 0.11221860349178314,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": false
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          310.6573028564453,
+          201.31061553955078
+        ],
+        "score": 0.40437325835227966,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 2.123948335647583,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 2,
+        "assigned_owner": 0,
+        "owner_logit_margin": 4.497891902923584,
+        "owner_logit_contrast": -4.497891902923584,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          641.4734268188477,
+          57.7489013671875
+        ],
+        "score": 0.003113801358267665,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_incomplete_feature_patch",
+        "classifier_logit_margin": null,
+        "predicted_feature_class": null,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 3,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          414.6825917561849,
+          216.81730312771265
+        ],
+        "score": 0.3838741183280945,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 16.61233139038086,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 4,
+        "assigned_owner": 1,
+        "owner_logit_margin": 3.937638282775879,
+        "owner_logit_contrast": 3.937638282775879,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          196.5492028130425,
+          107.75060865614148
+        ],
+        "score": 0.281008780002594,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -11.345064163208008,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 5,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          282.24446275499133,
+          177.86491224500867
+        ],
+        "score": 0.2473917305469513,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "reassigned_owner_unverified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.019345283508301,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 6,
+        "assigned_owner": 0,
+        "owner_logit_margin": 3.2086029052734375,
+        "owner_logit_contrast": -3.2086029052734375,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          414.6825917561849,
+          138.9125213623047
+        ],
+        "score": 0.11794376373291016,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_joint_kind_disagreement",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": -5.48541259765625,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 7,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      }
+    ],
+    "local_causal": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.3827438354492,
+          220.0360565185547
+        ],
+        "score": 0.43851515650749207,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "causally_confirmed_unverified_owner",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 15.848380088806152,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 0,
+        "assigned_owner": 0,
+        "owner_logit_margin": 5.119611740112305,
+        "owner_logit_contrast": -5.119611740112305,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 5,
+        "past_support_pts": 40.707333
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          398.0426940917969,
+          157.617919921875
+        ],
+        "score": 0.38800951838493347,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "owner_logit_margin_insufficient",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 21.606210708618164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 1,
+        "assigned_owner": null,
+        "owner_logit_margin": 0.11221860349178314,
+        "owner_logit_contrast": 0.11221860349178314,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          310.6573028564453,
+          201.31061553955078
+        ],
+        "score": 0.40437325835227966,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 2.123948335647583,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 2,
+        "assigned_owner": null,
+        "owner_logit_margin": 4.497891902923584,
+        "owner_logit_contrast": -4.497891902923584,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 1,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          641.4734268188477,
+          57.7489013671875
+        ],
+        "score": 0.003113801358267665,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_incomplete_feature_patch",
+        "classifier_logit_margin": null,
+        "predicted_feature_class": null,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 3,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          414.6825917561849,
+          216.81730312771265
+        ],
+        "score": 0.3838741183280945,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 16.61233139038086,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 4,
+        "assigned_owner": null,
+        "owner_logit_margin": 3.937638282775879,
+        "owner_logit_contrast": 3.937638282775879,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true,
+        "confirmation_streak": 2,
+        "past_support_pts": 40.707333
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          196.5492028130425,
+          107.75060865614148
+        ],
+        "score": 0.281008780002594,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -11.345064163208008,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 5,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          282.24446275499133,
+          177.86491224500867
+        ],
+        "score": 0.2473917305469513,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.019345283508301,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 6,
+        "assigned_owner": null,
+        "owner_logit_margin": 3.2086029052734375,
+        "owner_logit_contrast": -3.2086029052734375,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": null,
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 1,
+        "past_support_pts": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          414.6825917561849,
+          138.9125213623047
+        ],
+        "score": 0.11794376373291016,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_joint_kind_disagreement",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": -5.48541259765625,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 7,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      }
+    ],
+    "upper_path": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.3827438354492,
+          220.0360565185547
+        ],
+        "score": 0.43851515650749207,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 15.848380088806152,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 0,
+        "assigned_owner": 0,
+        "owner_logit_margin": 4.934360027313232,
+        "owner_logit_contrast": -4.934360027313232,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          398.0426940917969,
+          157.617919921875
+        ],
+        "score": 0.38800951838493347,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "reassigned_owner_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 21.606210708618164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 1,
+        "assigned_owner": 1,
+        "owner_logit_margin": 2.5156426429748535,
+        "owner_logit_contrast": 2.5156426429748535,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          310.6573028564453,
+          201.31061553955078
+        ],
+        "score": 0.40437325835227966,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 2.123948335647583,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 2,
+        "assigned_owner": 0,
+        "owner_logit_margin": 3.8046326637268066,
+        "owner_logit_contrast": -3.8046326637268066,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          641.4734268188477,
+          57.7489013671875
+        ],
+        "score": 0.003113801358267665,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_incomplete_feature_patch",
+        "classifier_logit_margin": null,
+        "predicted_feature_class": null,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 3,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          414.6825917561849,
+          216.81730312771265
+        ],
+        "score": 0.3838741183280945,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 16.61233139038086,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 4,
+        "assigned_owner": 1,
+        "owner_logit_margin": 8.108797073364258,
+        "owner_logit_contrast": 8.108797073364258,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          196.5492028130425,
+          107.75060865614148
+        ],
+        "score": 0.281008780002594,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -11.345064163208008,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 5,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          282.24446275499133,
+          177.86491224500867
+        ],
+        "score": 0.2473917305469513,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "reassigned_owner_unverified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.019345283508301,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 6,
+        "assigned_owner": 0,
+        "owner_logit_margin": 1.5563498735427856,
+        "owner_logit_contrast": -1.5563498735427856,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          414.6825917561849,
+          138.9125213623047
+        ],
+        "score": 0.11794376373291016,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_joint_kind_disagreement",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": -5.48541259765625,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 7,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      }
+    ],
+    "upper_path_causal": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.3827438354492,
+          220.0360565185547
+        ],
+        "score": 0.43851515650749207,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "causally_confirmed_unverified_owner",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 15.848380088806152,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 0,
+        "assigned_owner": 0,
+        "owner_logit_margin": 4.934360027313232,
+        "owner_logit_contrast": -4.934360027313232,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 5,
+        "past_support_pts": 40.707333
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          398.0426940917969,
+          157.617919921875
+        ],
+        "score": 0.38800951838493347,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 21.606210708618164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 1,
+        "assigned_owner": null,
+        "owner_logit_margin": 2.5156426429748535,
+        "owner_logit_contrast": 2.5156426429748535,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true,
+        "confirmation_streak": 1,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          310.6573028564453,
+          201.31061553955078
+        ],
+        "score": 0.40437325835227966,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 2.123948335647583,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 2,
+        "assigned_owner": null,
+        "owner_logit_margin": 3.8046326637268066,
+        "owner_logit_contrast": -3.8046326637268066,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 1,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          641.4734268188477,
+          57.7489013671875
+        ],
+        "score": 0.003113801358267665,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_incomplete_feature_patch",
+        "classifier_logit_margin": null,
+        "predicted_feature_class": null,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 3,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          414.6825917561849,
+          216.81730312771265
+        ],
+        "score": 0.3838741183280945,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 16.61233139038086,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 4,
+        "assigned_owner": null,
+        "owner_logit_margin": 8.108797073364258,
+        "owner_logit_contrast": 8.108797073364258,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true,
+        "confirmation_streak": 2,
+        "past_support_pts": 40.707333
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          196.5492028130425,
+          107.75060865614148
+        ],
+        "score": 0.281008780002594,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -11.345064163208008,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 5,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          282.24446275499133,
+          177.86491224500867
+        ],
+        "score": 0.2473917305469513,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.019345283508301,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 6,
+        "assigned_owner": null,
+        "owner_logit_margin": 1.5563498735427856,
+        "owner_logit_contrast": -1.5563498735427856,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": null,
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 1,
+        "past_support_pts": null
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          414.6825917561849,
+          138.9125213623047
+        ],
+        "score": 0.11794376373291016,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_joint_kind_disagreement",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": -5.48541259765625,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 7,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      }
+    ],
+    "pelvis_path": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.3827438354492,
+          220.0360565185547
+        ],
+        "score": 0.43851515650749207,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 15.848380088806152,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 0,
+        "assigned_owner": 0,
+        "owner_logit_margin": 6.277772903442383,
+        "owner_logit_contrast": -6.277772903442383,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          398.0426940917969,
+          157.617919921875
+        ],
+        "score": 0.38800951838493347,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 21.606210708618164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 1,
+        "assigned_owner": 0,
+        "owner_logit_margin": 0.9189186692237854,
+        "owner_logit_contrast": -0.9189186692237854,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          310.6573028564453,
+          201.31061553955078
+        ],
+        "score": 0.40437325835227966,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 2.123948335647583,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 2,
+        "assigned_owner": 0,
+        "owner_logit_margin": 7.042881488800049,
+        "owner_logit_contrast": -7.042881488800049,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          641.4734268188477,
+          57.7489013671875
+        ],
+        "score": 0.003113801358267665,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_incomplete_feature_patch",
+        "classifier_logit_margin": null,
+        "predicted_feature_class": null,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 3,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          414.6825917561849,
+          216.81730312771265
+        ],
+        "score": 0.3838741183280945,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "source_owner_contrast_consistent_unverified",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 16.61233139038086,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 4,
+        "assigned_owner": 1,
+        "owner_logit_margin": 7.0838541984558105,
+        "owner_logit_contrast": 7.0838541984558105,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          196.5492028130425,
+          107.75060865614148
+        ],
+        "score": 0.281008780002594,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -11.345064163208008,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 5,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          282.24446275499133,
+          177.86491224500867
+        ],
+        "score": 0.2473917305469513,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "reassigned_owner_unverified",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.019345283508301,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 6,
+        "assigned_owner": 0,
+        "owner_logit_margin": 5.465662956237793,
+        "owner_logit_contrast": -5.465662956237793,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          414.6825917561849,
+          138.9125213623047
+        ],
+        "score": 0.11794376373291016,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_joint_kind_disagreement",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": -5.48541259765625,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 7,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false
+      }
+    ],
+    "pelvis_path_causal": [
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          329.3827438354492,
+          220.0360565185547
+        ],
+        "score": 0.43851515650749207,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "causally_confirmed_unverified_owner",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 15.848380088806152,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 0,
+        "assigned_owner": 0,
+        "owner_logit_margin": 6.277772903442383,
+        "owner_logit_contrast": -6.277772903442383,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 5,
+        "past_support_pts": 40.707333
+      },
+      {
+        "owner": 0,
+        "kind": "knee",
+        "xy": [
+          398.0426940917969,
+          157.617919921875
+        ],
+        "score": 0.38800951838493347,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 21.606210708618164,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 1,
+        "assigned_owner": null,
+        "owner_logit_margin": 0.9189186692237854,
+        "owner_logit_contrast": -0.9189186692237854,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 1,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          310.6573028564453,
+          201.31061553955078
+        ],
+        "score": 0.40437325835227966,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 2.123948335647583,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 2,
+        "assigned_owner": null,
+        "owner_logit_margin": 7.042881488800049,
+        "owner_logit_contrast": -7.042881488800049,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 1,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          641.4734268188477,
+          57.7489013671875
+        ],
+        "score": 0.003113801358267665,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_incomplete_feature_patch",
+        "classifier_logit_margin": null,
+        "predicted_feature_class": null,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 0,
+        "source_candidate_index": 3,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          414.6825917561849,
+          216.81730312771265
+        ],
+        "score": 0.3838741183280945,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "causal_bootstrap_or_unmatched",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": 16.61233139038086,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 4,
+        "assigned_owner": null,
+        "owner_logit_margin": 7.0838541984558105,
+        "owner_logit_contrast": 7.0838541984558105,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 1,
+        "ownership_retained": true,
+        "confirmation_streak": 2,
+        "past_support_pts": 40.707333
+      },
+      {
+        "owner": 1,
+        "kind": "knee",
+        "xy": [
+          196.5492028130425,
+          107.75060865614148
+        ],
+        "score": 0.281008780002594,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_nonjoint_feature",
+        "predicted_feature_class": "nonjoint",
+        "classifier_logit_margin": -11.345064163208008,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 5,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      },
+      {
+        "owner": 0,
+        "kind": "ankle",
+        "xy": [
+          282.24446275499133,
+          177.86491224500867
+        ],
+        "score": 0.2473917305469513,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": true,
+        "reason": "causally_confirmed_unverified_owner",
+        "predicted_feature_class": "ankle",
+        "classifier_logit_margin": 3.019345283508301,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 6,
+        "assigned_owner": 0,
+        "owner_logit_margin": 5.465662956237793,
+        "owner_logit_contrast": -5.465662956237793,
+        "owner_score_is_probability": false,
+        "body_anchors": [
+          {
+            "owner_condition": 0,
+            "upper_xy": [
+              487.8951110839844,
+              109.97834014892578
+            ],
+            "predicted_pelvis_xy": [
+              416.7681350708008,
+              226.27787017822266
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          },
+          {
+            "owner_condition": 1,
+            "upper_xy": [
+              138.8203353881836,
+              186.46280670166016
+            ],
+            "predicted_pelvis_xy": [
+              290.0349409315321,
+              263.56017218695746
+            ],
+            "pelvis_observed": false,
+            "anatomical_side": "unknown"
+          }
+        ],
+        "body_route_is_anatomy_observation": false,
+        "proposed_owner": 0,
+        "ownership_retained": true,
+        "confirmation_streak": 7,
+        "past_support_pts": 40.707333
+      },
+      {
+        "owner": 1,
+        "kind": "ankle",
+        "xy": [
+          414.6825917561849,
+          138.9125213623047
+        ],
+        "score": 0.11794376373291016,
+        "side": "unknown",
+        "score_is_probability": false,
+        "identity_verified": false,
+        "measurement_eligible": false,
+        "candidate_retained": false,
+        "reason": "prior_anatomy_joint_kind_disagreement",
+        "predicted_feature_class": "knee",
+        "classifier_logit_margin": -5.48541259765625,
+        "classifier_score_is_probability": false,
+        "clinical_angles": null,
+        "risk_warning": null,
+        "source_owner": 1,
+        "source_candidate_index": 7,
+        "assigned_owner": null,
+        "owner_logit_margin": null,
+        "owner_logit_contrast": null,
+        "owner_score_is_probability": false,
+        "body_anchors": null,
+        "body_route_is_anatomy_observation": false,
+        "confirmation_streak": 0,
+        "past_support_pts": null
+      }
+    ]
+  },
+  "role": "previously_used_development_not_independent_test",
+  "independent_accuracy": null,
+  "identity_verified": false,
+  "measurement_eligible": false,
+  "clinical_angles": null,
+  "risk_warning": null
+}

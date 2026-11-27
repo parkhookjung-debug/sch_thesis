@@ -1,0 +1,50 @@
+{
+  "frames": 3,
+  "developer_boxes": 6,
+  "keypoints_per_box": 133,
+  "verified_identities": 0,
+  "joint_measurements": 0,
+  "accuracy": null,
+  "warning": "Top-down returns one pose per box, not proof of two separate athletes. New model versus previous YOLO, not a detector-only ablation.",
+  "samples": [
+    {
+      "frame": 30,
+      "shown": [
+        12,
+        12
+      ],
+      "proximity": {
+        "comparable_landmarks": 12,
+        "median_same_label_distance_px": 314.96270557082164,
+        "same_label_pairs_within_20px": 0,
+        "warning": "Proximity can reflect contact or duplicated ownership; not accuracy or an ID decision"
+      }
+    },
+    {
+      "frame": 120,
+      "shown": [
+        11,
+        2
+      ],
+      "proximity": {
+        "comparable_landmarks": 12,
+        "median_same_label_distance_px": 70.15139955396099,
+        "same_label_pairs_within_20px": 1,
+        "warning": "Proximity can reflect contact or duplicated ownership; not accuracy or an ID decision"
+      }
+    },
+    {
+      "frame": 180,
+      "shown": [
+        9,
+        12
+      ],
+      "proximity": {
+        "comparable_landmarks": 12,
+        "median_same_label_distance_px": 178.29765052811308,
+        "same_label_pairs_within_20px": 0,
+        "warning": "Proximity can reflect contact or duplicated ownership; not accuracy or an ID decision"
+      }
+    }
+  ]
+}

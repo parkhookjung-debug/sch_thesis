@@ -1,0 +1,67 @@
+{
+  "template_only": true,
+  "note": "Field templates, not actual observations. Replace nulls with reviewed values before adding records to pilot.json. Do not import this file as data.",
+  "clip": {
+    "clip_id": null,
+    "source_id": null,
+    "shot_id": null,
+    "start_s": null,
+    "end_s": null,
+    "athlete_ids": [],
+    "athlete_identity_map": {},
+    "selection": "candidate",
+    "selection_reason": "",
+    "single_camera_verified": false,
+    "left_censored": null,
+    "right_censored": null
+  },
+  "attempt": {
+    "attempt_id": null,
+    "clip_id": null,
+    "start_s": null,
+    "end_s": null,
+    "attacker_id": null,
+    "defender_id": null,
+    "target_side": "unknown",
+    "subtype": "uncertain"
+  },
+  "annotator": {
+    "annotator_id": null,
+    "kind": "independent",
+    "expertise": "",
+    "confirmed": false
+  },
+  "interval": {
+    "interval_id": null,
+    "attempt_id": null,
+    "annotator_id": null,
+    "start_s": null,
+    "end_s": null,
+    "phase": null,
+    "concern": null,
+    "assessability": null,
+    "evidence": [],
+    "rationale": ""
+  },
+  "keypoint": {
+    "keypoint_id": null,
+    "clip_id": null,
+    "annotator_id": null,
+    "athlete_id": null,
+    "frame_index": null,
+    "timestamp_s": null,
+    "side": null,
+    "landmark": null,
+    "visibility": null,
+    "localizable": null,
+    "x": null,
+    "y": null
+  },
+  "event": {
+    "event_id": null,
+    "attempt_id": null,
+    "annotator_id": null,
+    "timestamp_s": null,
+    "event": null
+  }
+}

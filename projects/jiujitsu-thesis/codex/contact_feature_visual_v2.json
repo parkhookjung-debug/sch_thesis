@@ -1,0 +1,16 @@
+{
+  "reviewer": "AI_visual_development_observation_not_independent_GT",
+  "all_six_comparisons_viewed": true,
+  "reviewed_indices": [2, 11, 20, 23, 32, 41],
+  "all_six_new_raw_and_upper_previews_viewed": true,
+  "new_AI_region_montage_viewed": true,
+  "independent_accuracy": null,
+  "annotation_coordinates_changed_after_training": false,
+  "observations": [
+    {"indices":[2,11,20],"note":"Head/face knee candidates persist; wrist/upper-body ankle distractors persist in some comparisons; feature-branch output is visually very close to head-only."},
+    {"indices":[23,32,41],"note":"Inverted contact comparisons retain overlapping ownership and non-joint candidates; some off-body or head-region candidates persist. No confident recognition improvement established."}
+  ],
+  "default_pipeline_changed": false,
+  "reason_not_promoted": "Weak training ownership loss worsens against frozen baseline and development false candidates remain. No independent target labels available.",
+  "risk_warning": null
+}

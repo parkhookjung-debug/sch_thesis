@@ -1,0 +1,56 @@
+{
+  "provenance": {
+    "review_sha256": "146e9f6d13d0543de9e16fb6e609ad7a2b13062f7ed7c6c71bc7a66cf0bf2b26",
+    "source_manifest_sha256": "032358a46fa7208c81ea1cc4789c63e161c74018366b3b00e184b7350ca9f8ef",
+    "code_hashes": {
+      "weak_loader_probe.py": "611eae200615fc33ffb1b2ea8b897855dc3b225247c5b550d414329a9966fb46",
+      "publisher_weak_data.py": "8d847f666cc152aa4acf85a99c748ae5602138533ea6065c5812fea98963ff68",
+      "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+      "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    },
+    "model_sha256": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+    "vendor_commit": "49a070a6f8396147323b1c4959474077dbe2ce8e",
+    "sample_ids": [
+      "0305648:pose1",
+      "0305648:pose2",
+      "0400453:pose1",
+      "0400453:pose2",
+      "0502802:pose1",
+      "0502802:pose2",
+      "0005785:pose1",
+      "0005785:pose2",
+      "0108132:pose1",
+      "0108132:pose2"
+    ],
+    "packages": {
+      "torch": "2.1.2+cpu",
+      "numpy": "1.26.4",
+      "mmcv": "2.1.0",
+      "mmengine": "0.10.7"
+    },
+    "mmpose_source": "vendored_under_verified_commit_not_installed_distribution",
+    "purpose": "codec_loss_wiring_only_no_prediction_no_optimizer",
+    "conditions": [
+      "original",
+      "horizontal_flip"
+    ]
+  },
+  "completed": {
+    "0305648:pose1": "bcfb749950c491c2bbd7f6da46bc160177ea432e74c1fcc383c77f289cfb6cc9",
+    "0305648:pose2": "14b9b837486555af780be8605dc06fbc24e2f9aa0458237195a8c1114e6aca99",
+    "0400453:pose1": "b0e33bdacaec1ec1dc4193cbd9400fa58bf1573056a2708fb0e23cc3bcff61ca",
+    "0400453:pose2": "9fbfcefbceda73eee2e11c0037c41085203e1d0f1c82c8acde060953d37d044a",
+    "0502802:pose1": "927ba45af05bfe2ec1c8462b92ec8af6a848a1a2a232960eb8854b96a5d17f90",
+    "0502802:pose2": "cae37a7c90ac974886172505ddab0761d3034dcf0ecee633a6d929b578dbe78a",
+    "0005785:pose1": "1b461687f1c09221fbb205499592d2480446c87dc0bff56d4655715e65f5c9b9",
+    "0005785:pose2": "555b804ac63355a46d5f622442ea153445cbc9ba6c00aa314d453999b7a1d770",
+    "0108132:pose1": "11f2b1f06f7bb46f286a14ee42016115eada48f796196e9ac15dcd1656b14175",
+    "0108132:pose2": "5924b3fc80f421e1cd1f537504000b6bfead908c96bc1b807ee757035deebbfc"
+  },
+  "status": "complete",
+  "artifacts": {
+    "review_snapshot.json": "96a68a85f3626b17b3ab52c472e4abbaaa98959bc1a3d8f121e00fffba75c266",
+    "summary.json": "65dfa2b9d9799bb40e2fde0c2604f1bb31af6f5db48f08c3c4be69c67c55e555"
+  }
+}

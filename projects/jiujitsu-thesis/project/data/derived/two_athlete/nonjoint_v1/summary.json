@@ -1,0 +1,69 @@
+{
+  "settings": {
+    "steps": 80,
+    "checkpoint_every": 20,
+    "negative_cap": 0.05,
+    "negative_weight": 1.0,
+    "contrast_margin": 0.1,
+    "contrast_weight": 0.1,
+    "minimum_mask_radius_heatmap_px": 1.0,
+    "independent_accuracy": null,
+    "automatic_deployment": false
+  },
+  "training_frames": 14,
+  "training_fit_only": {
+    "frozen_grouped": {
+      "partial_region_mse": 0.06827639588820082,
+      "weak_ownership_margin": 0.024698660426240946,
+      "negative_excess_mse": 0.00010739028983992276,
+      "local_nonjoint_mean_score": 0.008218203393620829,
+      "positive_vs_nonjoint_margin": 0.011845711930488636
+    },
+    "control": {
+      "partial_region_mse": 0.06663703665669475,
+      "weak_ownership_margin": 0.02518008978638266,
+      "negative_excess_mse": 9.228609833249786e-05,
+      "local_nonjoint_mean_score": 0.0033733240772042855,
+      "positive_vs_nonjoint_margin": 0.011921336308919958
+    },
+    "release_only": {
+      "partial_region_mse": 0.06663703239922013,
+      "weak_ownership_margin": 0.02518010467091309,
+      "negative_excess_mse": 9.228328410009519e-05,
+      "local_nonjoint_mean_score": 0.0033569937274608363,
+      "positive_vs_nonjoint_margin": 0.011920399402567585
+    },
+    "nonjoint": {
+      "partial_region_mse": 0.06668804812112025,
+      "weak_ownership_margin": 0.025130706138692664,
+      "negative_excess_mse": 8.818107867877448e-05,
+      "local_nonjoint_mean_score": -0.0011401250272423827,
+      "positive_vs_nonjoint_margin": 0.011539238758684536
+    }
+  },
+  "raw_AI_nonjoint_regions": 38,
+  "augmented_accepted_nonjoint_regions": 74,
+  "augmented_overlap_rejected": 2,
+  "new_backbone_forwards": 0,
+  "actual_optimizer_updates": {
+    "control": 80,
+    "release_only": 80,
+    "nonjoint": 80
+  },
+  "external_AI_patch_mean_score": {
+    "frozen_grouped": 0.04341272850676129,
+    "control": 0.03783947224049674,
+    "release_only": 0.03783246354760195,
+    "nonjoint": 0.03259946557227522
+  },
+  "external_development_pairs": 6,
+  "external_AI_diagnostics_not_ground_truth": true,
+  "external_region_owner_map_projections": 24,
+  "external_in_crop_projections": 19,
+  "outside_crop_projections_skipped_not_clamped": true,
+  "independent_accuracy": null,
+  "default_pipeline_changed": false,
+  "clinical_angles": null,
+  "risk_warning": null,
+  "note": "Uncalibrated local head-map scores, not recognition accuracy; diagnostic regions never optimize"
+}

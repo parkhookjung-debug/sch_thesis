@@ -1,0 +1,1207 @@
+{
+ "stats": {
+  "B0": {
+   "n": 1223,
+   "accuracy": 0.6353229762878169,
+   "swap": 0.1856091578086672,
+   "drift": 0.1553556827473426,
+   "missing": 0.023712183156173343,
+   "n_swap": 227,
+   "L2_swap": 0.22435897435897437
+  },
+  "P1_T1": {
+   "n": 1223,
+   "accuracy": 0.6361406377759607,
+   "swap": 0.15290269828291086,
+   "drift": 0.12919051512673754,
+   "missing": 0.08176614881439084,
+   "n_swap": 187,
+   "L2_swap": 0.1794871794871795
+  },
+  "P1_T1c": {
+   "n": 1223,
+   "accuracy": 0.678659035159444,
+   "swap": 0.09893704006541292,
+   "drift": 0.12837285363859363,
+   "missing": 0.09403107113654947,
+   "n_swap": 121,
+   "L2_swap": 0.11538461538461539
+  }
+ },
+ "vs_T1": {
+  "acc_diff": 0.042518397383483286,
+  "acc_ci": [
+   -0.003424657534246589,
+   0.0986964618249534
+  ],
+  "swap_diff": -0.05396565821749795,
+  "swap_ci": [
+   -0.10161870503597122,
+   -0.01357466063348417
+  ]
+ },
+ "vs_B0": {
+  "acc_diff": 0.04333605887162717,
+  "acc_ci": [
+   -0.03313049357674103,
+   0.11582670203359857
+  ],
+  "swap_diff": -0.0866721177432543,
+  "swap_ci": [
+   -0.1517241379310345,
+   -0.024801587301587297
+  ]
+ },
+ "T1_vs_B0": {
+  "acc_diff": 0.0008176614881438837,
+  "acc_ci": [
+   -0.08970358814352575,
+   0.08625106746370614
+  ],
+  "swap_diff": -0.03270645952575635,
+  "swap_ci": [
+   -0.10549258936355713,
+   0.054545454545454564
+  ]
+ },
+ "preservation": {
+  "T1c_vs_B0": {
+   "rate": 0.7824967824967825,
+   "b_correct": 777,
+   "table": {
+    "correct->correct": 608,
+    "correct->missing": 46,
+    "correct->opponent_swap": 56,
+    "correct->position_drift": 67,
+    "missing->correct": 14,
+    "missing->missing": 3,
+    "missing->opponent_swap": 5,
+    "missing->position_drift": 7,
+    "opponent_swap->correct": 139,
+    "opponent_swap->missing": 20,
+    "opponent_swap->opponent_swap": 42,
+    "opponent_swap->position_drift": 26,
+    "position_drift->correct": 69,
+    "position_drift->missing": 46,
+    "position_drift->opponent_swap": 18,
+    "position_drift->position_drift": 57
+   }
+  },
+  "T1c_vs_T1": {
+   "rate": 0.9421593830334191,
+   "b_correct": 778,
+   "table": {
+    "correct->correct": 733,
+    "correct->missing": 8,
+    "correct->opponent_swap": 21,
+    "correct->position_drift": 16,
+    "missing->correct": 12,
+    "missing->missing": 74,
+    "missing->opponent_swap": 7,
+    "missing->position_drift": 7,
+    "opponent_swap->correct": 64,
+    "opponent_swap->missing": 23,
+    "opponent_swap->opponent_swap": 89,
+    "opponent_swap->position_drift": 11,
+    "position_drift->correct": 21,
+    "position_drift->missing": 10,
+    "position_drift->opponent_swap": 4,
+    "position_drift->position_drift": 123
+   }
+  },
+  "T1_vs_B0": {
+   "rate": 0.7361647361647362,
+   "b_correct": 777,
+   "table": {
+    "correct->correct": 572,
+    "correct->missing": 38,
+    "correct->opponent_swap": 102,
+    "correct->position_drift": 65,
+    "missing->correct": 15,
+    "missing->opponent_swap": 5,
+    "missing->position_drift": 9,
+    "opponent_swap->correct": 133,
+    "opponent_swap->missing": 19,
+    "opponent_swap->opponent_swap": 49,
+    "opponent_swap->position_drift": 26,
+    "position_drift->correct": 58,
+    "position_drift->missing": 43,
+    "position_drift->opponent_swap": 31,
+    "position_drift->position_drift": 58
+   }
+  }
+ },
+ "criterion": {
+  "swap_ci_below_0": true,
+  "noninferior_0_02": true
+ },
+ "pass": true,
+ "start_quality": {
+  "T1": {
+   "자기 일부 누락": 4,
+   "두 사람 혼합": 16,
+   "미확정": 5,
+   "양호": 6,
+   "상대 선택": 4
+  },
+  "T1c": {
+   "양호": 17,
+   "두 사람 혼합": 10,
+   "자기 일부 누락": 2,
+   "미확정": 6
+  }
+ },
+ "start_quality_rows": [
+  {
+   "group": "G01",
+   "T": "T1",
+   "A": "자기 일부 누락",
+   "B": "양호",
+   "quality": "자기 일부 누락"
+  },
+  {
+   "group": "G01",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G03",
+   "T": "T1",
+   "A": "양호",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G03",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G04",
+   "T": "T1",
+   "A": "자기 일부 누락",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G04",
+   "T": "T1c",
+   "A": "두 사람 혼합",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G05",
+   "T": "T1",
+   "A": "자기 일부 누락",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G05",
+   "T": "T1c",
+   "A": "자기 일부 누락",
+   "B": "양호",
+   "quality": "자기 일부 누락"
+  },
+  {
+   "group": "G08",
+   "T": "T1",
+   "A": "양호",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G08",
+   "T": "T1c",
+   "A": "양호",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G09",
+   "T": "T1",
+   "A": "양호",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G09",
+   "T": "T1c",
+   "A": "양호",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G10",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G10",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G11",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "양호",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G11",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G13",
+   "T": "T1",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G13",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G15",
+   "T": "T1",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G15",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G17",
+   "T": "T1",
+   "A": "양호",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G17",
+   "T": "T1c",
+   "A": "양호",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G19",
+   "T": "T1",
+   "A": "상대 선택",
+   "B": "양호",
+   "quality": "상대 선택"
+  },
+  {
+   "group": "G19",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G20",
+   "T": "T1",
+   "A": "상대 선택",
+   "B": "자기 일부 누락",
+   "quality": "상대 선택"
+  },
+  {
+   "group": "G20",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G21",
+   "T": "T1",
+   "A": "양호",
+   "B": "자기 일부 누락",
+   "quality": "자기 일부 누락"
+  },
+  {
+   "group": "G21",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G24",
+   "T": "T1",
+   "A": "양호",
+   "B": "상대 선택",
+   "quality": "상대 선택"
+  },
+  {
+   "group": "G24",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G26",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "자기 일부 누락",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G26",
+   "T": "T1c",
+   "A": "두 사람 혼합",
+   "B": "양호",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G27",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "자기 일부 누락",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G27",
+   "T": "T1c",
+   "A": "두 사람 혼합",
+   "B": "양호",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G30",
+   "T": "T1",
+   "A": "자기 일부 누락",
+   "B": "양호",
+   "quality": "자기 일부 누락"
+  },
+  {
+   "group": "G30",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G32",
+   "T": "T1",
+   "A": "미확정",
+   "B": "양호",
+   "quality": "미확정"
+  },
+  {
+   "group": "G32",
+   "T": "T1c",
+   "A": "미확정",
+   "B": "양호",
+   "quality": "미확정"
+  },
+  {
+   "group": "G33",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "자기 일부 누락",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G33",
+   "T": "T1c",
+   "A": "두 사람 혼합",
+   "B": "양호",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G36",
+   "T": "T1",
+   "A": "양호",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G36",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G37",
+   "T": "T1",
+   "A": "상대 선택",
+   "B": "양호",
+   "quality": "상대 선택"
+  },
+  {
+   "group": "G37",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G44",
+   "T": "T1",
+   "A": "미확정",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G44",
+   "T": "T1c",
+   "A": "미확정",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G45",
+   "T": "T1",
+   "A": "미확정",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G45",
+   "T": "T1c",
+   "A": "미확정",
+   "B": "양호",
+   "quality": "미확정"
+  },
+  {
+   "group": "G55",
+   "T": "T1",
+   "A": "미확정",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G55",
+   "T": "T1c",
+   "A": "미확정",
+   "B": "미확정",
+   "quality": "미확정"
+  },
+  {
+   "group": "G71",
+   "T": "T1",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G71",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G72",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G72",
+   "T": "T1c",
+   "A": "양호",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G73",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G73",
+   "T": "T1c",
+   "A": "두 사람 혼합",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G74",
+   "T": "T1",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G74",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G75",
+   "T": "T1",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G75",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G76",
+   "T": "T1",
+   "A": "자기 일부 누락",
+   "B": "자기 일부 누락",
+   "quality": "자기 일부 누락"
+  },
+  {
+   "group": "G76",
+   "T": "T1c",
+   "A": "양호",
+   "B": "자기 일부 누락",
+   "quality": "자기 일부 누락"
+  },
+  {
+   "group": "G77",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "미확정",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G77",
+   "T": "T1c",
+   "A": "두 사람 혼합",
+   "B": "미확정",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G78",
+   "T": "T1",
+   "A": "두 사람 혼합",
+   "B": "양호",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G78",
+   "T": "T1c",
+   "A": "두 사람 혼합",
+   "B": "양호",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G79",
+   "T": "T1",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G79",
+   "T": "T1c",
+   "A": "양호",
+   "B": "양호",
+   "quality": "양호"
+  },
+  {
+   "group": "G80",
+   "T": "T1",
+   "A": "미확정",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  },
+  {
+   "group": "G80",
+   "T": "T1c",
+   "A": "미확정",
+   "B": "두 사람 혼합",
+   "quality": "두 사람 혼합"
+  }
+ ],
+ "first_error_T1c": [
+  {
+   "group": "G01",
+   "event": {
+    "kind": "하지 일부 혼입",
+    "frame": 2847,
+    "sec": 6.006
+   }
+  },
+  {
+   "group": "G03",
+   "event": {
+    "kind": "하지 일부 혼입",
+    "frame": 839,
+    "sec": 17.984633333333335
+   }
+  },
+  {
+   "group": "G10",
+   "event": {
+    "kind": "하지 일부 혼입",
+    "frame": 1160,
+    "sec": 2.6026000000000002
+   }
+  },
+  {
+   "group": "G11",
+   "event": null
+  },
+  {
+   "group": "G13",
+   "event": null
+  },
+  {
+   "group": "G15",
+   "event": {
+    "kind": "하지 일부 혼입",
+    "frame": 1109,
+    "sec": 6.006
+   }
+  },
+  {
+   "group": "G19",
+   "event": null
+  },
+  {
+   "group": "G20",
+   "event": null
+  },
+  {
+   "group": "G21",
+   "event": null
+  },
+  {
+   "group": "G24",
+   "event": null
+  },
+  {
+   "group": "G30",
+   "event": {
+    "kind": "하지 일부 혼입",
+    "frame": 2733,
+    "sec": 23.982291666666665
+   }
+  },
+  {
+   "group": "G36",
+   "event": null
+  },
+  {
+   "group": "G37",
+   "event": null
+  },
+  {
+   "group": "G71",
+   "event": null
+  },
+  {
+   "group": "G74",
+   "event": null
+  },
+  {
+   "group": "G75",
+   "event": {
+    "kind": "하지 일부 혼입",
+    "frame": 18342,
+    "sec": 22.005316666666666
+   }
+  },
+  {
+   "group": "G79",
+   "event": {
+    "kind": "사람 통째 교환",
+    "frame": 5095,
+    "sec": 40.00663333333333
+   }
+  }
+ ],
+ "click_cost": [
+  {
+   "group": "G01",
+   "A": {
+    "n_pos": 2,
+    "n_neg": 1,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G03",
+   "A": {
+    "n_pos": 1,
+    "n_neg": 0,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 1,
+    "rounds": 2
+   }
+  },
+  {
+   "group": "G04",
+   "A": {
+    "n_pos": 4,
+    "n_neg": 1,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 3,
+    "n_neg": 4,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G05",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 2,
+    "rounds": 2
+   }
+  },
+  {
+   "group": "G08",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G09",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 2,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G10",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 2,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 1,
+    "n_neg": 3,
+    "rounds": 2
+   }
+  },
+  {
+   "group": "G11",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 1,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G13",
+   "A": {
+    "n_pos": 1,
+    "n_neg": 0,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G15",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G17",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G19",
+   "A": {
+    "n_pos": 3,
+    "n_neg": 2,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G20",
+   "A": {
+    "n_pos": 3,
+    "n_neg": 3,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 3,
+    "n_neg": 3,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G21",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 4,
+    "n_neg": 0,
+    "rounds": 2
+   }
+  },
+  {
+   "group": "G24",
+   "A": {
+    "n_pos": 1,
+    "n_neg": 0,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 2,
+    "n_neg": 3,
+    "rounds": 2
+   }
+  },
+  {
+   "group": "G26",
+   "A": {
+    "n_pos": 3,
+    "n_neg": 3,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 3,
+    "n_neg": 3,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G27",
+   "A": {
+    "n_pos": 3,
+    "n_neg": 1,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 2,
+    "n_neg": 1,
+    "rounds": 2
+   }
+  },
+  {
+   "group": "G30",
+   "A": {
+    "n_pos": 2,
+    "n_neg": 0,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G32",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 1,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G33",
+   "A": {
+    "n_pos": 4,
+    "n_neg": 2,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 2,
+    "n_neg": 4,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G36",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 1,
+    "n_neg": 3,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G37",
+   "A": {
+    "n_pos": 2,
+    "n_neg": 3,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G44",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G45",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 1,
+    "rounds": 2
+   }
+  },
+  {
+   "group": "G55",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G71",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G72",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 2,
+    "rounds": 2
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 2,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G73",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 3,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 3,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G74",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G75",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G76",
+   "A": {
+    "n_pos": 4,
+    "n_neg": 1,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 1,
+    "n_neg": 3,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G77",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 1,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 1,
+    "n_neg": 2,
+    "rounds": 3
+   }
+  },
+  {
+   "group": "G78",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 1,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G79",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 0,
+    "rounds": 1
+   }
+  },
+  {
+   "group": "G80",
+   "A": {
+    "n_pos": 0,
+    "n_neg": 3,
+    "rounds": 3
+   },
+   "B": {
+    "n_pos": 0,
+    "n_neg": 1,
+    "rounds": 3
+   }
+  }
+ ],
+ "click_summary": {
+  "athletes": 70,
+  "athletes_with_clicks": 39,
+  "total": 128,
+  "median_if_any": 3.0
+ }
+}

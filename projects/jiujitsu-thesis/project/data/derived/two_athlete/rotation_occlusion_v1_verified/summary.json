@@ -1,0 +1,96 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 80,
+    "checkpoint_steps": [
+      20,
+      40,
+      80
+    ],
+    "head_lr": 0.0001,
+    "module_lr": 1e-05,
+    "grad_clip": 1.0,
+    "scope": "all Conv2d parameters in stage4[-1]; previous stages and all BN frozen",
+    "angles_deg": [
+      -25.0,
+      25.0,
+      -90.0,
+      90.0
+    ],
+    "augmentation": "expanded RGB rotation plus procedural rectangular occlusion",
+    "augmented_arm_schedule": "same base input order; odd zero-based steps use augmented RGB",
+    "hidden_labels": "dropped; no hidden-point target or teacher anchor in occluder region",
+    "independent_accuracy": null,
+    "automatic_deployment": false
+  },
+  "training_fit_only": {
+    "frozen_grouped": {
+      "clean": {
+        "partial_region_mse": 0.06827639588820082,
+        "teacher_anchor": 0.0,
+        "weak_ownership_margin": 0.024698660426240946
+      },
+      "augmented": {
+        "partial_region_mse": 0.06975037923880986,
+        "teacher_anchor": 0.0,
+        "weak_ownership_margin": 0.013224824165393199
+      }
+    },
+    "head_clean": {
+      "clean": {
+        "partial_region_mse": 0.06648825308574098,
+        "teacher_anchor": 1.4871007254311866e-05,
+        "weak_ownership_margin": 0.024985481263554123
+      },
+      "augmented": {
+        "partial_region_mse": 0.06872618717274495,
+        "teacher_anchor": 1.1063133082903473e-05,
+        "weak_ownership_margin": 0.013277886468651039
+      }
+    },
+    "module_clean": {
+      "clean": {
+        "partial_region_mse": 0.06262556383652347,
+        "teacher_anchor": 1.8034920750713873e-05,
+        "weak_ownership_margin": 0.01745130239786314
+      },
+      "augmented": {
+        "partial_region_mse": 0.06689919730914491,
+        "teacher_anchor": 1.0564993285048071e-05,
+        "weak_ownership_margin": 0.01274631857605917
+      }
+    },
+    "module_augmented": {
+      "clean": {
+        "partial_region_mse": 0.06394313368946314,
+        "teacher_anchor": 9.983287116353625e-06,
+        "weak_ownership_margin": 0.02045877666179357
+      },
+      "augmented": {
+        "partial_region_mse": 0.06518436728843621,
+        "teacher_anchor": 7.515171416473874e-06,
+        "weak_ownership_margin": 0.010928583397929157
+      }
+    }
+  },
+  "training_frames": 14,
+  "new_real_frames": 0,
+  "new_verified_athlete_groups": 0,
+  "instructional_videos_trained": 0,
+  "clean_AI_regions": 108,
+  "augmented_AI_regions": 76,
+  "dropped_augmented_regions": 32,
+  "main_optimizer_updates": {
+    "head_clean": 80,
+    "module_clean": 80,
+    "module_augmented": 80
+  },
+  "cache_full_model_forwards": 28,
+  "equal_updates_not_equal_compute": true,
+  "same_base_order_but_augmented_arm_has_fewer_visible_targets": true,
+  "external_development_frames": 6,
+  "independent_accuracy": null,
+  "default_pipeline_changed": false,
+  "clinical_angles": null,
+  "risk_warning": null
+}

@@ -1,0 +1,26 @@
+<section id="method" data-transition="fade" style="background:#ECE9E1;color:#15213A;font-family:'Noto Sans KR', Arial, sans-serif;padding:120px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p style="font-size:26px;color:#B5501F;font-weight:700;letter-spacing:2px">판정 방법</p>
+<h2 style="font-family:'IBM Plex Sans KR', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1.2">관절마다 가림 정도와 오류 종류를 매긴다</h2>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<h3 style="font-size:32px;font-weight:700">가림 수준 — 사람이 직접 표시</h3>
+<div style="display:flex;gap:16px">
+<p style="flex:1;font-size:28px;background:#FFFFFF;border-radius:12px;padding:20px 24px;border:1px solid #D8D3C7"><b>L0</b> 보임</p>
+<p style="flex:1;font-size:28px;background:#FFFFFF;border-radius:12px;padding:20px 24px;border:1px solid #D8D3C7"><b>L1</b> 자기 몸에 가림</p>
+<p style="flex:1;font-size:28px;background:#FFFFFF;border-radius:12px;padding:20px 24px;border:2px solid #B5501F"><b>L2</b> 상대에게 가림</p>
+<p style="flex:1;font-size:28px;background:#DCD7CB;border-radius:12px;padding:20px 24px;color:#4A5262"><b>L3</b> 판단 불가(제외)</p>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<h3 style="font-size:32px;font-weight:700">AI가 낸 관절의 판정 — 기준: 몸 크기(몸 박스 대각선)의 5% 이내</h3>
+<div style="display:flex;gap:16px">
+<div style="flex:1;background:#FFFFFF;border-radius:12px;padding:28px;border-top:10px solid #2D6CB0;display:flex;flex-direction:column;gap:10px"><p style="font-size:32px;font-weight:700;color:#2D6CB0">정답</p><p style="font-size:26px;line-height:1.45;color:#3F4A5C">맞는 선수의 맞는 위치</p></div>
+<div style="flex:1;background:#FFFFFF;border-radius:12px;padding:28px;border-top:10px solid #E07A3F;display:flex;flex-direction:column;gap:10px"><p style="font-size:32px;font-weight:700;color:#B5501F">상대 혼입</p><p style="font-size:26px;line-height:1.45;color:#3F4A5C">상대 선수의 관절을 가져옴</p></div>
+<div style="flex:1;background:#FFFFFF;border-radius:12px;padding:28px;border-top:10px solid #8C96A8;display:flex;flex-direction:column;gap:10px"><p style="font-size:32px;font-weight:700;color:#4A5262">위치 이탈</p><p style="font-size:26px;line-height:1.45;color:#3F4A5C">자기 관절이지만 위치가 틀림</p></div>
+<div style="flex:1;background:#FFFFFF;border-radius:12px;padding:28px;border-top:10px solid #C9CED6;display:flex;flex-direction:column;gap:10px"><p style="font-size:32px;font-weight:700;color:#4A5262">누락</p><p style="font-size:26px;line-height:1.45;color:#3F4A5C">관절을 내놓지 않음</p></div>
+</div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:#6B7280">정답 표시: 선수 A·B, 관절 6개(좌우 고관절·무릎·발목), 몸 박스 · 5 / 12</p>
+<aside>정답은 제가 직접 표시했습니다. 각 선수의 고관절, 무릎, 발목 여섯 개와 몸 전체 박스를 그리고, 관절마다 얼마나 가려졌는지 네 단계로 매겼습니다. 판단이 불가능한 L3는 평가에서 뺍니다. AI가 낸 관절은 네 가지로 판정합니다. 맞는 선수의 맞는 위치면 정답, 상대 선수의 관절을 가져왔으면 상대 혼입, 자기 관절인데 위치가 틀리면 위치 이탈, 아예 없으면 누락입니다. 기준은 몸 크기의 5% 이내입니다.</aside>
+</section>

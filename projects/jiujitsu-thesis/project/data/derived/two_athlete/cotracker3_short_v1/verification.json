@@ -1,0 +1,60 @@
+{
+  "frames": 61,
+  "points_per_frame": 32,
+  "render_resume_records_identical": true,
+  "snapshot_hashes_verified": true,
+  "stable_point_ids": true,
+  "independent_ground_truth_frames": 0,
+  "accuracy": null,
+  "samples": [
+    {
+      "source_frame_index": 0,
+      "decoded_pts_s": 0.0,
+      "visible_in_frame_counts": {
+        "A": 16,
+        "B": 16
+      },
+      "lk_same_query_survivors": {
+        "A": 16,
+        "B": 16
+      }
+    },
+    {
+      "source_frame_index": 15,
+      "decoded_pts_s": 0.5005,
+      "visible_in_frame_counts": {
+        "A": 13,
+        "B": 5
+      },
+      "lk_same_query_survivors": {
+        "A": 7,
+        "B": 2
+      }
+    },
+    {
+      "source_frame_index": 30,
+      "decoded_pts_s": 1.001,
+      "visible_in_frame_counts": {
+        "A": 8,
+        "B": 5
+      },
+      "lk_same_query_survivors": {
+        "A": 5,
+        "B": 1
+      }
+    },
+    {
+      "source_frame_index": 60,
+      "decoded_pts_s": 2.002,
+      "visible_in_frame_counts": {
+        "A": 3,
+        "B": 6
+      },
+      "lk_same_query_survivors": {
+        "A": 0,
+        "B": 1
+      }
+    }
+  ],
+  "warning": "Visibility is NOT ownership accuracy; offline CoTracker has lookahead unlike LK."
+}

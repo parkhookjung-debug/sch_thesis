@@ -1,0 +1,189 @@
+{
+  "provenance": {
+    "settings": {
+      "seed": 10031,
+      "steps": 80,
+      "checkpoint_steps": [
+        20,
+        40,
+        80
+      ],
+      "arms": [
+        "mse",
+        "weighted_mse",
+        "weighted_awing"
+      ],
+      "alpha": 2.1,
+      "omega": 14.0,
+      "epsilon": 1.0,
+      "theta": 0.5,
+      "foreground_dilation": 3,
+      "foreground_threshold": 0.2,
+      "foreground_extra_weight": 10.0,
+      "weighted_reduction": "sum(mask*weight*loss)/sum(mask*weight)",
+      "awing_scale": "divide by omega=14, explicitly NOT the original full loss scale",
+      "anchor_weight": 0.1,
+      "ownership_weight": 0.1,
+      "grad_clip": 1.0,
+      "initial_checkpoint": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+      "scope": "last stage4 module Conv and residual head; BN frozen",
+      "input_order": "same expanded18 80-step order in every arm",
+      "ground_truth": false,
+      "automatic_deployment": false,
+      "paper": "https://arxiv.org/html/1904.07399v3",
+      "implementation": "Equation 3 loss and Equations 4/5 weighting, partial-mask and normalized-reduction adaptation; NOT full paper reproduction"
+    },
+    "prior_contract": {
+      "settings": {
+        "seed": 10031,
+        "steps": 80,
+        "checkpoint_steps": [
+          20,
+          40,
+          80
+        ],
+        "common_start": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+        "optimizer": "fresh AdamW in BOTH arms; previous optimizer state not reused",
+        "new_data_budget": "expanded18 replaces every fourth old input (step%4==2) with a new-frame input; 20/80 updates",
+        "head_lr": 0.0001,
+        "module_lr": 1e-05,
+        "independent_accuracy": null,
+        "automatic_deployment": false
+      },
+      "base_contract": {
+        "settings": {
+          "seed": 10031,
+          "steps": 80,
+          "checkpoint_steps": [
+            20,
+            40,
+            80
+          ],
+          "head_lr": 0.0001,
+          "module_lr": 1e-05,
+          "grad_clip": 1.0,
+          "scope": "all Conv2d parameters in stage4[-1]; previous stages and all BN frozen",
+          "angles_deg": [
+            -25.0,
+            25.0,
+            -90.0,
+            90.0
+          ],
+          "augmentation": "expanded RGB rotation plus procedural rectangular occlusion",
+          "augmented_arm_schedule": "same base input order; odd zero-based steps use augmented RGB",
+          "hidden_labels": "dropped; no hidden-point target or teacher anchor in occluder region",
+          "independent_accuracy": null,
+          "automatic_deployment": false
+        },
+        "base_contract": {
+          "settings": {
+            "seed": 10031,
+            "steps": 80,
+            "checkpoint_every": 20,
+            "head_lr": 0.0001,
+            "feature_lr": 1e-05,
+            "grad_clip": 1.0,
+            "feature_scope": "stage4[-1].branches[0] convolution weights only",
+            "batch_norm": "all statistics and affine parameters frozen",
+            "external_indices": [
+              2,
+              11,
+              20,
+              23,
+              32,
+              41
+            ],
+            "independent_accuracy": null,
+            "automatic_deployment": false
+          },
+          "code": {
+            "contact_feature_v2.py": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+            "hard_contact_acquire.py": "b68b8a9a1fa1a20f87618bce49427cf5ea53e2c154c736cd0c7398a3f606438c",
+            "contact_feature_labels_v1.json": "6037e1216e7aa9f57e869abc5a4c7cc229cd7f45b019174b4795629211fbf69a",
+            "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+            "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+            "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+            "buctd_core.py": "4ea3c9303390b83f089f4d3358416a9981d5e0976b8e9a1311e0ff7e59bcef8b",
+            "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+            "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+            "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+            "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+            "two_only_refine.py": "fc688214b44dcd52b494c0defc18aa63453c456d5d305f8372149987d3c0e6f5",
+            "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19"
+          },
+          "intake_sha256": "d626436b6767f1a1435335858adf926527810bac4cc1db0660f8155e20e4348f",
+          "previous_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+          "domain_pairs_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+          "packet_sha256": "af81917a7d5e6f598daad1970d8bee909819a91117e2f7303d4ae84d645e5921",
+          "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+          "official_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+          "vendor": {
+            "lib/models/pose_hrnet.py": "7fc6760014096970f63ea29bc5d83ddede975e851711a1599e2f3c1b6f77fbdc",
+            "lib/config/default.py": "64f9c450f4dd70784c0c6f9ee56ff24513bb8a236b603e0e8a31d83efb7253d1",
+            "lib/dataset/JointsDataset.py": "25d8cb1192167094c7eca81a910ca9437088e38d1a9a22367386ecf9bc496b2c",
+            "lib/utils/transforms.py": "8905da86a267e9ddd358c72d96797c9ecfa4acf3bf449aadaeedf15e14acc645",
+            "lib/core/inference.py": "d8e21ef46916ac8e20db900ba063121846e2473a4c605123571b49ec60959519",
+            "experiments/coco/hrnet/w48_384x288_adam_lr1e-3.yaml": "75f2ce37f43289fe4056dab4d58a053ddc280a50748f43534310f81e557d940c"
+          },
+          "independent_ground_truth": false,
+          "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+          "external_role": "previously used gym development; NOT blind evaluation"
+        },
+        "old_cache_sha256": "14881b2684703299b5c78cec28957de7211e7ee9f7cc9efce52e8e49c0d9baa5",
+        "old_prepared_sha256": "a632fea10ccb9f6d02f72aa4d5939f2c9d19e312cc82bf7279e1f7fd9b103b7e",
+        "new_code_sha256": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1",
+        "sources_sha256": "5d36f03e494b129b63b5c5267cf8ccc444098d308c7390bf437374da0026c70d",
+        "packages": {
+          "torch": "2.11.0+cu128",
+          "numpy": "2.4.6",
+          "opencv-python": "5.0.0.93"
+        },
+        "weak_origin": "AI approximate visible regions, not human ground truth",
+        "local_only": true,
+        "independent_accuracy": null
+      },
+      "common_checkpoint_sha256": "22d86b43d63479531b893a0fdb90abf6818c84a4ca0dcc275bb3b1b3b1a9d06a",
+      "intake_sha256": "b3c0451ef20f7d7d5b565860276aa98922293b348436b58338880466d0dbda75",
+      "labels_sha256": "74337254c01eace729eec1ecfcc263b3d38fd906218ae06c53e3859e34234262",
+      "training_code_sha256": "479e34dd6d6ad28b49aaf4e804d15cd0d2bee617bf71a1c7e4a53271185642aa",
+      "acquire_code_sha256": "3b4ce2c97655fa232e2a9b6e43e4b71bc52df8ff41d6bf87626584f75b06a9ff",
+      "packages": {
+        "torch": "2.11.0+cu128",
+        "numpy": "2.4.6",
+        "opencv-python": "5.0.0.93"
+      },
+      "new_independent_athlete_groups": 0,
+      "independent_accuracy": null
+    },
+    "code": {
+      "heatmap_focus_v1.py": "e29f5ef930319456591904ecf34ed4840076b6157b4ced5a39cd49c7dcccc5dc",
+      "open_guard_training_v1.py": "479e34dd6d6ad28b49aaf4e804d15cd0d2bee617bf71a1c7e4a53271185642aa",
+      "rotation_occlusion_v1.py": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1",
+      "demo_acquire_v1.py": "e6e405dc6574eb27a85318dc82ba9a47b8f161bae5abbe2eb8e95074a512a1fe",
+      "demo_upper_probe_v1.py": "513fbc49e45e1109bc10e403dc325825b140254ca4491696a387d87cd67b945f",
+      "rotation_occlusion_review_v1.py": "63f4a59cc229b74eeafbb0dc40c12b0fda9edaf291c05e9c9556722802257b2e"
+    },
+    "prepared_sha256": "bc17c6bc26f4e910e2047446f897ed67f515b7e30af61b2e024023270aa2ce87",
+    "demo_intake_sha256": "5562b52fe8cb425566b7351fcfaf5c09707c02e8b36b8bdba52007e1b1884527",
+    "demo_upper_sha256": "7f142463e6fc13bf51a5350deeba23890ce64e6c47dd3fdb882122f359c5f4b1",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.4.6",
+      "opencv-python": "5.0.0.93"
+    }
+  },
+  "status": "complete",
+  "completed": [
+    "demo_000300_0.pt",
+    "demo_000300_1.pt",
+    "demo_001379_0.pt",
+    "demo_001379_1.pt"
+  ],
+  "files": {
+    "demo_000300_0.pt": "71b7f3dad6ee1b4b1b25f650f784d6d0ca0b764ff66584bda3c0d5cc987d836a",
+    "demo_000300_1.pt": "cf794f61037c7813a49f459821238c6c49f183a8725a53661cca5aa2e2e5e5ff",
+    "demo_001379_0.pt": "48f5daae16e2bd39ff680683770953c3c35a20cea0206686efa358df50c3b917",
+    "demo_001379_1.pt": "c1516043cef9cca651c7694ddcf7ecdd2f2b0cf483bd7db4fee4adc31e0e6f4f"
+  },
+  "actual_full_model_forwards": 4
+}

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_contrast_result_v42.py", line 229, in <module>
+    freeze(a.root, a.output)
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_contrast_result_v42.py", line 163, in freeze
+    if any(sha(Path(p)) != h for p, h in plan['protected'].items()):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_contrast_result_v42.py", line 163, in <genexpr>
+    if any(sha(Path(p)) != h for p, h in plan['protected'].items()):
+           ^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_setup_geometry_probe_v1.py", line 13, in sha
+    with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+         ^^^^^^^^^^^^
+  File "D:\Python311\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'output\\heel_hard_negative_v41\\review\\cobrinha_metadata_audit.json'

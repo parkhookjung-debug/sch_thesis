@@ -1,0 +1,148 @@
+{
+  "sample_id": "0005785:pose1",
+  "bbox_xyxy": [
+    345,
+    155,
+    640,
+    420
+  ],
+  "owner_hypothesis": "lower blue-sleeved person with raised legs",
+  "conditions": [
+    {
+      "condition": "original",
+      "trial_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "encoded_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        13,
+        14,
+        15,
+        16
+      ],
+      "exclusion_reasons": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "dummy_loss": 0.0017785134259611368,
+      "masked_channel_gradient_nonzero": 0,
+      "extra_six_gradient_nonzero": 0
+    },
+    {
+      "condition": "horizontal_flip",
+      "trial_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        13,
+        14,
+        15,
+        16
+      ],
+      "encoded_channels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        13,
+        14,
+        15,
+        16
+      ],
+      "exclusion_reasons": [
+        [],
+        [],
+        [],
+        [],
+        [],
+        [
+          "developer_hold"
+        ],
+        [],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [
+          "developer_hold"
+        ],
+        [],
+        [],
+        [],
+        []
+      ],
+      "dummy_loss": 0.0017785136587917805,
+      "masked_channel_gradient_nonzero": 0,
+      "extra_six_gradient_nonzero": 0
+    }
+  ],
+  "files": {
+    "tensors_06_original.npz": "3f8df77e6032052affe2eb86833aaebe99b4b778b51e7327d323dbefa1c0db30",
+    "preview_06_original.jpg": "41aa26de2e9629bb64242e5b9f30922d57c22665493afaa49afc4bdd50a99b38",
+    "tensors_06_horizontal_flip.npz": "81788ae8309a02040b80f07487878128ad164cbb67f712ad29d523e422df4a67",
+    "preview_06_horizontal_flip.jpg": "54d1b26db4ea4dba980a8e3c2a18dbbd8813f3451053f29c4ebd05e36e8f5c75"
+  },
+  "identity_verified": false,
+  "visibility_verified": false,
+  "independent_ground_truth": false,
+  "training_eligible": false
+}

@@ -1,0 +1,36 @@
+{
+  "execution_source": "D:\\Assign\\JIUJITSU\\tools\\two_athlete\\paired_decoder_audit_v1.py",
+  "experiment": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\paired_decoder_v1",
+  "reconstructed_full_RGB_features": 52,
+  "assembled_full_RGB_forwards": 48,
+  "total_audit_full_RGB_forwards": 100,
+  "cached_report_decoder_calls": 228,
+  "disposable_resume_updates": 40,
+  "main_optimizer_updates": 160,
+  "fresh_features_exact": true,
+  "assembled_RGB_maps_exact": true,
+  "report_exact": true,
+  "equal_initial_states": true,
+  "frozen_encoder_and_BN_unchanged": true,
+  "arms": {
+    "independent": {
+      "parameters": 28034,
+      "main_updates": 80,
+      "exact_resume_20_to_40": true,
+      "added_block_gradients_nonzero": true
+    },
+    "paired": {
+      "parameters": 28034,
+      "main_updates": 80,
+      "exact_resume_20_to_40": true,
+      "added_block_gradients_nonzero": true
+    }
+  },
+  "protected_originals_unchanged": true,
+  "new_expert_labels": 0,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "automatic_deployment": false,
+  "summary_sha256": "385460f4d277c02267dc30e2c9902bf251f60ea242ead497929d3b002e720a10",
+  "audit_code_sha256": "5b812258d1805ed0257d55f39cd2d965e2293870a8d9147db15c6d754b18a6ca"
+}

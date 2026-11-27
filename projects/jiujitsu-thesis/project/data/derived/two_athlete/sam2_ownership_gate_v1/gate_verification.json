@@ -1,0 +1,216 @@
+{
+  "contract_checks_passed": true,
+  "frames": 2418,
+  "compared_saved_masks": 410,
+  "changed_saved_masks": [],
+  "changed_baseline_record_frames": [],
+  "same_predicted_outputs_on_checked_data": true,
+  "counts": {
+    "A:abstain": 2052,
+    "B:abstain": 2418,
+    "A:appearance_consistent_unverified": 366
+  },
+  "reason_counts": {
+    "A:consistency_warmup": 28,
+    "B:appearance_reference_unavailable": 2418,
+    "B:rival_anchor_inside_mask": 993,
+    "A:own_anchor_outside_mask": 2018,
+    "A:legacy:missing_or_tiny_mask": 33,
+    "A:legacy:abrupt_area_change": 8,
+    "A:insufficient_mask_area": 30,
+    "A:legacy:mask_identity_conflict": 12,
+    "A:own_anchor_not_observable": 4
+  },
+  "known_development_cases": [
+    {
+      "source_frame_index": 180,
+      "decoded_pts_s": 6.006,
+      "baseline_states": [
+        "tracked_unverified",
+        "tracked_unverified"
+      ],
+      "gate": {
+        "athletes": [
+          {
+            "athlete_id": "A",
+            "decision": "abstain",
+            "reasons": [
+              "consistency_warmup"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 157,
+            "rival_anchor_pixels": 0,
+            "own_anchor_pixels_in_frame": 19749,
+            "mask_area_px": 14973,
+            "observation_threshold_px": 149.73,
+            "consistent_streak_frames": 1
+          },
+          {
+            "athlete_id": "B",
+            "decision": "abstain",
+            "reasons": [
+              "appearance_reference_unavailable"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 0,
+            "rival_anchor_pixels": 106,
+            "own_anchor_pixels_in_frame": 0,
+            "mask_area_px": 109967,
+            "observation_threshold_px": 1099.67,
+            "consistent_streak_frames": 0
+          }
+        ],
+        "pair_decision": "abstain",
+        "usable_for_kinematics": false,
+        "warning": "Color evidence can contradict masks but cannot establish identity or joint validity."
+      },
+      "label_status": "previously inspected development example, NOT independent GT"
+    },
+    {
+      "source_frame_index": 599,
+      "decoded_pts_s": 19.986633,
+      "baseline_states": [
+        "tracked_unverified",
+        "tracked_unverified"
+      ],
+      "gate": {
+        "athletes": [
+          {
+            "athlete_id": "A",
+            "decision": "abstain",
+            "reasons": [
+              "own_anchor_outside_mask"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 0,
+            "rival_anchor_pixels": 0,
+            "own_anchor_pixels_in_frame": 31398,
+            "mask_area_px": 12362,
+            "observation_threshold_px": 123.62,
+            "consistent_streak_frames": 0
+          },
+          {
+            "athlete_id": "B",
+            "decision": "abstain",
+            "reasons": [
+              "appearance_reference_unavailable",
+              "rival_anchor_inside_mask"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 0,
+            "rival_anchor_pixels": 30939,
+            "own_anchor_pixels_in_frame": 0,
+            "mask_area_px": 242378,
+            "observation_threshold_px": 2423.78,
+            "consistent_streak_frames": 0
+          }
+        ],
+        "pair_decision": "abstain",
+        "usable_for_kinematics": false,
+        "warning": "Color evidence can contradict masks but cannot establish identity or joint validity."
+      },
+      "label_status": "previously inspected development example, NOT independent GT"
+    },
+    {
+      "source_frame_index": 1199,
+      "decoded_pts_s": 40.006633,
+      "baseline_states": [
+        "tracked_unverified",
+        "tracked_unverified"
+      ],
+      "gate": {
+        "athletes": [
+          {
+            "athlete_id": "A",
+            "decision": "abstain",
+            "reasons": [
+              "own_anchor_outside_mask"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 0,
+            "rival_anchor_pixels": 0,
+            "own_anchor_pixels_in_frame": 13266,
+            "mask_area_px": 61558,
+            "observation_threshold_px": 615.58,
+            "consistent_streak_frames": 0
+          },
+          {
+            "athlete_id": "B",
+            "decision": "abstain",
+            "reasons": [
+              "appearance_reference_unavailable",
+              "rival_anchor_inside_mask"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 0,
+            "rival_anchor_pixels": 906,
+            "own_anchor_pixels_in_frame": 0,
+            "mask_area_px": 82310,
+            "observation_threshold_px": 823.1,
+            "consistent_streak_frames": 0
+          }
+        ],
+        "pair_decision": "abstain",
+        "usable_for_kinematics": false,
+        "warning": "Color evidence can contradict masks but cannot establish identity or joint validity."
+      },
+      "label_status": "previously inspected development example, NOT independent GT"
+    },
+    {
+      "source_frame_index": 2098,
+      "decoded_pts_s": 70.003267,
+      "baseline_states": [
+        "tracked_unverified",
+        "tracked_unverified"
+      ],
+      "gate": {
+        "athletes": [
+          {
+            "athlete_id": "A",
+            "decision": "abstain",
+            "reasons": [
+              "own_anchor_outside_mask"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 25,
+            "rival_anchor_pixels": 0,
+            "own_anchor_pixels_in_frame": 12112,
+            "mask_area_px": 35426,
+            "observation_threshold_px": 354.26,
+            "consistent_streak_frames": 0
+          },
+          {
+            "athlete_id": "B",
+            "decision": "abstain",
+            "reasons": [
+              "appearance_reference_unavailable"
+            ],
+            "identity_verified": false,
+            "usable_for_kinematics": false,
+            "own_anchor_pixels": 0,
+            "rival_anchor_pixels": 125,
+            "own_anchor_pixels_in_frame": 0,
+            "mask_area_px": 67230,
+            "observation_threshold_px": 672.3000000000001,
+            "consistent_streak_frames": 0
+          }
+        ],
+        "pair_decision": "abstain",
+        "usable_for_kinematics": false,
+        "warning": "Color evidence can contradict masks but cannot establish identity or joint validity."
+      },
+      "label_status": "previously inspected development example, NOT independent GT"
+    }
+  ],
+  "independently_annotated_frames": 0,
+  "accuracy": null,
+  "identity_recovery_implemented": false,
+  "warning": "No accuracy or false-alarm estimate. Abstention is not correct tracking. Remaining masks may still be wrong."
+}

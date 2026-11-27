@@ -1,0 +1,64 @@
+{
+  "contract": {
+    "code": {
+      "extension_realtime_replay.py": "c8ccf8ab8ec034afa97203e449b09687e030022fb13408705b30749385090f43",
+      "extension_warning.py": "50b36b260d71b08004e2189b2c4b449f82c5c52666fcdde041ff7b2fb873b934",
+      "upper_sequence_tracker.py": "21db92c19ea286b5c353c48fddfc168d7c067c0877c070379d6ac37b6e037c8b",
+      "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6"
+    },
+    "model_sha256": "090096ca90f29163cc4f67137dcc0cd4b2ee95ea0af11764fbfda88dd2ae1140",
+    "plan_sha256": "06b9f5ef6ebbee581ba5c7c972a9be08b948f1d3e137945f2eaa722875121e0c",
+    "review_sha256": "0337f57e778b8a9b91c9c9a54fd90939397bb09498296df687abf64034631bbc",
+    "runtime_version": "1.24.4",
+    "runtime_path": "C:\\Users\\parkh\\Documents\\ChatGPT\\\uc8fc\uc9d3\uc218 \ub17c\ubb38\\output\\ort_directml_runtime_v1",
+    "numpy_version": "2.4.6",
+    "opencv_version": "5.0.0",
+    "session": {
+      "provider": "DmlExecutionProvider",
+      "device_id": 0,
+      "intra_op_threads": 1,
+      "intra_op_spinning": false,
+      "mem_pattern": false,
+      "execution": "sequential"
+    },
+    "warning_settings": {
+      "review_angle_deg": 170.0,
+      "release_angle_deg": 165.0,
+      "horizon_s": 0.25,
+      "min_extension_speed_deg_s": 20.0,
+      "history_s": 0.35,
+      "max_gap_s": 0.25,
+      "max_age_s": 0.25,
+      "dwell_s": 0.1,
+      "predictive": true
+    },
+    "queue": "latest-only; single worker",
+    "capture": "predecoded sampled images, video-paced by original PTS"
+  },
+  "status": "complete",
+  "completed": [
+    "gym_seated",
+    "gym_inverted",
+    "competition_referee",
+    "competition_merged"
+  ],
+  "files": {
+    "extension_realtime_replay.py": "c8ccf8ab8ec034afa97203e449b09687e030022fb13408705b30749385090f43",
+    "extension_warning.py": "50b36b260d71b08004e2189b2c4b449f82c5c52666fcdde041ff7b2fb873b934",
+    "upper_sequence_tracker.py": "21db92c19ea286b5c353c48fddfc168d7c067c0877c070379d6ac37b6e037c8b",
+    "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6",
+    "gym_seated.gif": "24f9b5be980546f394321ede1a4681082e5baeca804af44258b3a10a1902f309",
+    "gym_seated.json": "2160e4026caf09687627a7c60474e38584c2b46b8e078c78cee24764affab215",
+    "gym_seated.png": "4e4ad1b5df96fc33c2e6c2104de0b36326409b1faf8baff10fc8631917406d4d",
+    "gym_inverted.gif": "dfced71744cc4721cc6941651dc36ea7b35892c72ac70cd3a3c6de1c93b0ebc3",
+    "gym_inverted.json": "229480095720404398d22451c0fc99ecd566bca854e64335d16bf14a55482d7f",
+    "gym_inverted.png": "d4f8637a3c05c37afd23603e4111fc62e55ef7697223dd379a3021569a575388",
+    "competition_referee.gif": "7c56e0b6408f26ba81b1ef79362933dac92f3d95646174b0531db31f195ca836",
+    "competition_referee.json": "ae1b124f0da819a961a2bcea9134e07134c9bead865d2a2b38654b42302e44db",
+    "competition_referee.png": "3ea417f1b6fa7a10b573d737698a769b003cad59476b3d3ff87af599d7f20a67",
+    "competition_merged.gif": "15dc5c402d1bcea7e682fbcd19ffff08b856ccc10add4e32927d1a9c6a28aeb1",
+    "competition_merged.json": "d8d771f30680faa001f4363fee1acde19b8cf0a2cac189756bc783ad1ed1154a",
+    "competition_merged.png": "6cae6672a0f0c302a8f63dc08dd4cf21866a68883942ce6d011e70612b581b80",
+    "summary.json": "f5a03a9da65ab5099534e4a35d228c745026f9249d32adf4d75db78b47d50e7d"
+  }
+}

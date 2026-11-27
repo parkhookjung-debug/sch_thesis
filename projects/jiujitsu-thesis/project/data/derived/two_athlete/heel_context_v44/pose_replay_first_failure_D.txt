@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_context_pose_v44.py", line 64, in <module>
+    p.add_argument('--output',type=Path,required=True);a=p.parse_args();run(a.root,a.output)
+                                                                        ^^^^^^^^^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_context_pose_v44.py", line 19, in run
+    if sha(Path(__file__).with_name(name))!=h:raise ValueError('Sealed method code differs')
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Assign\JIUJITSU\tools\two_athlete\heel_setup_geometry_probe_v1.py", line 13, in sha
+    with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
+         ^^^^^^^^^^^^
+  File "D:\Python311\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'D:\\Assign\\JIUJITSU\\tools\\two_athlete\\heel_frame_infer_v27.py'

@@ -1,0 +1,35 @@
+{
+  "schema": "flow_roi_developer_visual_review_v1",
+  "date": "2026-10-03",
+  "ground_truth": false,
+  "expert_review": false,
+  "reviewed_unique_frames": 24,
+  "total_frames": 84,
+  "all_outputs_visually_reviewed": false,
+  "gifs_fully_played": false,
+  "reviewed_files": [
+    "gym_seated_example.png",
+    "gym_inverted_example.png",
+    "competition_referee_example.png",
+    "competition_merged_example.png",
+    "gym_seated_2.jpg",
+    "gym_inverted_1.jpg",
+    "competition_referee_2.jpg"
+  ],
+  "reviewed_indices": {
+    "gym_seated": [10, 14, 15, 16, 17, 18, 19, 20],
+    "gym_inverted": [7, 8, 9, 10, 11, 12, 13],
+    "competition_referee": [10, 14, 15, 16, 17, 18, 19, 20],
+    "competition_merged": [10]
+  },
+  "observations": {
+    "gym_seated": "Current predictions increase displayed structure but suspected arm-as-leg/opponent ownership confusion remains; crop changes are not verified accuracy gains.",
+    "gym_inverted": "Suspected inverted arm/lower-body confusion persists in both RTMW crop conditions.",
+    "competition_referee": "T14 is visually the referee in f961 and the inspected late sheet. The pipeline selects referee plus one athlete, and later outputs only the referee. This is developer role review, not joint GT.",
+    "competition_merged": "At f3756 T2 follows the referee; only one athlete is represented. New pose inference does not repair this upstream pair error."
+  },
+  "identity_verified": false,
+  "measurement_eligible": false,
+  "risk_validation": null,
+  "automatic_deployment": false
+}

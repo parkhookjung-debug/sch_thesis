@@ -1,0 +1,150 @@
+{
+  "frames": 84,
+  "prefix_frames": 44,
+  "proposals_replayed": true,
+  "current_inference_metadata_checked": true,
+  "matching_crop_budget": true,
+  "cached_predictions_not_reinferred": true,
+  "protected_files": {
+    "data/derived/two_athlete/models/MaskPose-s-1.1.0.pth": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+    "data/annotations/landmark_review_v1/reviewer_1/head.json": "d83aa4cbf8c27eeb26bb7f28309a807294c6ea0a7407fa385b76c0a2e958a863",
+    "data/annotations/landmark_review_v1/reviewer_2/head.json": "44fa758fbf404d2859585b8a7eca3e0476831d6fba94f480e5a0c1c2d0b4b9cb",
+    "data/annotations/identity_feedback_v1/head.json": "87da71ec527c500819a69584e5fd755a5bf5cba58c299dbda74f2eb9fc3400d5"
+  },
+  "comparison_sha256": "2a1e140822f0e7409c1e8cbbfbc7afce9507bf88247e07ba4537d8d16ef5e22f",
+  "new_pose_forwards": 0,
+  "independent_accuracy": null,
+  "summary": {
+    "clips": {
+      "gym_seated": {
+        "frames": 21,
+        "eligible_slots": 38,
+        "proposal_status": {
+          "no_past_pose": 2,
+          "past_body_flow_box": 34,
+          "insufficient_flow_body": 2
+        },
+        "changed_boxes": 34,
+        "pose_forwards": 72,
+        "detector_box": {
+          "displayed_lower_points": 456,
+          "displayed_shanks": 76,
+          "same_label_near_pairs": 1,
+          "upper_anchor_median_shoulder_scales": 0.07613084527908145,
+          "upper_anchor_count": 38,
+          "upper_own_preference_count": 38,
+          "upper_preference_comparisons": 38
+        },
+        "flow_box": {
+          "displayed_lower_points": 456,
+          "displayed_shanks": 76,
+          "same_label_near_pairs": 1,
+          "upper_anchor_median_shoulder_scales": 0.08378549623748163,
+          "upper_anchor_count": 38,
+          "upper_own_preference_count": 38,
+          "upper_preference_comparisons": 38
+        }
+      },
+      "gym_inverted": {
+        "frames": 21,
+        "eligible_slots": 38,
+        "proposal_status": {
+          "no_past_pose": 2,
+          "past_body_flow_box": 32,
+          "insufficient_flow_body": 3,
+          "flow_area_outlier": 1
+        },
+        "changed_boxes": 32,
+        "pose_forwards": 70,
+        "detector_box": {
+          "displayed_lower_points": 456,
+          "displayed_shanks": 76,
+          "same_label_near_pairs": 11,
+          "upper_anchor_median_shoulder_scales": 0.07582927238099785,
+          "upper_anchor_count": 38,
+          "upper_own_preference_count": 38,
+          "upper_preference_comparisons": 38
+        },
+        "flow_box": {
+          "displayed_lower_points": 456,
+          "displayed_shanks": 76,
+          "same_label_near_pairs": 8,
+          "upper_anchor_median_shoulder_scales": 0.07210020814908802,
+          "upper_anchor_count": 38,
+          "upper_own_preference_count": 38,
+          "upper_preference_comparisons": 38
+        }
+      },
+      "competition_referee": {
+        "frames": 21,
+        "eligible_slots": 21,
+        "proposal_status": {
+          "no_past_pose": 4,
+          "past_body_flow_box": 8,
+          "insufficient_flow_body": 8,
+          "flow_area_outlier": 1
+        },
+        "changed_boxes": 8,
+        "pose_forwards": 29,
+        "detector_box": {
+          "displayed_lower_points": 226,
+          "displayed_shanks": 34,
+          "same_label_near_pairs": 0,
+          "upper_anchor_median_shoulder_scales": 0.0591812398469549,
+          "upper_anchor_count": 21,
+          "upper_own_preference_count": 16,
+          "upper_preference_comparisons": 16
+        },
+        "flow_box": {
+          "displayed_lower_points": 210,
+          "displayed_shanks": 31,
+          "same_label_near_pairs": 0,
+          "upper_anchor_median_shoulder_scales": 0.08081620888308752,
+          "upper_anchor_count": 21,
+          "upper_own_preference_count": 16,
+          "upper_preference_comparisons": 16
+        }
+      },
+      "competition_merged": {
+        "frames": 21,
+        "eligible_slots": 15,
+        "proposal_status": {
+          "no_past_pose": 3,
+          "past_body_flow_box": 12
+        },
+        "changed_boxes": 12,
+        "pose_forwards": 27,
+        "detector_box": {
+          "displayed_lower_points": 159,
+          "displayed_shanks": 18,
+          "same_label_near_pairs": 0,
+          "upper_anchor_median_shoulder_scales": 0.1281155243075861,
+          "upper_anchor_count": 15,
+          "upper_own_preference_count": 12,
+          "upper_preference_comparisons": 12
+        },
+        "flow_box": {
+          "displayed_lower_points": 155,
+          "displayed_shanks": 15,
+          "same_label_near_pairs": 0,
+          "upper_anchor_median_shoulder_scales": 0.13114829334458733,
+          "upper_anchor_count": 15,
+          "upper_own_preference_count": 12,
+          "upper_preference_comparisons": 12
+        }
+      }
+    },
+    "pose_forwards": 198,
+    "requested_crops_each_arm": 112,
+    "inference_seconds_sum": 22.82440800005861,
+    "inference_seconds_median": 0.10996365000028163,
+    "accuracy": null,
+    "IDSW": null,
+    "risk_validation": null,
+    "real_time_FPS": null,
+    "training_updates": 0,
+    "new_videos": 0,
+    "new_human_labels": 0,
+    "automatic_deployment": false
+  }
+}

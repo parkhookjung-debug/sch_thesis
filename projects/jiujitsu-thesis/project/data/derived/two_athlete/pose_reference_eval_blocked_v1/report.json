@@ -1,0 +1,85 @@
+{
+  "bjj_optimizer_steps": 0,
+  "blockers": [
+    "two_distinct_reviewers_required",
+    "reviewer_1_frame_30_incomplete",
+    "reviewer_1_frame_30_transition_unresolved",
+    "reviewer_1_frame_120_incomplete",
+    "reviewer_1_frame_120_transition_unresolved",
+    "reviewer_1_frame_180_incomplete",
+    "reviewer_1_frame_180_transition_unresolved",
+    "reviewer_1_no_visible_body_reference",
+    "reviewer_2_frame_30_incomplete",
+    "reviewer_2_frame_30_transition_unresolved",
+    "reviewer_2_frame_120_incomplete",
+    "reviewer_2_frame_120_transition_unresolved",
+    "reviewer_2_frame_180_incomplete",
+    "reviewer_2_frame_180_transition_unresolved",
+    "reviewer_2_no_visible_body_reference"
+  ],
+  "dataset_role": "development_only",
+  "evaluation_plan_sha256": "f0852238dd87f438ed50e31af85f4208905470b34041c01b7d04673b4fa6ce31",
+  "ground_truth_approved": false,
+  "id_switch_count": null,
+  "injury_risk": null,
+  "methods": [
+    "rtmpose_wholebody",
+    "maskpose_no_mask",
+    "maskpose_sam2",
+    "maskpose_developer_coarse"
+  ],
+  "prediction_rows": 24,
+  "purpose": "per_reviewer_development_reference_metrics_not_gt_accuracy",
+  "radius_px": 20,
+  "reference_metrics": null,
+  "review_progress": [
+    {
+      "review_status": "pending",
+      "reviewed_points": 0,
+      "reviewer_slot": "1",
+      "source_frame_index": 30,
+      "total_points": 24
+    },
+    {
+      "review_status": "pending",
+      "reviewed_points": 0,
+      "reviewer_slot": "1",
+      "source_frame_index": 120,
+      "total_points": 24
+    },
+    {
+      "review_status": "pending",
+      "reviewed_points": 0,
+      "reviewer_slot": "1",
+      "source_frame_index": 180,
+      "total_points": 24
+    },
+    {
+      "review_status": "pending",
+      "reviewed_points": 0,
+      "reviewer_slot": "2",
+      "source_frame_index": 30,
+      "total_points": 24
+    },
+    {
+      "review_status": "pending",
+      "reviewed_points": 0,
+      "reviewer_slot": "2",
+      "source_frame_index": 120,
+      "total_points": 24
+    },
+    {
+      "review_status": "pending",
+      "reviewed_points": 0,
+      "reviewer_slot": "2",
+      "source_frame_index": 180,
+      "total_points": 24
+    }
+  ],
+  "review_revisions": {
+    "1": "8cedcac0629dea33b163123248b3d0cfaab56f45541d5a25f9877d96aa2ed9b9",
+    "2": "1c37e2be19bb82d08cc8a6558132f692be50abec0d7fa7f3d2209073798927e3"
+  },
+  "schema_version": 1,
+  "status": "blocked"
+}

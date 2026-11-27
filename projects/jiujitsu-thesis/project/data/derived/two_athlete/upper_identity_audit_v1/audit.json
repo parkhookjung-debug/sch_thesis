@@ -1,0 +1,902 @@
+{
+  "sources": {
+    "torso_temporal_observations_v1": "f247d034b43bbfe64561de2a833e47b3580f02eda1c3e52cb0d95492f6958260",
+    "torso_temporal_recovery_v1": "e836dce01957d47942641690239cfd4d26ce607099bf547250c364b760358d68",
+    "upper_identity_v1": "591cbc56f7282f46f6db36e3b016da9535a291c41f3f23d2b5a70af7b150cf23",
+    "upper_identity_direct_v1": "591cbc56f7282f46f6db36e3b016da9535a291c41f3f23d2b5a70af7b150cf23"
+  },
+  "code_hashes": {
+    "upper_identity_audit.py": "4458bca7026edb8495c62a9de546fb96f961dc9e516b16b26514e023dd7039b6",
+    "upper_identity.py": "ee6577bf0f4a3acb34d95785fd4a704def36c599c5440409afb6a89a211b1d07",
+    "torso_temporal.py": "7685bc6821d91a41fbde86bc9614305203eab4fed690ae6bb781ecdd8bad7f4e",
+    "torso_paf_probe.py": "a35dce07e425bb6c547a91be49ad6c9d5f294feb30d5342cb7ece942b1d8ae6a",
+    "temporal_flow_probe.py": "96cf08ebfd7018bcbdeddb6316273524c254f5a59642ee048ae5819fcc1ea726",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+  },
+  "files": {
+    "focus_000.jpg": "2e03e5130bc231cc76285f428e9a2ad9d34487a8c72bd0cb3b2029ccb9b2e671",
+    "seed_patches_0.jpg": "0d0f70c1c4fe89fcbb38c08e447a5fcab4fe00eabadc7d488d2bd8106916a547",
+    "focus_001.jpg": "f0979600b3966c7b6db2098898085b44e0b4434dffbf84b556df46098fef1b3f",
+    "focus_002.jpg": "8e6d40da847042caff7ee9c4c8910316c75af93fe66217d1641cc597a8f14537",
+    "focus_003.jpg": "9dad2be8c84caad4b19a6dace716a592bf8cbf603f104a5eaefd19dbb981753a",
+    "focus_004.jpg": "2737a8c85f343bf26339c40244c4f7237df04ebcbfefb28a97b9b6f489a56cb2",
+    "focus_005.jpg": "1ea2559ab0d2fc22d1e9471dcb625174bbbaea036c6e3afdf8f3ccb404290f0b",
+    "focus_006.jpg": "237240f048719a1b13639ed9542585741642da4f6cf032745ccf86c8ff10d5ba",
+    "focus_007.jpg": "1de0c671880afd864a1fa17b10b57497ced86fb1c85dad2a8823cef5f55f9bb3",
+    "focus_008.jpg": "de95a9a2d3b61b6bd2e63037ab8b86cf04d43285017d81eee03e4df76f20c319",
+    "focus_009.jpg": "eab4ef8bd29d2bcc46af23a73ed17fd6b1123341770d706168a4779b3da78d27",
+    "focus_010.jpg": "655ae75b24442e2abefb69713c2ac0a3e13a44a9c9b12ad43f6fa70c749a9b24",
+    "focus_011.jpg": "e806f022d5d0567bf47cae37f7368ada628277891b36a877e01ef3c9b9f2ccfb",
+    "focus_012.jpg": "e9f9e0b4f16e4180b786c53cc25aac1ed2d2da062477e7e93a9f83a4f635a1f4",
+    "focus_013.jpg": "5ed771a8fc876132f04eb59fe722ab42a9c6e7d0a2ad7a3a730d04a4d747715b",
+    "focus_014.jpg": "ef7b2a5a6a6a336582e50ff9b029e61d5c6e189eadd8ea415eb89259679cb31a",
+    "focus_015.jpg": "5d65059d46b4ae3ed087605859d03e18006d5464fb87cb1668fb5586f8fea5e0",
+    "focus_016.jpg": "f2f3c0dcf985382ee0d3fffced5d4cd33a9ee9dd33496a548ae68add12e83215",
+    "focus_017.jpg": "e5d8c9a775ce464cb92ca69fa695e539106431449b6138a3562de7e55db56a36",
+    "focus_018.jpg": "231724539eb8103379ecea920b67d120204030ad4644ddf56f033106042f19d0",
+    "focus_019.jpg": "d6e222ff7f5668bbb1ba64c3a9eb83ca2a0b909138691a206ca9e5983ec7aa7a",
+    "focus_020.jpg": "8dc8e66d18a1e5b0cae6befc6701b49389b152083877e697a53b7ea1fec9520b",
+    "focus_021.jpg": "a579a11924f5558a80a9033195504c11c7a9cc45dbda9dccc93497b65408ed8f",
+    "seed_patches_1.jpg": "efc76ae5c9e6b5fa7ab798e7dbf853fb7b09edbdfd58c28499237ae94eeefe9e",
+    "focus_022.jpg": "0098fb5f24933b1e852746261aa9b1f5acaf47611f235d48c8f6e13108d3bce9",
+    "focus_023.jpg": "9ce54f9d7e36390e179f676a741368519217de87bf9f510f56aa5f5b0e718054",
+    "focus_024.jpg": "bc3ea120f6bf6fc166516282873b784164cf99ca7cd29afd8db1eaa9a88a1040",
+    "focus_025.jpg": "34c73d2b975768f507ede8769533340f50d5f7bb189ce76854603220a7a34bfe",
+    "focus_026.jpg": "3f5e2a507caaf70b9434866c5b182e67214b98160c88e56060b6a766a124df9b",
+    "focus_027.jpg": "8c25f5434d52a448a1c04d0a01f68be478776c30df1f97a5345462c1a8f4c3a8",
+    "focus_028.jpg": "4191304069d928dfbf38bc6a46d524b38b5e6aa4edbfe89ecf7bada8bbf95f27",
+    "focus_029.jpg": "5d391c34993a26d8790762b53cc2e59759039de656b02f747778f6881e0ee20e",
+    "focus_030.jpg": "061ecb3d4ffb8bcd6f196fa8eae9dbf2035dbc74490d87df32b02d8081259520",
+    "focus_031.jpg": "aee40f33f5b5b2844e9e407746664f5953aad04b67dbb3f2d2ae599369ca9d47",
+    "focus_032.jpg": "070e2b8d29a1f05913c389aa5683b059744ca8cbdf2039094553609221d648df",
+    "focus_033.jpg": "7befd544a33840404ee95600b33ae7d4e66c3e3739fdc3c902199edc05f7e940",
+    "focus_034.jpg": "29da3e60822fbfebbd7666d39e11151baf149238c231893a3559bd2571416e4c",
+    "focus_035.jpg": "a7a6e6a2a53743c53ceb2186f25556642a8f22d94f0939b3388982ee90a6a71e",
+    "focus_036.jpg": "70e1be87038fd885446eb1c1cdabb4618532e214de2ab808a667eeb515b44972",
+    "focus_037.jpg": "a31e7d283fa751c0610c716e52650fafbce8d2c44b40c0217438058a6a700601",
+    "focus_038.jpg": "75f5e750b41eba3991356a85173345bf925f85a057f4499234265f33601b2f25",
+    "focus_039.jpg": "ccea102449530f8dcd77ffb0a7e9862c5f023a13dc0a421b9f45eda7b5c1ad56",
+    "focus_040.jpg": "3d28ec13f043d6ceda35a1bf6ed7d4e36b7e18712fb20a812f0be45596d96813",
+    "focus_041.jpg": "c16488259605524a4d8af0995affcdeeaa918d1396b81e770de4f13f325a3849",
+    "review_00.jpg": "5f9049ed0548f4494850fefb84d5c2a73519ad9f94fb816cac1a2f27a63e39a2",
+    "review_01.jpg": "3652c8ca9290e68e6355af932781cfae396b83492fdb09a66d3c240b992eb551",
+    "review_02.jpg": "aa6ab4befa094c36506c733caaee0f909b6d752f24f11d5cf4a956c04b2778d5",
+    "review_03.jpg": "bbe4ab1c94bd0b68e5802fc9fa0b103e31068409ee0142cef719eab6a3508cb2",
+    "review_04.jpg": "b28880efa6c99ab3f5631cf381fd2417fff55f7612d474ee78f2dbd0e128b743",
+    "review_05.jpg": "e7b3656fecb6da7ab586c3c3f204ff36706dbb734e49c46d5b370ab153d30ab7",
+    "review_06.jpg": "2c103da0136fc424129d72130f8499e59357aa511c1c02ef3cf196c4dcbc4a4d"
+  },
+  "split_direct_all_artifacts_exact": true,
+  "control_exact_observations": 42,
+  "lower_gate_bypasses": 0,
+  "predicted_points_promoted": 0,
+  "candidate_counts": {
+    "upper_motion:accepted": 59,
+    "upper_motion:missing_hip": 10,
+    "upper_motion:partial_shoulder": 15,
+    "upper_motion:shared_group_lower_withheld": 16,
+    "upper_motion:no_lower_candidate": 43,
+    "upper_appearance:accepted": 26,
+    "upper_appearance:missing_hip": 3,
+    "upper_appearance:partial_shoulder": 10,
+    "upper_appearance:shared_group_lower_withheld": 10,
+    "upper_appearance:no_lower_candidate": 21
+  },
+  "candidate_gate_reasons": {
+    "full_control:eligible_candidate": 10,
+    "full_control:missing_or_expired_upper_body": 268,
+    "full_control:motion_gate": 23,
+    "upper_motion:eligible_candidate": 69,
+    "upper_motion:motion_gate": 118,
+    "upper_motion:expired_or_missing_upper": 113,
+    "upper_appearance:eligible_candidate": 26,
+    "upper_appearance:motion_gate": 72,
+    "upper_appearance:expired_or_missing_upper": 187,
+    "upper_appearance:appearance_gate": 18,
+    "full_control:appearance_gate": 3,
+    "upper_motion:no_unshared_neck_shoulder_edge": 4,
+    "upper_appearance:no_unshared_neck_shoulder_edge": 1
+  },
+  "timeline": [
+    {
+      "index": 0,
+      "video": "msa-iDEgKUs",
+      "frame": 51,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          null
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 1,
+      "video": "msa-iDEgKUs",
+      "frame": 54,
+      "assignments": {
+        "full_control": [
+          0,
+          null
+        ],
+        "upper_motion": [
+          0,
+          1
+        ],
+        "upper_appearance": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "index": 2,
+      "video": "msa-iDEgKUs",
+      "frame": 57,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          2,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          1
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "video": "msa-iDEgKUs",
+      "frame": 60,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          1,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 4,
+      "video": "msa-iDEgKUs",
+      "frame": 63,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          1,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 5,
+      "video": "msa-iDEgKUs",
+      "frame": 66,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          1,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 6,
+      "video": "msa-iDEgKUs",
+      "frame": 69,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          1,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 7,
+      "video": "msa-iDEgKUs",
+      "frame": 72,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          3
+        ],
+        "upper_appearance": [
+          null,
+          3
+        ]
+      }
+    },
+    {
+      "index": 8,
+      "video": "msa-iDEgKUs",
+      "frame": 75,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          null
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 9,
+      "video": "msa-iDEgKUs",
+      "frame": 78,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          1,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 10,
+      "video": "msa-iDEgKUs",
+      "frame": 81,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 11,
+      "video": "msa-iDEgKUs",
+      "frame": 84,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 12,
+      "video": "msa-iDEgKUs",
+      "frame": 87,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          null
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 13,
+      "video": "msa-iDEgKUs",
+      "frame": 90,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 14,
+      "video": "msa-iDEgKUs",
+      "frame": 93,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          2
+        ]
+      }
+    },
+    {
+      "index": 15,
+      "video": "msa-iDEgKUs",
+      "frame": 96,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          4
+        ],
+        "upper_appearance": [
+          null,
+          4
+        ]
+      }
+    },
+    {
+      "index": 16,
+      "video": "msa-iDEgKUs",
+      "frame": 99,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          1
+        ]
+      }
+    },
+    {
+      "index": 17,
+      "video": "msa-iDEgKUs",
+      "frame": 102,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          1
+        ]
+      }
+    },
+    {
+      "index": 18,
+      "video": "msa-iDEgKUs",
+      "frame": 105,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 19,
+      "video": "msa-iDEgKUs",
+      "frame": 108,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 20,
+      "video": "msa-iDEgKUs",
+      "frame": 111,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          1
+        ]
+      }
+    },
+    {
+      "index": 21,
+      "video": "goucySLD3Os",
+      "frame": 42,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          null
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 22,
+      "video": "goucySLD3Os",
+      "frame": 45,
+      "assignments": {
+        "full_control": [
+          1,
+          0
+        ],
+        "upper_motion": [
+          1,
+          0
+        ],
+        "upper_appearance": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "index": 23,
+      "video": "goucySLD3Os",
+      "frame": 48,
+      "assignments": {
+        "full_control": [
+          1,
+          0
+        ],
+        "upper_motion": [
+          1,
+          0
+        ],
+        "upper_appearance": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "index": 24,
+      "video": "goucySLD3Os",
+      "frame": 51,
+      "assignments": {
+        "full_control": [
+          0,
+          1
+        ],
+        "upper_motion": [
+          0,
+          1
+        ],
+        "upper_appearance": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "index": 25,
+      "video": "goucySLD3Os",
+      "frame": 54,
+      "assignments": {
+        "full_control": [
+          null,
+          0
+        ],
+        "upper_motion": [
+          1,
+          0
+        ],
+        "upper_appearance": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "index": 26,
+      "video": "goucySLD3Os",
+      "frame": 57,
+      "assignments": {
+        "full_control": [
+          null,
+          0
+        ],
+        "upper_motion": [
+          1,
+          0
+        ],
+        "upper_appearance": [
+          1,
+          null
+        ]
+      }
+    },
+    {
+      "index": 27,
+      "video": "goucySLD3Os",
+      "frame": 60,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          null
+        ],
+        "upper_appearance": [
+          0,
+          null
+        ]
+      }
+    },
+    {
+      "index": 28,
+      "video": "goucySLD3Os",
+      "frame": 63,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          0,
+          null
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 29,
+      "video": "goucySLD3Os",
+      "frame": 66,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          null
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 30,
+      "video": "goucySLD3Os",
+      "frame": 69,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 31,
+      "video": "goucySLD3Os",
+      "frame": 72,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          2
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 32,
+      "video": "goucySLD3Os",
+      "frame": 75,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 33,
+      "video": "goucySLD3Os",
+      "frame": 78,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 34,
+      "video": "goucySLD3Os",
+      "frame": 81,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 35,
+      "video": "goucySLD3Os",
+      "frame": 84,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 36,
+      "video": "goucySLD3Os",
+      "frame": 87,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          1
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 37,
+      "video": "goucySLD3Os",
+      "frame": 90,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          0
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 38,
+      "video": "goucySLD3Os",
+      "frame": 93,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          0
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 39,
+      "video": "goucySLD3Os",
+      "frame": 96,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          0
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 40,
+      "video": "goucySLD3Os",
+      "frame": 99,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          0
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "index": 41,
+      "video": "goucySLD3Os",
+      "frame": 102,
+      "assignments": {
+        "full_control": [
+          null,
+          null
+        ],
+        "upper_motion": [
+          null,
+          0
+        ],
+        "upper_appearance": [
+          null,
+          null
+        ]
+      }
+    }
+  ],
+  "accuracy": null,
+  "expert_review": false
+}

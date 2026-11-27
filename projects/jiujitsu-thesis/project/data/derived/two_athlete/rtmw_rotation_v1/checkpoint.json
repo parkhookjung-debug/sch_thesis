@@ -1,0 +1,52 @@
+{
+  "provenance": {
+    "source_sha256": "eca483a2e80749f8e07fe5554d12f7c671a5298174dbb59e5dc33ded1940fd75",
+    "model_sha256": "bd033156e5104c4f5d2edfe0453e02661e30a2f3da453ec93c8764d561b83054",
+    "box_sha256": "181c2fc84437ad9c0f28dd6b2818cefdd1b4771deb2f17b4d57c3a4911ecbd57",
+    "manifest_sha256": "708027c7791cf2a65e5fb820ee5c2314bac382010b968449b2a92468a5d5e1c8",
+    "baseline_checkpoint_sha256": "bd0e3174daacaa6398eed16d50cd80349d404bd3f901e7e723d80bea17e936f7",
+    "vendor_commit": "03a1693e59e4f7cd84582c0fb30459b3bf18ad42",
+    "planned_frames": [
+      30,
+      120,
+      180
+    ],
+    "rotation_ccw_degrees": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "model_input_wh": [
+      288,
+      384
+    ],
+    "color_order": "RGB",
+    "backend": "onnxruntime_cpu",
+    "metadata_warning": "Archive affine/input_shape says 192x256; actual ONNX graph and postprocess are 288x384. Graph checked at load.",
+    "pipeline_sha256": "87002841cc530cef83d60a8e5922638aef298f90808033a088a6a3d2a88a53bc",
+    "display_score_only": 0.3,
+    "bbox_padding": 1.25,
+    "code_hashes": {
+      "wholebody_rotation_probe.py": "8c30232758fb3ccd9a6e99e5ecdf98bdd3ecb383d11f74c6ef1829653a1b86a5",
+      "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    },
+    "packages": {
+      "numpy": "2.4.6",
+      "opencv-python": "5.0.0.93",
+      "Pillow": "12.3.0",
+      "onnxruntime": "1.30.0",
+      "tqdm": "4.70.1"
+    }
+  },
+  "completed": {
+    "30": "fc9a2ef0d4c4e894d634c72a2e6fe4131f8a274ed19481d66d11e04a43f638d4",
+    "120": "6c390526d767485e235d205673f5b48f3712a1e7ade5cde9686834de32e0acb7",
+    "180": "509756eee8ed5a2d9c5878777aed827acbc71ef926bd4a8263c5ff7614eb2102"
+  },
+  "status": "complete",
+  "artifacts": {
+    "summary.json": "fb206ffef2558a9ec5b41310cacf9cd14f425649e67bd9c55eb55efdff43f865"
+  }
+}

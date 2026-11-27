@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "date": "2026-10-03",
+  "objective": "Single-camera BJJ: athlete-specific knee/ankle tracking and kinematic risk proxies",
+  "scope": "completed development phase; not a scheduled background process",
+  "papers": [
+    {
+      "title": "A Unified Framework for Domain Adaptive Pose Estimation",
+      "venue": "ECCV 2022",
+      "primary_url": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/papers/136930592.pdf",
+      "official_code": "https://github.com/VisionLearningGroup/UDA_PoseEstimation",
+      "reviewed": "primary paper method sections and official code entry",
+      "tested_here": "inspired weak lower-joint cutout and spatial target handling; not full UniFrame",
+      "full_official_reproduction": false
+    },
+    {
+      "title": "Unsupervised Domain Adaptation for Occlusion Resilient Human Pose Estimation",
+      "primary_url": "https://arxiv.org/abs/2501.02773",
+      "reviewed": "arXiv abstract and full HTML; related WACV2026 PDF returned 403",
+      "tested_here": "source-side occlusion augmentation idea; visibility curriculum and pose prior not trained",
+      "full_official_reproduction": false,
+      "bjj_transfer_assumption": "object occlusion benchmark does not establish overlapping-athlete ownership"
+    },
+    {
+      "title": "HamiPose: Hamiltonian Optimization for Unsupervised Domain Adaptive Pose Estimation",
+      "venue": "CVPR 2026",
+      "primary_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_HamiPose_Hamiltonian_Optimization_for_Unsupervised_Domain_Adaptive_Pose_Estimation_CVPR_2026_paper.pdf",
+      "reviewed": "primary search-index abstract; full PDF reopen failed",
+      "tested_here": "none; gradient-conflict method retained as research candidate",
+      "full_official_reproduction": false
+    }
+  ],
+  "new_video_manifest": "config/contact_sources_v1.json",
+  "weak_training_dataset": "ViCoS BJJ; local noncommercial CC BY-NC-SA4.0 experiment",
+  "new_youtube_training": false,
+  "new_independent_ground_truth": false,
+  "conditions_executed": 5,
+  "actual_optimizer_updates_including_replication": 576,
+  "deployment_decision": "not promoted; independent tracking and warning improvement unproven",
+  "next_design_candidate": "earlier target-upper feature conditioning or jointly decoded athlete instances; not yet implemented",
+  "future_intake_requirements": [
+    "Record primary source, license scope, athletes/session/source family and potential duplicates.",
+    "Quarantine unknown-rights video from training and republication.",
+    "Freeze frame sampling and source groups before model outputs.",
+    "Include difficult contact, camera changes, referees, normal non-lock motion and unseen athlete groups.",
+    "Never equate agreement with weak or pseudo labels to independently measured accuracy.",
+    "Keep observed coordinates, uncertain predictions and clinical risk judgments separate."
+  ]
+}

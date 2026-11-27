@@ -1,0 +1,1374 @@
+{
+  "schema_version": 1,
+  "dataset_kind": "ai_visible_ownership_candidates",
+  "label_origin": "user_revision_of_AI_candidate",
+  "annotation_author": "Codex_AI_visual_review",
+  "review_method": "Original twelve 640x360 PNGs inspected individually; approximate visible point regions, not clinical joint centers or expert GT.",
+  "date": "2026-10-03",
+  "independent_ground_truth": false,
+  "identity_verified": false,
+  "training_eligible": false,
+  "coco_pose_export_eligible": false,
+  "split": "ai_weak_train_candidate_only",
+  "independent_accuracy": null,
+  "risk_label": null,
+  "reserved_source_groups": [
+    "giles_instruction_unresolved"
+  ],
+  "frames": [
+    {
+      "id": "w-W0ug7Edag_01199",
+      "video_id": "w-W0ug7Edag",
+      "source_frame_index": 1199,
+      "pts_s": 40.006633,
+      "pose": "seated_entanglement",
+      "image_file": "frames/w-W0ug7Edag_01199.png",
+      "image_sha256": "d4f6a284a9f449e470ee02180367e768894350b5d650f388d617d4a83df77238",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "e23353abf9bbdc87f9363da7a40683bd7f2d629ec38ec7137f166a66e1d08c11",
+      "source_video_sha256": "fe929ce61e0bdc73ccaf287ad91f55d4ed33d9a66e271fa9d64fdcd7866e6a53",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Striped long sleeves, light grey shorts",
+          "head": [
+            150,
+            112
+          ],
+          "torso": [
+            181,
+            230
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "Short sleeves, green trim shorts",
+          "head": [
+            458,
+            65
+          ],
+          "torso": [
+            480,
+            176
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "w-W0ug7Edag_01199_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            160,
+            180
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "user_candidate_edit"
+        },
+        {
+          "id": "w-W0ug7Edag_01199_p01",
+          "owner": null,
+          "kind": "knee",
+          "xy": [
+            297,
+            161
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_01199_p02",
+          "owner": null,
+          "kind": "ankle",
+          "xy": [
+            254,
+            164
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_01199_p03",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_01199_p04",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "w-W0ug7Edag_02999",
+      "video_id": "w-W0ug7Edag",
+      "source_frame_index": 2999,
+      "pts_s": 100.066633,
+      "pose": "seated_entanglement",
+      "image_file": "frames/w-W0ug7Edag_02999.png",
+      "image_sha256": "ab2e2c18f3078149658b95ab5d0c85715d78328f0198cf0618f69cdfba304721",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "e23353abf9bbdc87f9363da7a40683bd7f2d629ec38ec7137f166a66e1d08c11",
+      "source_video_sha256": "fe929ce61e0bdc73ccaf287ad91f55d4ed33d9a66e271fa9d64fdcd7866e6a53",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Striped long sleeves, light grey shorts",
+          "head": [
+            122,
+            104
+          ],
+          "torso": [
+            163,
+            171
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "Short sleeves, green trim shorts",
+          "head": [
+            478,
+            104
+          ],
+          "torso": [
+            440,
+            203
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "w-W0ug7Edag_02999_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            296,
+            211
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_02999_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            328,
+            315
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_02999_p02",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            512,
+            236
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_02999_p03",
+          "owner": null,
+          "kind": "ankle",
+          "xy": [
+            72,
+            290
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_02999_p04",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "w-W0ug7Edag_04799",
+      "video_id": "w-W0ug7Edag",
+      "source_frame_index": 4799,
+      "pts_s": 160.126633,
+      "pose": "inverted_entanglement",
+      "image_file": "frames/w-W0ug7Edag_04799.png",
+      "image_sha256": "759965885198646c75abc31b5aa40f32c63b8314eccab95e74411c85e6fab0a8",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "e23353abf9bbdc87f9363da7a40683bd7f2d629ec38ec7137f166a66e1d08c11",
+      "source_video_sha256": "fe929ce61e0bdc73ccaf287ad91f55d4ed33d9a66e271fa9d64fdcd7866e6a53",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Striped long sleeves, light grey shorts",
+          "head": [
+            338,
+            322
+          ],
+          "torso": [
+            370,
+            253
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "Short sleeves, green trim shorts",
+          "head": [
+            92,
+            66
+          ],
+          "torso": [
+            179,
+            85
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "w-W0ug7Edag_04799_p00",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": [
+            388,
+            77
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_04799_p01",
+          "owner": null,
+          "kind": "knee",
+          "xy": [
+            257,
+            56
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_04799_p02",
+          "owner": null,
+          "kind": "ankle",
+          "xy": [
+            308,
+            45
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_04799_p03",
+          "owner": "A",
+          "kind": "knee",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_04799_p04",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_04799_p05",
+          "owner": "B",
+          "kind": "knee",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "w-W0ug7Edag_06599",
+      "video_id": "w-W0ug7Edag",
+      "source_frame_index": 6599,
+      "pts_s": 220.186633,
+      "pose": "close_entanglement_cropped_head",
+      "image_file": "frames/w-W0ug7Edag_06599.png",
+      "image_sha256": "8e124cb4425382c69913bb90ca0c598906bd41c608bb636e34d62bcdb98556e3",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "e23353abf9bbdc87f9363da7a40683bd7f2d629ec38ec7137f166a66e1d08c11",
+      "source_video_sha256": "fe929ce61e0bdc73ccaf287ad91f55d4ed33d9a66e271fa9d64fdcd7866e6a53",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Striped long sleeves, light grey shorts",
+          "head": [
+            213,
+            151
+          ],
+          "torso": [
+            287,
+            217
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "Short sleeves, green trim shorts",
+          "head": null,
+          "torso": [
+            582,
+            43
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "w-W0ug7Edag_06599_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            491,
+            110
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_06599_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            554,
+            136
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_06599_p02",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": [
+            623,
+            315
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_06599_p03",
+          "owner": null,
+          "kind": "knee",
+          "xy": [
+            540,
+            94
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_06599_p04",
+          "owner": "B",
+          "kind": "knee",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "w-W0ug7Edag_08399",
+      "video_id": "w-W0ug7Edag",
+      "source_frame_index": 8399,
+      "pts_s": 280.246633,
+      "pose": "reclined_entanglement",
+      "image_file": "frames/w-W0ug7Edag_08399.png",
+      "image_sha256": "78214b19153b29aa6db0c64e9a751d1e01ac81cc65e692051d3b168919c36adc",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "e23353abf9bbdc87f9363da7a40683bd7f2d629ec38ec7137f166a66e1d08c11",
+      "source_video_sha256": "fe929ce61e0bdc73ccaf287ad91f55d4ed33d9a66e271fa9d64fdcd7866e6a53",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Striped long sleeves, light grey shorts",
+          "head": [
+            235,
+            79
+          ],
+          "torso": [
+            282,
+            162
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "Short sleeves, green trim shorts",
+          "head": [
+            513,
+            38
+          ],
+          "torso": [
+            517,
+            147
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "w-W0ug7Edag_08399_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            422,
+            171
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_08399_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            438,
+            214
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_08399_p02",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            560,
+            176
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_08399_p03",
+          "owner": null,
+          "kind": "ankle",
+          "xy": [
+            252,
+            188
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_08399_p04",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "w-W0ug7Edag_10199",
+      "video_id": "w-W0ug7Edag",
+      "source_frame_index": 10199,
+      "pts_s": 340.306633,
+      "pose": "reclined_entanglement",
+      "image_file": "frames/w-W0ug7Edag_10199.png",
+      "image_sha256": "f4feff0fcca805bd300f39c01c89b1a243bbaabae81361cb171545b5485cc135",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "e23353abf9bbdc87f9363da7a40683bd7f2d629ec38ec7137f166a66e1d08c11",
+      "source_video_sha256": "fe929ce61e0bdc73ccaf287ad91f55d4ed33d9a66e271fa9d64fdcd7866e6a53",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Striped long sleeves, light grey shorts",
+          "head": [
+            112,
+            203
+          ],
+          "torso": [
+            181,
+            261
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "Short sleeves, green trim shorts",
+          "head": [
+            507,
+            55
+          ],
+          "torso": [
+            491,
+            151
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "w-W0ug7Edag_10199_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            357,
+            188
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_10199_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            422,
+            159
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_10199_p02",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            509,
+            211
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "w-W0ug7Edag_10199_p03",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": [
+            465,
+            318
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "7k9gz9O2CWE_02984",
+      "video_id": "7k9gz9O2CWE",
+      "source_frame_index": 2984,
+      "pts_s": 99.466667,
+      "pose": "separated_seated",
+      "image_file": "frames/7k9gz9O2CWE_02984.png",
+      "image_sha256": "f625a062611a390fa855b798fe396fa1249ecd8c5eeda99ec1d03d85681c2405",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "4cb58155d83207d8fbc3ef4818054b78a490149d37082e4fe55a279536989237",
+      "source_video_sha256": "1ff18a39636afdf54f14028beb42c422d5cebf1a25a2e0608889dd3653ce01ff",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Bald head, grey long sleeves, black blue-trim shorts",
+          "head": [
+            210,
+            132
+          ],
+          "torso": [
+            194,
+            203
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "White long sleeves, black long trousers",
+          "head": [
+            391,
+            149
+          ],
+          "torso": [
+            395,
+            211
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "7k9gz9O2CWE_02984_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            268,
+            249
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_02984_p01",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            239,
+            264
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_02984_p02",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            173,
+            264
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_02984_p03",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            339,
+            217
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_02984_p04",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            419,
+            234
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_02984_p05",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": [
+            330,
+            254
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "7k9gz9O2CWE_07462",
+      "video_id": "7k9gz9O2CWE",
+      "source_frame_index": 7462,
+      "pts_s": 248.733333,
+      "pose": "kneeling_and_seated",
+      "image_file": "frames/7k9gz9O2CWE_07462.png",
+      "image_sha256": "ccc7908dbdd461ddacaa27264279e5490390f6921057999ac6efd59db84c2f37",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "4cb58155d83207d8fbc3ef4818054b78a490149d37082e4fe55a279536989237",
+      "source_video_sha256": "1ff18a39636afdf54f14028beb42c422d5cebf1a25a2e0608889dd3653ce01ff",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Bald head, grey long sleeves, black blue-trim shorts",
+          "head": [
+            208,
+            45
+          ],
+          "torso": [
+            214,
+            128
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "White long sleeves, black long trousers",
+          "head": [
+            387,
+            147
+          ],
+          "torso": [
+            389,
+            211
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "7k9gz9O2CWE_07462_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            182,
+            205
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_07462_p01",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            224,
+            259
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_07462_p02",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            182,
+            312
+          ],
+          "uncertainty_radius_px": 8,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_07462_p03",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            152,
+            247
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_07462_p04",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            405,
+            250
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_07462_p05",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            340,
+            192
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_07462_p06",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": [
+            323,
+            264
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "7k9gz9O2CWE_11939",
+      "video_id": "7k9gz9O2CWE",
+      "source_frame_index": 11939,
+      "pts_s": 397.966667,
+      "pose": "crouched_over_inverted",
+      "image_file": "frames/7k9gz9O2CWE_11939.png",
+      "image_sha256": "fc0bbea5efb27f7f7046d4b537aa59263186ad2fe21d641dc390de09ebf7d90c",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "4cb58155d83207d8fbc3ef4818054b78a490149d37082e4fe55a279536989237",
+      "source_video_sha256": "1ff18a39636afdf54f14028beb42c422d5cebf1a25a2e0608889dd3653ce01ff",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Bald head, grey long sleeves, black blue-trim shorts",
+          "head": [
+            391,
+            144
+          ],
+          "torso": [
+            325,
+            154
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "White long sleeves, black long trousers",
+          "head": [
+            336,
+            286
+          ],
+          "torso": [
+            363,
+            260
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "7k9gz9O2CWE_11939_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            319,
+            210
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_11939_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            278,
+            269
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_11939_p02",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": [
+            246,
+            172
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_11939_p03",
+          "owner": null,
+          "kind": "knee",
+          "xy": [
+            407,
+            228
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_11939_p04",
+          "owner": "B",
+          "kind": "knee",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "7k9gz9O2CWE_16416",
+      "video_id": "7k9gz9O2CWE",
+      "source_frame_index": 16416,
+      "pts_s": 547.2,
+      "pose": "bent_over_grounded",
+      "image_file": "frames/7k9gz9O2CWE_16416.png",
+      "image_sha256": "45128fb22bf2125a3a8773f791ccb83457e994b89aa22dda2b833f450eac43de",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "4cb58155d83207d8fbc3ef4818054b78a490149d37082e4fe55a279536989237",
+      "source_video_sha256": "1ff18a39636afdf54f14028beb42c422d5cebf1a25a2e0608889dd3653ce01ff",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Bald head, grey long sleeves, black blue-trim shorts",
+          "head": [
+            254,
+            151
+          ],
+          "torso": [
+            281,
+            116
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "White long sleeves, black long trousers",
+          "head": [
+            433,
+            227
+          ],
+          "torso": [
+            434,
+            195
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "7k9gz9O2CWE_16416_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            287,
+            155
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_16416_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            241,
+            249
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_16416_p02",
+          "owner": null,
+          "kind": "ankle",
+          "xy": [
+            316,
+            191
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_16416_p03",
+          "owner": null,
+          "kind": "knee",
+          "xy": [
+            372,
+            182
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_16416_p04",
+          "owner": "B",
+          "kind": "knee",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_16416_p05",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "7k9gz9O2CWE_20894",
+      "video_id": "7k9gz9O2CWE",
+      "source_frame_index": 20894,
+      "pts_s": 696.466667,
+      "pose": "standing_over_supine",
+      "image_file": "frames/7k9gz9O2CWE_20894.png",
+      "image_sha256": "796073ff6c3c6c560beb27c4cfff9db20c662f09c78dcf32e3e1cbe34d741e17",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "4cb58155d83207d8fbc3ef4818054b78a490149d37082e4fe55a279536989237",
+      "source_video_sha256": "1ff18a39636afdf54f14028beb42c422d5cebf1a25a2e0608889dd3653ce01ff",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Bald head, grey long sleeves, black blue-trim shorts",
+          "head": [
+            356,
+            91
+          ],
+          "torso": [
+            280,
+            118
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "White long sleeves, black long trousers",
+          "head": [
+            403,
+            249
+          ],
+          "torso": [
+            351,
+            266
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "7k9gz9O2CWE_20894_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            218,
+            209
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_20894_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            200,
+            278
+          ],
+          "uncertainty_radius_px": 10,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_20894_p02",
+          "owner": "B",
+          "kind": "knee",
+          "xy": [
+            304,
+            232
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_20894_p03",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": [
+            263,
+            209
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    },
+    {
+      "id": "7k9gz9O2CWE_25371",
+      "video_id": "7k9gz9O2CWE",
+      "source_frame_index": 25371,
+      "pts_s": 845.7,
+      "pose": "reclined_leg_control",
+      "image_file": "frames/7k9gz9O2CWE_25371.png",
+      "image_sha256": "4e725f80f790c26eba8854a35194eda3cfd1a7a3fcd0bf2ee44227b84272d388",
+      "width": 640,
+      "height": 360,
+      "source_receipt_sha256": "4cb58155d83207d8fbc3ef4818054b78a490149d37082e4fe55a279536989237",
+      "source_video_sha256": "1ff18a39636afdf54f14028beb42c422d5cebf1a25a2e0608889dd3653ce01ff",
+      "leakage_group": "giles_instruction_unresolved",
+      "source_group_independence_verified": false,
+      "people_visible": 2,
+      "referee_visible": false,
+      "training_eligible": false,
+      "usage_permission": "unverified",
+      "athletes": {
+        "A": {
+          "appearance": "Bald head, grey long sleeves, black blue-trim shorts",
+          "head": [
+            134,
+            92
+          ],
+          "torso": [
+            175,
+            137
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        },
+        "B": {
+          "appearance": "White long sleeves, black long trousers",
+          "head": [
+            418,
+            131
+          ],
+          "torso": [
+            391,
+            170
+          ],
+          "identity_scope": "local_visual_hypothesis_not_tracking_GT"
+        }
+      },
+      "points": [
+        {
+          "id": "7k9gz9O2CWE_25371_p00",
+          "owner": "A",
+          "kind": "knee",
+          "xy": [
+            270,
+            155
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_25371_p01",
+          "owner": "A",
+          "kind": "ankle",
+          "xy": [
+            348,
+            126
+          ],
+          "uncertainty_radius_px": 12,
+          "side": "unknown",
+          "status": "visible",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_25371_p02",
+          "owner": null,
+          "kind": "ankle",
+          "xy": [
+            214,
+            149
+          ],
+          "uncertainty_radius_px": 14,
+          "side": "unknown",
+          "status": "owner_uncertain",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_25371_p03",
+          "owner": "B",
+          "kind": "knee",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        },
+        {
+          "id": "7k9gz9O2CWE_25371_p04",
+          "owner": "B",
+          "kind": "ankle",
+          "xy": null,
+          "uncertainty_radius_px": null,
+          "side": "unknown",
+          "status": "withheld",
+          "review_origin": "AI_visual_approximation"
+        }
+      ]
+    }
+  ],
+  "exclusions": [
+    "msa-iDEgKUs",
+    "goucySLD3Os",
+    "7oqDK4kk4-I",
+    "Ob6Jm8cmB_Q",
+    "hC6CdluNUy8",
+    "vghk73Trxtk"
+  ],
+  "exclusion_reason": "Fixed preview samples contain a referee, other people, or severe crops; not admitted to this strict two-person pilot. Not a whole-video rejection.",
+  "source_group_note": "Two videos share an instructor/unresolved pool; not two independent athlete groups.",
+  "seed_sha256": "8e5159e4f3a035d0d4168cb371e90a07ba4f3e6a0d95dbb405f06d9199c50906",
+  "parent_ai_sha256": "4e8be5a41b33100caae8739b1e82fd26a8b1b59dee1e1a59857134b7218dfcfd",
+  "revision_author": "user_candidate_not_expert_GT"
+}

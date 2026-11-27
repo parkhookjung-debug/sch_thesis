@@ -1,0 +1,357 @@
+{
+  "contract": {
+    "plan_sha256": "06b9f5ef6ebbee581ba5c7c972a9be08b948f1d3e137945f2eaa722875121e0c",
+    "model_provenance_sha256": "a5a4ea6dd45bac403dedbcdd2c2aaf0c4a76c2c8f1b363ae6eeb1be01c64062e",
+    "code": {
+      "schp_parts_probe.py": "85303c539f40b3befe7bd0d59d05f417518ec8fd56be07a0c87438f36c368dd8",
+      "schp_inference_adapter.py": "9b3ecafc6c7bfe0c66331048c787e4679e10c6341737b5044086b71eac2dfdfa",
+      "body_part_semantics.py": "5fa045279d3c707349c1be669f64a9cea1b54a86cef79ae107786a3b64775e87",
+      "limb_hypothesis_tracker.py": "69d0fd9fd391af76dda946c2148fd02830ea222a6ab607e17f8bda82f68e1121",
+      "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6",
+      "environment_pose_probe.py": "66585b6e7d5b23eaece41020c726daaf75f2f6361d26615ec51a07977b5da640",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    },
+    "samples": [
+      {
+        "clip": "gym_seated",
+        "index": 0,
+        "task": {
+          "index": 0,
+          "video_id": "w-W0ug7Edag",
+          "clip": "gym_seated",
+          "frame": 1199,
+          "pts_s": 40.006633,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\gym_seated_01199.png",
+          "image_sha256": "d4f6a284a9f449e470ee02180367e768894350b5d650f388d617d4a83df77238"
+        }
+      },
+      {
+        "clip": "gym_seated",
+        "index": 10,
+        "task": {
+          "index": 9,
+          "video_id": "w-W0ug7Edag",
+          "clip": "gym_seated",
+          "frame": 1229,
+          "pts_s": 41.007633,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\gym_seated_01229.png",
+          "image_sha256": "93417bd7202fcdfb8d1844087f70f11f763498604cdac22486fa3557a3b3216d"
+        }
+      },
+      {
+        "clip": "gym_seated",
+        "index": 20,
+        "task": {
+          "index": 19,
+          "video_id": "w-W0ug7Edag",
+          "clip": "gym_seated",
+          "frame": 1259,
+          "pts_s": 42.008633,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\gym_seated_01259.png",
+          "image_sha256": "a5e08f57743bf4b5e124b893a30b93cf7b7f60cc1ada5fc127e79c3ab91a60e0"
+        }
+      },
+      {
+        "clip": "gym_inverted",
+        "index": 0,
+        "task": {
+          "index": 20,
+          "video_id": "7k9gz9O2CWE",
+          "clip": "gym_inverted",
+          "frame": 11939,
+          "pts_s": 397.966667,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\gym_inverted_11939.png",
+          "image_sha256": "fc0bbea5efb27f7f7046d4b537aa59263186ad2fe21d641dc390de09ebf7d90c"
+        }
+      },
+      {
+        "clip": "gym_inverted",
+        "index": 10,
+        "task": {
+          "index": 29,
+          "video_id": "7k9gz9O2CWE",
+          "clip": "gym_inverted",
+          "frame": 11969,
+          "pts_s": 398.966667,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\gym_inverted_11969.png",
+          "image_sha256": "144ee446f117d8ef3243e76eb178931d13ca2938f22bb004410ee768485704c2"
+        }
+      },
+      {
+        "clip": "gym_inverted",
+        "index": 20,
+        "task": {
+          "index": 39,
+          "video_id": "7k9gz9O2CWE",
+          "clip": "gym_inverted",
+          "frame": 11999,
+          "pts_s": 399.966667,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\gym_inverted_11999.png",
+          "image_sha256": "13fe6d876c03bda8a44ff4c01e3e5e957f45f28ad3dad3853b105c3912918c8e"
+        }
+      },
+      {
+        "clip": "competition_referee",
+        "index": 0,
+        "task": {
+          "index": 40,
+          "video_id": "BUsPuOYclnQ",
+          "clip": "competition_referee",
+          "frame": 931,
+          "pts_s": 37.24,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\competition_referee_00931.png",
+          "image_sha256": "479d82fed281010b9e7608423552aea96f2e0e375a4117aebe3b045184e614f6"
+        }
+      },
+      {
+        "clip": "competition_referee",
+        "index": 10,
+        "task": {
+          "index": 49,
+          "video_id": "BUsPuOYclnQ",
+          "clip": "competition_referee",
+          "frame": 961,
+          "pts_s": 38.44,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\competition_referee_00961.png",
+          "image_sha256": "6ac50307794c5b615d276627bb2dbed64da886d8701346ef766cd20c560882d3"
+        }
+      },
+      {
+        "clip": "competition_referee",
+        "index": 20,
+        "task": {
+          "index": 59,
+          "video_id": "BUsPuOYclnQ",
+          "clip": "competition_referee",
+          "frame": 991,
+          "pts_s": 39.64,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\competition_referee_00991.png",
+          "image_sha256": "90feaaf3f8aaf4a5b4b38053cc64cdc1a842146421df2edbab22abd21317f82a"
+        }
+      },
+      {
+        "clip": "competition_merged",
+        "index": 0,
+        "task": {
+          "index": 60,
+          "video_id": "BUsPuOYclnQ",
+          "clip": "competition_merged",
+          "frame": 3726,
+          "pts_s": 149.04,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\competition_merged_03726.png",
+          "image_sha256": "b5595bcfccabae01cc835519c4423a185339c4c5b3fcef7f8c6947ae074555b5"
+        }
+      },
+      {
+        "clip": "competition_merged",
+        "index": 10,
+        "task": {
+          "index": 69,
+          "video_id": "BUsPuOYclnQ",
+          "clip": "competition_merged",
+          "frame": 3756,
+          "pts_s": 150.24,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\competition_merged_03756.png",
+          "image_sha256": "452a3110185c7bac02e3d7a8b565a3ec038d9446369004ce0d206f5b1b57b263"
+        }
+      },
+      {
+        "clip": "competition_merged",
+        "index": 20,
+        "task": {
+          "index": 79,
+          "video_id": "BUsPuOYclnQ",
+          "clip": "competition_merged",
+          "frame": 3786,
+          "pts_s": 151.44,
+          "width": 640,
+          "height": 360,
+          "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\competition_merged_03786.png",
+          "image_sha256": "70db7ae5c887a3c298b2905e081b9ed348b6d96228867d275125274f18e0fd5c"
+        }
+      }
+    ],
+    "taxonomy": [
+      "Background",
+      "Head",
+      "Torso",
+      "Upper Arms",
+      "Lower Arms",
+      "Upper Legs",
+      "Lower Legs"
+    ],
+    "native_input_size": [
+      512,
+      512
+    ],
+    "precision": "float32",
+    "surface_rule": "5 shank interior samples at .15..85; arm>=.6 and leg<.25 incompatible; leg>=.5 supported",
+    "dataset_role": "development_only",
+    "independent_ground_truth": false,
+    "torch_version": "2.11.0+cu128",
+    "numpy_version": "2.4.6",
+    "opencv_version": "5.0.0"
+  },
+  "files": {
+    "schp_parts_probe.py": "85303c539f40b3befe7bd0d59d05f417518ec8fd56be07a0c87438f36c368dd8",
+    "schp_inference_adapter.py": "9b3ecafc6c7bfe0c66331048c787e4679e10c6341737b5044086b71eac2dfdfa",
+    "body_part_semantics.py": "5fa045279d3c707349c1be669f64a9cea1b54a86cef79ae107786a3b64775e87",
+    "limb_hypothesis_tracker.py": "69d0fd9fd391af76dda946c2148fd02830ea222a6ab607e17f8bda82f68e1121",
+    "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6",
+    "environment_pose_probe.py": "66585b6e7d5b23eaece41020c726daaf75f2f6361d26615ec51a07977b5da640",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+    "gym_seated_00.npz": "2b4387f2c14efe4a76e3d638300a3d4e7dcc653dbe9c3019c20a133efed2c4c2",
+    "gym_seated_00.json": "c8ebcaeb699b19179eb6e1c2d09b334a1e2383cdbba723f4655506c7470aad61",
+    "gym_seated_00.png": "5933f76ff99dfde195af89759a8a6cfac05f7185653c5ad9d55bddf0fa327713",
+    "gym_seated_10.npz": "b9315733b131ffdc9994690cd2d2bc32fd07e3cb5480cfe18d9f8edc24fcb5b7",
+    "gym_seated_10.json": "bb53ba5a620af8540bd2813549e6933821a0b2664a44225abe619981a5fb6af3",
+    "gym_seated_10.png": "cfea6520cda342623d11975ec6dd611ce45738f82658f165a8dcfae5c5a19a3b",
+    "gym_seated_20.npz": "4002d21ecee79530ba528cc04b872bddc818bf661d41676ed4f79bb1d7d0594e",
+    "gym_seated_20.json": "943f3e7dfd1d4b563493f082004beb2e7810918db6a485d04e1b91c5020d5893",
+    "gym_seated_20.png": "492a676ffb836b55e9f10c3da13807c641b6d2196f95bb71cd666e7a797d7247",
+    "gym_inverted_00.npz": "a24ba6bc5ce80d89eddc64f8229855bd266d27652508bfd87ac28a057b58dae0",
+    "gym_inverted_00.json": "3054eb3303cce8c28dcdc3791d6ce023f827e1d73ecaafbe8172f3e1af16042e",
+    "gym_inverted_00.png": "d32b9744849d734ad3abd07a288f2e9826d6679b35144d2cdd24327fe37b7e2a",
+    "gym_inverted_10.npz": "66b74056670edeab14be5e879b639e006cb46b152df0962413362f04ec570647",
+    "gym_inverted_10.json": "67773d4871f151fcb65a01effd228b5a0f5d319f5bdc683951d3b4d83745bee7",
+    "gym_inverted_10.png": "46aa9818dbdcf2c6e686c83325a67e800882690a42906fffc0c65f9eb8621218",
+    "gym_inverted_20.npz": "7f7f353f95c8bed556ef659267282bf48b347cd7c00a6c684a1bac49feb0f617",
+    "gym_inverted_20.json": "0c9ad45203a17ef6c16534744f6a8f55f7804d437951867ac1cff11cedfa7301",
+    "gym_inverted_20.png": "966004184ac03bca1e7a05c694369e29fef055ab793472f1e7ff4d3275dffde6",
+    "competition_referee_00.npz": "9181316626f3d5bd25d83aa5ed238a398fcc9144d4d0db56a9b53cb1ab0869d2",
+    "competition_referee_00.json": "7638f93f10966fa527501a35327602a4a477d3c539f1d44ff230c5a3ce9b454a",
+    "competition_referee_00.png": "e719bb7b01bbc23688aa8b95e0f1ecf8cbeb994d1279456250490e12cdf656f2",
+    "competition_referee_10.npz": "d510defcd328d8ad33499ff44d7397589449378a043c2fb6ccb82cf9d971c8bc",
+    "competition_referee_10.json": "da5045e43b37b2f877c6c4c99894872e7b70372252ff0aa0738e28c75c59ab05",
+    "competition_referee_10.png": "4c3976b7a511f613d2f1fdd4771ccd8c62ae74d6cb9c86f628d608b6448fba95",
+    "competition_referee_20.npz": "6ffb02c0d6b1621ba07ddf0b7a370232de5c84dc02637c9f324d4c72b953ecb1",
+    "competition_referee_20.json": "677d742c7a70b82d9acbbd601fc008bc9bcf134734d23c876b95e385c59a7096",
+    "competition_referee_20.png": "990608b706b9c24af7f54ca832bc2d5a64231c01188dd6c11cddaebb63ea3473",
+    "competition_merged_00.npz": "40217de4c1e56cec73b8f651ea95185d2ee6cb36803afdc7a68c8e925916e4c8",
+    "competition_merged_00.json": "0d625ac3c566b505d3128571a2bfe5a1e27186caae3a099144cc7003c66bb6a0",
+    "competition_merged_00.png": "5eedd778d487439a0b9dcc097359b4d06b6345c4eda3eb2a4a1228a2e5a10cc6",
+    "competition_merged_10.npz": "207179c2de08ac792c12119e0f5d9b9cf70cfda97b2a6b123068dfe1dd31af9b",
+    "competition_merged_10.json": "e9366c80055936399162ed62b7198ce461daf856910cc6f161ec3135ecfd4c32",
+    "competition_merged_10.png": "f2b8d6790ae7901d28fcb32e35e0500307a5b87eb344a6ba9a61e78ae9263693",
+    "competition_merged_20.npz": "9d163423747fe72972e6ea4a255d23b39e97624083c050cdf1a1fe6cd038dd0a",
+    "competition_merged_20.json": "419f3013e4a07781df32637faeb08496109521bba3f136f7f405de51f18acb24",
+    "competition_merged_20.png": "662520d008dfdc602f5cce10afa5a7d44caa9f8142569057897c2b75665378fa",
+    "summary.json": "9c4626bc7363d73a8b355b590200dddeec3fcfa38e41356820c1a199df35123f"
+  },
+  "completed": {
+    "gym_seated_00": {
+      "timing_ms": 65.33840000338387,
+      "counts": {
+        "leg_surface_supported_unverified": 7,
+        "indeterminate_surface": 1,
+        "incompatible_arm_surface": 2
+      }
+    },
+    "gym_seated_10": {
+      "timing_ms": 70.56810000358382,
+      "counts": {
+        "leg_surface_supported_unverified": 8,
+        "incompatible_arm_surface": 1,
+        "indeterminate_surface": 1
+      }
+    },
+    "gym_seated_20": {
+      "timing_ms": 72.06520000181627,
+      "counts": {
+        "leg_surface_supported_unverified": 5,
+        "indeterminate_surface": 1,
+        "incompatible_arm_surface": 2
+      }
+    },
+    "gym_inverted_00": {
+      "timing_ms": 70.73800000216579,
+      "counts": {
+        "leg_surface_supported_unverified": 7,
+        "incompatible_arm_surface": 2,
+        "indeterminate_surface": 1
+      }
+    },
+    "gym_inverted_10": {
+      "timing_ms": 65.90950000099838,
+      "counts": {
+        "leg_surface_supported_unverified": 5,
+        "indeterminate_surface": 3
+      }
+    },
+    "gym_inverted_20": {
+      "timing_ms": 68.5996999964118,
+      "counts": {
+        "leg_surface_supported_unverified": 3,
+        "indeterminate_surface": 4,
+        "incompatible_arm_surface": 1
+      }
+    },
+    "competition_referee_00": {
+      "timing_ms": 68.9977000001818,
+      "counts": {
+        "leg_surface_supported_unverified": 8
+      }
+    },
+    "competition_referee_10": {
+      "timing_ms": 67.74510000104783,
+      "counts": {
+        "leg_surface_supported_unverified": 2
+      }
+    },
+    "competition_referee_20": {
+      "timing_ms": 69.88730000011856,
+      "counts": {
+        "leg_surface_supported_unverified": 3
+      }
+    },
+    "competition_merged_00": {
+      "timing_ms": 69.31749999785097,
+      "counts": {
+        "leg_surface_supported_unverified": 2
+      }
+    },
+    "competition_merged_10": {
+      "timing_ms": 69.00700000551296,
+      "counts": {
+        "leg_surface_supported_unverified": 3,
+        "indeterminate_surface": 1
+      }
+    },
+    "competition_merged_20": {
+      "timing_ms": 67.4395000023651,
+      "counts": {
+        "indeterminate_surface": 1,
+        "leg_surface_supported_unverified": 1
+      }
+    }
+  },
+  "status": "complete",
+  "runtime": {
+    "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "strict_state_dict": true,
+    "parameters": 66717246,
+    "adapter": "eval abs(weight)+eps; no training/custom CUDA"
+  }
+}

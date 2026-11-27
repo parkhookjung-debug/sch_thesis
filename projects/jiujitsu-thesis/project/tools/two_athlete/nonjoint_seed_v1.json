@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "label_origin": "AI_visual_local_nonjoint_regions_not_expert_GT",
+  "independent_ground_truth": false,
+  "identity_verified": false,
+  "no_multicamera_fusion": true,
+  "local_noncommercial_only": true,
+  "publisher_license": "CC BY-NC-SA 4.0",
+  "coordinate_space": "640x360 letterbox pixel centers",
+  "negative_meaning": "Only this visibly inspected small patch is not knee or ankle; not a whole-head, torso, or person exclusion rule",
+  "clinical_angles": null,
+  "risk_label": null,
+  "frames": [
+    {"image_id":"0003712","two_athletes_only":true,"visually_checked":true,"regions":[[309,124,5,"head"],[261,207,5,"head"],[250,169,4,"palm"]]},
+    {"image_id":"0008130","two_athletes_only":true,"visually_checked":true,"regions":[[250,183,5,"head"],[283,221,5,"head"],[364,204,4,"palm"]]},
+    {"image_id":"0102694","two_athletes_only":true,"visually_checked":true,"regions":[[318,135,5,"head"],[254,197,5,"head"]]},
+    {"image_id":"0107048","two_athletes_only":true,"visually_checked":true,"regions":[[281,134,5,"head"],[353,129,5,"head"],[363,234,4,"palm"]]},
+    {"image_id":"0204401","two_athletes_only":true,"visually_checked":true,"regions":[[339,88,5,"head"],[298,159,5,"head"],[210,269,4,"palm"]]},
+    {"image_id":"0206961","two_athletes_only":true,"visually_checked":true,"regions":[[210,161,5,"head"],[235,121,5,"head"],[216,250,4,"palm"]]},
+    {"image_id":"0306728","two_athletes_only":true,"visually_checked":true,"regions":[[394,127,5,"head"],[246,145,5,"head"],[387,232,4,"palm"]]},
+    {"image_id":"0506778","two_athletes_only":true,"visually_checked":true,"regions":[[272,116,5,"head"],[400,140,5,"head"],[267,249,4,"palm"]]},
+    {"image_id":"0006626","two_athletes_only":true,"visually_checked":true,"regions":[[365,208,5,"head"],[300,183,5,"head"],[264,240,4,"palm"]]},
+    {"image_id":"0106688","two_athletes_only":true,"visually_checked":true,"regions":[[301,217,5,"head"],[277,186,5,"head"]]},
+    {"image_id":"0206228","two_athletes_only":true,"visually_checked":true,"regions":[[223,132,5,"head"],[295,167,5,"head"],[392,243,4,"palm"]]},
+    {"image_id":"0305385","two_athletes_only":true,"visually_checked":true,"regions":[[274,139,5,"head"],[356,154,5,"head"]]},
+    {"image_id":"0405632","two_athletes_only":true,"visually_checked":true,"regions":[[320,141,5,"head"],[255,194,5,"head"],[394,165,4,"palm"]]},
+    {"image_id":"0505627","two_athletes_only":true,"visually_checked":true,"regions":[[357,131,5,"head"],[217,174,5,"head"]]}
+  ],
+  "external_diagnostics": {
+    "role": "external_development_only_never_optimizer",
+    "independent_ground_truth": false,
+    "usage_permission": "unverified_training_blocked",
+    "regions": [
+      {"index":2,"regions":[[188,129,8,"head"],[457,82,8,"head"]]},
+      {"index":11,"regions":[[189,127,8,"head"],[482,79,8,"head"]]},
+      {"index":20,"regions":[[189,130,8,"head"],[443,91,8,"head"]]},
+      {"index":23,"regions":[[382,133,8,"head"],[333,279,8,"head"]]},
+      {"index":32,"regions":[[366,94,8,"head"],[331,264,8,"head"]]},
+      {"index":41,"regions":[[354,85,8,"head"],[315,238,8,"head"]]}
+    ]
+  }
+}

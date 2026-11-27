@@ -1,0 +1,277 @@
+......................................................................................................................................................................................................EEEEEEEE........................................EEEEEE..............................................................................................................................................................................................................E......E.E...D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet_coam.py:604: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet.py:603: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet_coam.py:604: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\transpose_h.py:707: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+......D:\Assign\JIUJITSU\data\derived\two_athlete\vendor\BUCTD\lib\models\pose_hrnet_coam.py:604: SyntaxWarning: "is" with a literal. Did you mean "=="?
+  or self.pretrained_layers[0] is '*':
+...........EE.........
+======================================================================
+ERROR: test_atomic_history (test_heel_setup_video_v1.Server.test_atomic_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpj2u75w3m\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpj2u75w3m\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_bad_access (test_heel_setup_video_v1.Server.test_bad_access)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmprmfbfm_x\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmprmfbfm_x\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_conflict (test_heel_setup_video_v1.Server.test_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpa7zh4sop\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpa7zh4sop\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_csrf_required (test_heel_setup_video_v1.Server.test_csrf_required)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpwxot_693\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpwxot_693\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_no_prediction_route (test_heel_setup_video_v1.Server.test_no_prediction_route)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpwcnsohzo\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpwcnsohzo\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_raw_only_status (test_heel_setup_video_v1.Server.test_raw_only_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpc6nwghqh\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpc6nwghqh\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_slots_separate (test_heel_setup_video_v1.Server.test_slots_separate)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpavp04inm\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpavp04inm\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_tamper (test_heel_setup_video_v1.Server.test_tamper)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_heel_setup_video_v1.py", line 139, in setUp
+    self.store=Store(packet,self.root/'reviews');self.server=make_server(self.store,0);self.thread=threading.Thread(target=self.server.serve_forever,daemon=True);self.thread.start();self.base=f'http://127.0.0.1:{self.server.server_port}'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 32, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank_review(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\heel_setup_interval_server_v1.py", line 55, in commit
+    os.replace(tmp,d/'head.json');return self.load(slot)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpi5nkyl9m\\reviews\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpi5nkyl9m\\reviews\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_http_access_boundaries (test_small_expert_review_v1.StoreTests.test_http_access_boundaries)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 129, in setUp
+    self.store=Store(self.packet_path,self.root/'store')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 46, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 69, in commit
+    os.replace(temporary,d/'head.json')
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpcll1i5kw\\store\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpcll1i5kw\\store\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_optimistic_conflict (test_small_expert_review_v1.StoreTests.test_optimistic_conflict)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 129, in setUp
+    self.store=Store(self.packet_path,self.root/'store')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 46, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 69, in commit
+    os.replace(temporary,d/'head.json')
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpqqay0_y5\\store\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpqqay0_y5\\store\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_packet_mutation_rejected (test_small_expert_review_v1.StoreTests.test_packet_mutation_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 129, in setUp
+    self.store=Store(self.packet_path,self.root/'store')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 46, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 69, in commit
+    os.replace(temporary,d/'head.json')
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpnot1r8r3\\store\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpnot1r8r3\\store\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_save_and_reload (test_small_expert_review_v1.StoreTests.test_save_and_reload)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 129, in setUp
+    self.store=Store(self.packet_path,self.root/'store')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 46, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 69, in commit
+    os.replace(temporary,d/'head.json')
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpqea3hgui\\store\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpqea3hgui\\store\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_separate_blank_heads (test_small_expert_review_v1.StoreTests.test_separate_blank_heads)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 129, in setUp
+    self.store=Store(self.packet_path,self.root/'store')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 46, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 69, in commit
+    os.replace(temporary,d/'head.json')
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpoi9bu_zv\\store\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpoi9bu_zv\\store\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_tamper_rejected (test_small_expert_review_v1.StoreTests.test_tamper_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_small_expert_review_v1.py", line 129, in setUp
+    self.store=Store(self.packet_path,self.root/'store')
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 46, in __init__
+    if not (d/'head.json').exists():self.commit(s,blank(self.packet,s),None)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\small_expert_review_app\server.py", line 69, in commit
+    os.replace(temporary,d/'head.json')
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpmdmlht1i\\store\\reviewer_1\\head.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpmdmlht1i\\store\\reviewer_1\\head.json'
+
+======================================================================
+ERROR: test_changed_checkpoint_rejected (test_buctd_core.BuctdTests.test_changed_checkpoint_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_buctd_core.py", line 74, in test_changed_checkpoint_rejected
+    checkpoint(Path(d),{'a':1})
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\buctd_experiment.py", line 53, in checkpoint
+    atomic_json(p, cp)
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\recovery_probe.py", line 32, in atomic_json
+    os.replace(temporary, path)
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpxsudsiad\\checkpoint.json.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpxsudsiad\\checkpoint.json'
+
+======================================================================
+ERROR: test_prefix_not_skipped (test_buctd_core.BuctdTests.test_prefix_not_skipped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_buctd_core.py", line 81, in test_prefix_not_skipped
+    cp=checkpoint(f,{'a':1})
+       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\buctd_experiment.py", line 53, in checkpoint
+    atomic_json(p, cp)
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\recovery_probe.py", line 32, in atomic_json
+    os.replace(temporary, path)
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmprmjm6hdk\\checkpoint.json.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmprmjm6hdk\\checkpoint.json'
+
+======================================================================
+ERROR: test_resume_preserves_prefix (test_buctd_core.BuctdTests.test_resume_preserves_prefix)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_buctd_core.py", line 88, in test_resume_preserves_prefix
+    cp=checkpoint(f,{'a':1})
+       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\buctd_experiment.py", line 53, in checkpoint
+    atomic_json(p, cp)
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\recovery_probe.py", line 32, in atomic_json
+    os.replace(temporary, path)
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmp51am9qop\\checkpoint.json.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmp51am9qop\\checkpoint.json'
+
+======================================================================
+ERROR: test_changed_result_rejected (test_buctd_audit.AuditTests.test_changed_result_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_buctd_audit.py", line 101, in test_changed_result_rejected
+    atomic_json(f/'frame_000.json',dict(x=1))
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\recovery_probe.py", line 32, in atomic_json
+    os.replace(temporary, path)
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpw_h9ixym\\frame_000.json.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpw_h9ixym\\frame_000.json'
+
+======================================================================
+ERROR: test_incomplete_prefix_rejected (test_buctd_audit.AuditTests.test_incomplete_prefix_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\test_buctd_audit.py", line 94, in test_incomplete_prefix_rejected
+    atomic_json(f/'checkpoint.json',dict(status='complete',completed=[0],files={}))
+  File "C:\Users\parkh\Documents\ChatGPT\������ ����\recovery_probe.py", line 32, in atomic_json
+    os.replace(temporary, path)
+PermissionError: [WinError 5] �׼����� �źεǾ����ϴ�: 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpehzhq7e9\\checkpoint.json.tmp' -> 'C:\\Users\\parkh\\AppData\\Local\\Packages\\sandbox.{fc4e7d06-7468-4b89-8ea4-ea1e2149d20c}\\AC\\Temp\\tmpehzhq7e9\\checkpoint.json'
+
+----------------------------------------------------------------------
+Ran 499 tests in 4.104s
+
+FAILED (errors=19)

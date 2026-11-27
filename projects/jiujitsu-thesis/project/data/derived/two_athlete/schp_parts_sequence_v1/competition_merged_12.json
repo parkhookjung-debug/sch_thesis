@@ -1,0 +1,133 @@
+{
+  "task": {
+    "index": 71,
+    "video_id": "BUsPuOYclnQ",
+    "clip": "competition_merged",
+    "frame": 3762,
+    "pts_s": 150.48,
+    "width": 640,
+    "height": 360,
+    "image": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\upper_sequence_frames_v1\\competition_merged_03762.png",
+    "image_sha256": "5dfe82c9e9813e7bf06be6cc56cca127f9ed7e371b03ec3eae50a85993157301"
+  },
+  "source_result_sha256": "5805ae45c3133b15cf2e4d2160cc26bf73df057a41e08f27b95817d8c1174ce0",
+  "chains": [
+    {
+      "group_index": 0,
+      "side": "left",
+      "source_index": 0,
+      "points": {
+        "11": [
+          324.0223693847656,
+          86.21723937988281
+        ],
+        "13": [
+          350.1539306640625,
+          38.898193359375
+        ],
+        "15": [
+          390.0208435058594,
+          28.12109375
+        ]
+      },
+      "scores": {
+        "11": 0.9905714988708496,
+        "13": 0.9930063486099243,
+        "15": 0.992530107498169
+      },
+      "evidence": {
+        "status": "incompatible_arm_surface",
+        "mean_mass": {
+          "arm": 0.778938450253379,
+          "leg": 0.11392693372413192
+        },
+        "sample_points": [
+          [
+            356.133967590332,
+            37.28162841796875
+          ],
+          [
+            363.1106773376465,
+            35.395635986328124
+          ],
+          [
+            370.08738708496094,
+            33.5096435546875
+          ],
+          [
+            377.06409683227537,
+            31.623651123046876
+          ],
+          [
+            384.04080657958986,
+            29.737658691406253
+          ]
+        ],
+        "identity_verified": false,
+        "visibility_verified": false,
+        "measurement_eligible": false,
+        "note": "Visible surface may be an occluder; leg support does not establish ownership."
+      }
+    },
+    {
+      "group_index": 0,
+      "side": "right",
+      "source_index": 0,
+      "points": {
+        "12": [
+          386.7091064453125,
+          98.93036651611328
+        ],
+        "14": [
+          390.83245849609375,
+          46.76792907714844
+        ],
+        "16": [
+          431.9612731933594,
+          38.98991394042969
+        ]
+      },
+      "scores": {
+        "12": 0.9928957223892212,
+        "14": 0.996026873588562,
+        "16": 0.9931232929229736
+      },
+      "evidence": {
+        "status": "leg_surface_supported_unverified",
+        "mean_mass": {
+          "arm": 0.12582719005904436,
+          "leg": 0.6349171693680349
+        },
+        "sample_points": [
+          [
+            397.0017807006836,
+            45.601226806640625
+          ],
+          [
+            404.1993232727051,
+            44.240074157714844
+          ],
+          [
+            411.39686584472656,
+            42.87892150878906
+          ],
+          [
+            418.594408416748,
+            41.51776885986328
+          ],
+          [
+            425.79195098876954,
+            40.1566162109375
+          ]
+        ],
+        "identity_verified": false,
+        "visibility_verified": false,
+        "measurement_eligible": false,
+        "note": "Visible surface may be an occluder; leg support does not establish ownership."
+      }
+    }
+  ],
+  "timing_ms": 65.71559999429155,
+  "accuracy": null,
+  "model_output_is_ground_truth": false
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "reviewer_kind": "AI_developer_visual_screen_not_expert_ground_truth",
+  "coordinates_edited": false,
+  "optimization_authorized": false,
+  "independent_ground_truth": false,
+  "harmony": {
+    "source_checkpoint_sha256": "299ebed0f21a435b06cd7631c81de9455e5c95d0b368b02c0e3dad144a5fd512",
+    "all_24_body_previews_inspected": true,
+    "standing_or_crouching_indices": [0, 1, 2, 3, 4, 5, 7, 8, 10, 11, 13, 14, 16, 17, 18, 19, 21, 22, 23],
+    "floor_support_or_transition_indices": [6, 9, 12, 15, 20],
+    "more_relevant_ground_contact_indices": [12, 15],
+    "heel_hook_specific_examples_confirmed": 0,
+    "notes": "Fixed 24-image sample only, not an exhaustive archive judgment. Projection coordinates include occluded anatomy without visibility flags. aria01/aria02 are source-local identities and can correspond to different clothing across sequences. Do not pool them into global athlete identities. Use this packet for source inspection; no approved training or independent validation."
+  },
+  "vicos": {
+    "source_audit_sha256": "4c9179ef51a7596cdd03977cca2e419139cbe6c42beb2b979b0895e729c6b023",
+    "all_6_previews_inspected_at_full_size": true,
+    "mask_only_candidate_ids": ["0004976", "0008130", "0106471", "0206439", "0206961", "0301625"],
+    "prior_point_ownership_holds_preserved": ["0303966", "0401994", "0403685", "0404316", "0406388", "0502246", "0503106", "0504409"],
+    "notes": "All six show ground contact with wrapped legs, mostly closed-guard-like positions, not confirmed Heel Hook examples. Preserved 174 body / 66 lower weak-selected points and original reasons. Mask failure exclusion is separated from point-quality approval. Hidden hips/knees and near-coincident limbs are not newly certified; do not automatically restore every point to training."
+  }
+}

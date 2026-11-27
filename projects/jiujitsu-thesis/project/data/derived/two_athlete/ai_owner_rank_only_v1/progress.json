@@ -1,0 +1,76 @@
+{
+  "provenance": {
+    "contract": {
+      "base": {
+        "cache_progress_sha256": "7bfc8cb1e3494e62134249e8526f9bfe760e6657d99333b19c010a842047e460",
+        "prepared_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+        "publisher_source": {
+          "packet_sha256": "2f1d93f0f7c72e63b794e2cbb51f0fa3331c1039265da5669944450a0a7494b5",
+          "review_sha256": "7bb763706639359dea850a5e74fe1d409437b8996e6c9b2ef7d8e0592304d418",
+          "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1"
+        },
+        "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+        "model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa"
+      },
+      "labels_sha256": "1295612b8fe21420d423d4af4a43e2da49908a9368bc41cde90d597436348a6a",
+      "settings": {
+        "seed": 10031,
+        "steps": 120,
+        "adapter_lr": 0.0001,
+        "checkpoint_every": 20,
+        "anchor_weight": 0.1,
+        "ownership_weight": 0.1,
+        "ownership_margin": 0.1,
+        "minimum_rival_separation_heatmap_px": 6.0,
+        "grad_clip": 1.0,
+        "input_conditions": "publisher upper 0..10 only, existing frozen cache",
+        "output": "unordered knee and ankle evidence, not COCO17 anatomical pose",
+        "independent_accuracy": null,
+        "automatic_deployment": false
+      },
+      "code": {
+        "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+        "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+        "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+        "ai_owner_inspect.py": "4072329ea91ba1ba43da302059891ab0a6c3d2ff16c53ce1e7f366fd0f8eb5b2",
+        "ai_owner_seed_v1.json": "1295612b8fe21420d423d4af4a43e2da49908a9368bc41cde90d597436348a6a"
+      },
+      "original_cache_code": {
+        "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+        "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+        "buctd_domain_model.py": "f94174418768bd95097dff367f9e99d825426743ce68a232f8e2772760df057b"
+      },
+      "label_summary": {
+        "images": 8,
+        "video_sequences": 5,
+        "visible_AI_regions": 34,
+        "owner_uncertain_excluded": 9,
+        "independent_subject_groups_verified": false,
+        "independent_ground_truth": false
+      },
+      "independent_ground_truth": false,
+      "local_noncommercial_only": true,
+      "automatic_deployment": false
+    },
+    "source_prepared_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+    "code_sha256": "2381d5ea9cc35834f7e7fa44a76df7c595aa4b0f89bb331f6d767aed3be05099",
+    "arm": "AI_rank_only",
+    "exploratory_after_first_control_result": true,
+    "position_fit_weight": 0.0,
+    "teacher_anchor": "entire map"
+  },
+  "status": "complete",
+  "step": 120,
+  "files": {
+    "state_020.pt": "0bc2da0e86e8f6860e46bf320b34e1e6321a447c6a937b3ed286548a504df113",
+    "state_040.pt": "73229f36cdef814fdbccbac0e20cc4a01f5e43fc625f590e1718b60f3c5ce8c1",
+    "state_060.pt": "e86087b2c82324b60cbcc6a558eb63b35adf6dd71d452fb383b58567ca8d8977",
+    "state_080.pt": "e5892d21e8a0451393c7fee4af5e1366899908581817b160ef41a83eb6b8d29a",
+    "state_100.pt": "21c01e1634d1c77667517cfbc829234ad5b3958a103676ca9d467fe4726701ff",
+    "state_120.pt": "4ff97665f613e98d1dbb4e0f81388d0a35fd5b4cf0fceb928585ba4ab1cc9d60"
+  },
+  "state_file": "state_120.pt",
+  "initial_fingerprint": "6d41ddf28e5f87b24ddb0c5208118f1b7e329060ceeeadfdebd5f1c11997ecb2",
+  "final_fingerprint": "1c5000252c3421d70b0e314fa7753341bd7158cef11c4fbed045b9a8817f6e66",
+  "frozen_base_fingerprint": "049049d53f9b0e7d899b5c1a505a3caa607495c60face6bbd00834c32f994ca5"
+}

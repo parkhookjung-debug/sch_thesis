@@ -1,0 +1,19 @@
+{
+  "review_type": "developer_visual_audit",
+  "not_independent_ground_truth": true,
+  "run": "pose_reacquisition_v1",
+  "observations": [
+    {
+      "source_frame_index": 30,
+      "observation": "Both foreground competitors have recognizable detection boxes in both views; background detections persist. Anatomical assignment was not verified.",
+      "evidence": "frame_00030.jpg",
+      "scope": "Single inspected sample, not athlete recall"
+    },
+    {
+      "source_frame_index": 120,
+      "observation": "Full-frame output does not separately capture both rolling foreground competitors. Pair-ROI output contains partial/overlapping foreground boxes and does not establish two correctly assigned athlete poses.",
+      "evidence": ["frame_00120.jpg", "raw_review/frames/00120.png", "frame_00120.json"],
+      "scope": "Developer visual review; no expert ground-truth boxes or keypoints"
+    }
+  ]
+}

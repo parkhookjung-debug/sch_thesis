@@ -1,0 +1,52 @@
+{
+  "selected": [
+    {
+      "clip": "gym_seated",
+      "frame": 1220,
+      "source_sheet": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\limb_parts_ablation_v1\\gym_seated_2.jpg",
+      "source_sha256": "e44409399b4100c6036150a149d50b9b04a6c7b98e82b4f8e0f83f908ec4d232",
+      "output": "gym_seated_1220.png",
+      "output_sha256": "b9bb70617aeab065a604c7a8a9651a074c00da6c4e5eea196e2f363079185684",
+      "developer_observation": "Candidate count 2 -> 3. Extra chain is NOT independently validated.",
+      "independent_reference": false,
+      "accuracy": null
+    },
+    {
+      "clip": "gym_seated",
+      "frame": 1259,
+      "source_sheet": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\limb_parts_ablation_v1\\gym_seated_3.jpg",
+      "source_sha256": "897a5e385749e2e7568484ffe760d6c39ad0be5aa6349af39cebfe6f1e8e2263",
+      "output": "gym_seated_1259.png",
+      "output_sha256": "0e6a897be1938c4358ad1feefeb40d8d4ec58bd99a21eb23bcbfe30f6b7d684c",
+      "developer_observation": "Candidate count 2 -> 3. Hip attachment remains visually questionable.",
+      "independent_reference": false,
+      "accuracy": null
+    },
+    {
+      "clip": "gym_inverted",
+      "frame": 11951,
+      "source_sheet": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\limb_parts_ablation_v1\\gym_inverted_1.jpg",
+      "source_sha256": "cb46ab1bea08bddf3f5529e621bcf707d46c1a1db305690a2656f5f4c724d8fe",
+      "output": "gym_inverted_11951.png",
+      "output_sha256": "ecc399900faf83f94d1ddbde8733726e3822a9094344c6042532a4d54a700662",
+      "developer_observation": "Candidate count 3 -> 2. Removed hypothesis is NOT proven erroneous.",
+      "independent_reference": false,
+      "accuracy": null
+    },
+    {
+      "clip": "competition_merged",
+      "frame": 3756,
+      "source_sheet": "D:\\Assign\\JIUJITSU\\data\\derived\\two_athlete\\limb_parts_ablation_v1\\competition_merged_2.jpg",
+      "source_sha256": "9a6aff3a949a2c95721d771fcdd5aa605136f31d24a9061955ad591ba97aa167",
+      "output": "competition_merged_3756.png",
+      "output_sha256": "6fa1e44592e628560beba43fec0729ad996fcf9ec8c53dc51dd2994646c42389",
+      "developer_observation": "0 -> 0 chains. Referee/merged-athlete separation still fails.",
+      "independent_reference": false,
+      "accuracy": null
+    }
+  ],
+  "code_sha256": "a8edc1ad445f7d33794d423ac889c9d934c453f040b725219bab06ecfd9306b8",
+  "complete_parts_contact_sheets_inspected": 12,
+  "observations": 84,
+  "interpretation": "Added or removed chains are not automatically improvements. Body parsing can also hallucinate parts."
+}

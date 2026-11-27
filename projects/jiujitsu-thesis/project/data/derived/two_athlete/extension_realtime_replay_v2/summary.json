@@ -1,0 +1,75 @@
+{
+  "clips": {
+    "gym_seated": {
+      "processed": 16,
+      "dropped": 5,
+      "pipeline_median_ms": 134.96164999924076,
+      "pipeline_p95_ms": 160.17127499981143,
+      "age_p95_ms": 230.1430499998034,
+      "shadow_events": 1,
+      "operational_events": 0,
+      "stage_mean_ms": {
+        "preprocess": 1.3089250003304187,
+        "inference": 132.48579999981303,
+        "decode": 0.5629124998449697,
+        "group": 1.2291875004848407,
+        "tracking": 0.24388124938923283,
+        "warning": 0.21366250030041556
+      }
+    },
+    "gym_inverted": {
+      "processed": 15,
+      "dropped": 6,
+      "pipeline_median_ms": 143.98219999930006,
+      "pipeline_p95_ms": 156.1231299987412,
+      "age_p95_ms": 226.88204999888058,
+      "shadow_events": 1,
+      "operational_events": 0,
+      "stage_mean_ms": {
+        "preprocess": 1.8631866662569034,
+        "inference": 138.75074000025052,
+        "decode": 0.3698266666712395,
+        "group": 0.9221799994217387,
+        "tracking": 0.81190000079611,
+        "warning": 0.2847066660857915
+      }
+    },
+    "competition_referee": {
+      "processed": 20,
+      "dropped": 1,
+      "pipeline_median_ms": 133.64309999997204,
+      "pipeline_p95_ms": 141.8749749978815,
+      "age_p95_ms": 240.50411999879344,
+      "shadow_events": 0,
+      "operational_events": 0,
+      "stage_mean_ms": {
+        "preprocess": 1.472595000086585,
+        "inference": 127.98383499994088,
+        "decode": 0.3135450002446305,
+        "group": 0.8944149998569628,
+        "tracking": 0.335359999735374,
+        "warning": 0.25755500046216184
+      }
+    },
+    "competition_merged": {
+      "processed": 20,
+      "dropped": 1,
+      "pipeline_median_ms": 129.81310000031954,
+      "pipeline_p95_ms": 151.02015500033303,
+      "age_p95_ms": 228.4621249991261,
+      "shadow_events": 0,
+      "operational_events": 0,
+      "stage_mean_ms": {
+        "preprocess": 1.3964799998575472,
+        "inference": 128.97700000048644,
+        "decode": 0.25658999948063865,
+        "group": 0.4537850007181987,
+        "tracking": 0.15402999943034956,
+        "warning": 0.1258950002011261
+      }
+    }
+  },
+  "scope": "Predecoded video-paced samples; preprocess/inference/group/tracking/shadow-warning included. Camera/decode/render/audio excluded.",
+  "live_camera_tested": false,
+  "accuracy": null
+}

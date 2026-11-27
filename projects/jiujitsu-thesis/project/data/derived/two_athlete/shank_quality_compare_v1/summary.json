@@ -1,0 +1,121 @@
+{
+  "weak": {
+    "easy_train_clean/floor_only": {
+      "weak_points": 124,
+      "emitted_weak_points": 80,
+      "within4_including_withheld_as_miss": 76
+    },
+    "easy_train_clean/quality_score": {
+      "weak_points": 124,
+      "emitted_weak_points": 92,
+      "within4_including_withheld_as_miss": 87
+    },
+    "easy_train_clean/torso_score": {
+      "weak_points": 124,
+      "emitted_weak_points": 86,
+      "within4_including_withheld_as_miss": 82
+    },
+    "easy_train_synthetic/floor_only": {
+      "weak_points": 124,
+      "emitted_weak_points": 74,
+      "within4_including_withheld_as_miss": 70
+    },
+    "easy_train_synthetic/quality_score": {
+      "weak_points": 124,
+      "emitted_weak_points": 74,
+      "within4_including_withheld_as_miss": 69
+    },
+    "easy_train_synthetic/torso_score": {
+      "weak_points": 124,
+      "emitted_weak_points": 82,
+      "within4_including_withheld_as_miss": 76
+    },
+    "hard_train_clean/floor_only": {
+      "weak_points": 88,
+      "emitted_weak_points": 40,
+      "within4_including_withheld_as_miss": 39
+    },
+    "hard_train_clean/quality_score": {
+      "weak_points": 88,
+      "emitted_weak_points": 34,
+      "within4_including_withheld_as_miss": 34
+    },
+    "hard_train_clean/torso_score": {
+      "weak_points": 88,
+      "emitted_weak_points": 40,
+      "within4_including_withheld_as_miss": 40
+    },
+    "hard_train_synthetic/floor_only": {
+      "weak_points": 88,
+      "emitted_weak_points": 26,
+      "within4_including_withheld_as_miss": 25
+    },
+    "hard_train_synthetic/quality_score": {
+      "weak_points": 88,
+      "emitted_weak_points": 20,
+      "within4_including_withheld_as_miss": 20
+    },
+    "hard_train_synthetic/torso_score": {
+      "weak_points": 88,
+      "emitted_weak_points": 34,
+      "within4_including_withheld_as_miss": 33
+    },
+    "holdout_same_athletes_clean/floor_only": {
+      "weak_points": 28,
+      "emitted_weak_points": 20,
+      "within4_including_withheld_as_miss": 20
+    },
+    "holdout_same_athletes_clean/quality_score": {
+      "weak_points": 28,
+      "emitted_weak_points": 20,
+      "within4_including_withheld_as_miss": 19
+    },
+    "holdout_same_athletes_clean/torso_score": {
+      "weak_points": 28,
+      "emitted_weak_points": 24,
+      "within4_including_withheld_as_miss": 23
+    },
+    "holdout_same_athletes_synthetic/floor_only": {
+      "weak_points": 28,
+      "emitted_weak_points": 14,
+      "within4_including_withheld_as_miss": 13
+    },
+    "holdout_same_athletes_synthetic/quality_score": {
+      "weak_points": 28,
+      "emitted_weak_points": 18,
+      "within4_including_withheld_as_miss": 16
+    },
+    "holdout_same_athletes_synthetic/torso_score": {
+      "weak_points": 28,
+      "emitted_weak_points": 22,
+      "within4_including_withheld_as_miss": 18
+    }
+  },
+  "video": {
+    "floor_only": {
+      "accepted_shanks": 10,
+      "frames_with_two_conditional_people": 1,
+      "duplicate_pairs": 0
+    },
+    "quality_score": {
+      "accepted_shanks": 5,
+      "frames_with_two_conditional_people": 0,
+      "duplicate_pairs": 0
+    },
+    "torso_score": {
+      "accepted_shanks": 12,
+      "frames_with_two_conditional_people": 1,
+      "duplicate_pairs": 0
+    }
+  },
+  "independent_accuracy": null,
+  "risk_validation": null,
+  "new_pose_forwards": 0,
+  "new_pose_training_updates": 0,
+  "new_small_scorer_fits": 30,
+  "new_videos": 0,
+  "video_frames": 21,
+  "weak_views": 64,
+  "automatic_deployment": false,
+  "scope": "Fixed pose-training weak images and 2 same-athlete holdout images; YouTube evaluation only"
+}

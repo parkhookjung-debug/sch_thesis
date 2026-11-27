@@ -1,0 +1,90 @@
+{
+  "scope": {
+    "gym_seated": "w-W0ug7Edag",
+    "gym_inverted": "7k9gz9O2CWE"
+  },
+  "observations": 42,
+  "initial_withheld": 4,
+  "training_updates": 0,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "conditions": {
+    "gym_seated": {
+      "no_mask": {
+        "predicted_pairs": 19,
+        "target_slots": 38,
+        "in_image_knee_ankle": 152,
+        "model_visible_present_lower": 100,
+        "near_same_named_lower": 0,
+        "median_own_upper_px": 4.606616086121743,
+        "backbone_forwards": 38,
+        "median_model_batch_seconds": 0.20122220000484958
+      },
+      "upper_mask": {
+        "predicted_pairs": 19,
+        "target_slots": 38,
+        "in_image_knee_ankle": 152,
+        "model_visible_present_lower": 75,
+        "near_same_named_lower": 0,
+        "median_own_upper_px": 4.70012665178489,
+        "backbone_forwards": 38,
+        "median_model_batch_seconds": 0.21535050000238698
+      },
+      "visibility_mask": {
+        "predicted_pairs": 19,
+        "target_slots": 38,
+        "in_image_knee_ankle": 152,
+        "model_visible_present_lower": 74,
+        "near_same_named_lower": 0,
+        "median_own_upper_px": 4.6717086693060095,
+        "backbone_forwards": 38,
+        "median_model_batch_seconds": 0.21165389999805484
+      }
+    },
+    "gym_inverted": {
+      "no_mask": {
+        "predicted_pairs": 19,
+        "target_slots": 38,
+        "in_image_knee_ankle": 152,
+        "model_visible_present_lower": 152,
+        "near_same_named_lower": 1,
+        "median_own_upper_px": 5.668445623169843,
+        "backbone_forwards": 38,
+        "median_model_batch_seconds": 0.20601359999272972
+      },
+      "upper_mask": {
+        "predicted_pairs": 19,
+        "target_slots": 38,
+        "in_image_knee_ankle": 152,
+        "model_visible_present_lower": 145,
+        "near_same_named_lower": 1,
+        "median_own_upper_px": 5.958382980660044,
+        "backbone_forwards": 38,
+        "median_model_batch_seconds": 0.21168130000296514
+      },
+      "visibility_mask": {
+        "predicted_pairs": 19,
+        "target_slots": 38,
+        "in_image_knee_ankle": 152,
+        "model_visible_present_lower": 145,
+        "near_same_named_lower": 3,
+        "median_own_upper_px": 5.894702626189522,
+        "backbone_forwards": 38,
+        "median_model_batch_seconds": 0.21272599999792874
+      }
+    }
+  },
+  "stage_sha256": {
+    "baseline": "30c49e2e31b70a3a73493fe218785543489d10126bd5075584aba90975c4f6a2",
+    "sam": "929a783c97414b5c07d510cc5a4a1e8a358b1153932824700fa88994ac43f8db",
+    "masked": "d20133eb2f0c236828bf980d4665a620d42c6b259bb4f443cad8d4491e434264"
+  },
+  "examples": [
+    "compare_gym_seated_1205.jpg",
+    "compare_gym_seated_1229.jpg",
+    "compare_gym_seated_1253.jpg",
+    "compare_gym_inverted_11945.jpg",
+    "compare_gym_inverted_11969.jpg",
+    "compare_gym_inverted_11993.jpg"
+  ]
+}

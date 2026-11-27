@@ -1,0 +1,95 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 80,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0,
+    "grad_clip": 1.0,
+    "checkpoints": [
+      20,
+      40,
+      80
+    ],
+    "trainable_parameters": 28034,
+    "inputs": "own48 + masked own48/control or aligned peer48/paired + crop coverage1",
+    "initialization": "previous adapter own block copied; added 49 input channels zero",
+    "backbone": "frozen upper_robust_v1/fusion_robust with no backbone backward",
+    "initial_legacy_map_max_tolerance": 1e-06,
+    "independent_accuracy": null,
+    "exclusive_spatial_assignment": false,
+    "automatic_deployment": false
+  },
+  "weak_training_fit_only": {
+    "initial": {
+      "old": {
+        "partial_region_mse": 0.05778572455580745,
+        "teacher_anchor": 8.62952448577354e-05,
+        "weak_ownership_margin": 0.013295517310325522,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.22742048265146358,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true
+      },
+      "new": {
+        "partial_region_mse": 0.05953257717192173,
+        "teacher_anchor": 7.09706473571714e-05,
+        "weak_ownership_margin": 0.027374218625482172,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.21170049785252879,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true
+      },
+      "peer_replaced_by_own_RMS": null
+    },
+    "independent": {
+      "old": {
+        "partial_region_mse": 0.05625148902514151,
+        "teacher_anchor": 0.0002032708767468908,
+        "weak_ownership_margin": 0.013365306716877967,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.21793442372498767,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true
+      },
+      "new": {
+        "partial_region_mse": 0.05873117595911026,
+        "teacher_anchor": 0.00017952925009012688,
+        "weak_ownership_margin": 0.02479194614716107,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.2039673291694592,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true
+      },
+      "peer_replaced_by_own_RMS": 0.0
+    },
+    "paired": {
+      "old": {
+        "partial_region_mse": 0.05638566187449864,
+        "teacher_anchor": 0.00018765914085504067,
+        "weak_ownership_margin": 0.013128193731453004,
+        "eligible_weak_point_exposures": 70,
+        "weak_signed_contrast_mean": 0.22016169736161828,
+        "weak_positive_contrast_exposures": 66,
+        "not_independent_accuracy": true
+      },
+      "new": {
+        "partial_region_mse": 0.05876750824972987,
+        "teacher_anchor": 0.00016651093937980477,
+        "weak_ownership_margin": 0.024923680030042306,
+        "eligible_weak_point_exposures": 34,
+        "weak_signed_contrast_mean": 0.2059305157402859,
+        "weak_positive_contrast_exposures": 32,
+        "not_independent_accuracy": true
+      },
+      "peer_replaced_by_own_RMS": 0.0028631784468113133
+    }
+  },
+  "main_optimizer_updates": 160,
+  "feature_cache_full_RGB_forwards": 52,
+  "report_full_RGB_forwards": 0,
+  "cached_decoder_report_calls": 228,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "operating_pipeline_changed": false,
+  "maps_fingerprint": "3100dc12a919608b5880d6868f86ac43c7d06e911d1e9e08974a4a11fd4432aa"
+}

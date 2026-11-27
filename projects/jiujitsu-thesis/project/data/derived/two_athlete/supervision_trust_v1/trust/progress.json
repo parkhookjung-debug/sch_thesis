@@ -1,0 +1,354 @@
+{
+  "provenance": {
+    "prior": {
+      "prior": {
+        "settings": {
+          "seed": 10031,
+          "steps": 80,
+          "checkpoints": [
+            20,
+            40,
+            80
+          ],
+          "trainable": "cond_preNet[0] Conv only and residual head adapter; all other parameters and BN frozen",
+          "cond_lr": 1e-05,
+          "head_lr": 0.0001,
+          "grad_clip": 1.0,
+          "common_start": "heatmap_focus_v1/mse/state_080.pt, official conditional preNet unchanged",
+          "schedule": "same expanded18 order; robust odd zero-based updates use jitter+partial upper miss",
+          "train_jitter_px": 8.0,
+          "stress_jitter_px": 12.0,
+          "minimum_upper_per_owner": 2,
+          "corruption": "upper 0..10 only; no lower coordinates, identity swaps, or invented missing athlete",
+          "independent_accuracy": null,
+          "automatic_deployment": false,
+          "reference": "https://arxiv.org/html/2306.07879#S3",
+          "paper_scope": "B.5 jitter/miss motivation, NOT empirical error-distribution or full paper reproduction"
+        },
+        "prior_contract": {
+          "settings": {
+            "seed": 10031,
+            "steps": 80,
+            "checkpoint_steps": [
+              20,
+              40,
+              80
+            ],
+            "arms": [
+              "mse",
+              "weighted_mse",
+              "weighted_awing"
+            ],
+            "alpha": 2.1,
+            "omega": 14.0,
+            "epsilon": 1.0,
+            "theta": 0.5,
+            "foreground_dilation": 3,
+            "foreground_threshold": 0.2,
+            "foreground_extra_weight": 10.0,
+            "weighted_reduction": "sum(mask*weight*loss)/sum(mask*weight)",
+            "awing_scale": "divide by omega=14, explicitly NOT the original full loss scale",
+            "anchor_weight": 0.1,
+            "ownership_weight": 0.1,
+            "grad_clip": 1.0,
+            "initial_checkpoint": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+            "scope": "last stage4 module Conv and residual head; BN frozen",
+            "input_order": "same expanded18 80-step order in every arm",
+            "ground_truth": false,
+            "automatic_deployment": false,
+            "paper": "https://arxiv.org/html/1904.07399v3",
+            "implementation": "Equation 3 loss and Equations 4/5 weighting, partial-mask and normalized-reduction adaptation; NOT full paper reproduction"
+          },
+          "prior_contract": {
+            "settings": {
+              "seed": 10031,
+              "steps": 80,
+              "checkpoint_steps": [
+                20,
+                40,
+                80
+              ],
+              "common_start": "rotation_occlusion_v1_verified/module_clean/state_080.pt",
+              "optimizer": "fresh AdamW in BOTH arms; previous optimizer state not reused",
+              "new_data_budget": "expanded18 replaces every fourth old input (step%4==2) with a new-frame input; 20/80 updates",
+              "head_lr": 0.0001,
+              "module_lr": 1e-05,
+              "independent_accuracy": null,
+              "automatic_deployment": false
+            },
+            "base_contract": {
+              "settings": {
+                "seed": 10031,
+                "steps": 80,
+                "checkpoint_steps": [
+                  20,
+                  40,
+                  80
+                ],
+                "head_lr": 0.0001,
+                "module_lr": 1e-05,
+                "grad_clip": 1.0,
+                "scope": "all Conv2d parameters in stage4[-1]; previous stages and all BN frozen",
+                "angles_deg": [
+                  -25.0,
+                  25.0,
+                  -90.0,
+                  90.0
+                ],
+                "augmentation": "expanded RGB rotation plus procedural rectangular occlusion",
+                "augmented_arm_schedule": "same base input order; odd zero-based steps use augmented RGB",
+                "hidden_labels": "dropped; no hidden-point target or teacher anchor in occluder region",
+                "independent_accuracy": null,
+                "automatic_deployment": false
+              },
+              "base_contract": {
+                "settings": {
+                  "seed": 10031,
+                  "steps": 80,
+                  "checkpoint_every": 20,
+                  "head_lr": 0.0001,
+                  "feature_lr": 1e-05,
+                  "grad_clip": 1.0,
+                  "feature_scope": "stage4[-1].branches[0] convolution weights only",
+                  "batch_norm": "all statistics and affine parameters frozen",
+                  "external_indices": [
+                    2,
+                    11,
+                    20,
+                    23,
+                    32,
+                    41
+                  ],
+                  "independent_accuracy": null,
+                  "automatic_deployment": false
+                },
+                "code": {
+                  "contact_feature_v2.py": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+                  "hard_contact_acquire.py": "b68b8a9a1fa1a20f87618bce49427cf5ea53e2c154c736cd0c7398a3f606438c",
+                  "contact_feature_labels_v1.json": "6037e1216e7aa9f57e869abc5a4c7cc229cd7f45b019174b4795629211fbf69a",
+                  "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+                  "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+                  "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+                  "buctd_core.py": "4ea3c9303390b83f089f4d3358416a9981d5e0976b8e9a1311e0ff7e59bcef8b",
+                  "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+                  "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+                  "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+                  "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+                  "two_only_refine.py": "fc688214b44dcd52b494c0defc18aa63453c456d5d305f8372149987d3c0e6f5",
+                  "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19"
+                },
+                "intake_sha256": "d626436b6767f1a1435335858adf926527810bac4cc1db0660f8155e20e4348f",
+                "previous_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+                "domain_pairs_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+                "packet_sha256": "af81917a7d5e6f598daad1970d8bee909819a91117e2f7303d4ae84d645e5921",
+                "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+                "official_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+                "vendor": {
+                  "lib/models/pose_hrnet.py": "7fc6760014096970f63ea29bc5d83ddede975e851711a1599e2f3c1b6f77fbdc",
+                  "lib/config/default.py": "64f9c450f4dd70784c0c6f9ee56ff24513bb8a236b603e0e8a31d83efb7253d1",
+                  "lib/dataset/JointsDataset.py": "25d8cb1192167094c7eca81a910ca9437088e38d1a9a22367386ecf9bc496b2c",
+                  "lib/utils/transforms.py": "8905da86a267e9ddd358c72d96797c9ecfa4acf3bf449aadaeedf15e14acc645",
+                  "lib/core/inference.py": "d8e21ef46916ac8e20db900ba063121846e2473a4c605123571b49ec60959519",
+                  "experiments/coco/hrnet/w48_384x288_adam_lr1e-3.yaml": "75f2ce37f43289fe4056dab4d58a053ddc280a50748f43534310f81e557d940c"
+                },
+                "independent_ground_truth": false,
+                "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+                "external_role": "previously used gym development; NOT blind evaluation"
+              },
+              "old_cache_sha256": "14881b2684703299b5c78cec28957de7211e7ee9f7cc9efce52e8e49c0d9baa5",
+              "old_prepared_sha256": "a632fea10ccb9f6d02f72aa4d5939f2c9d19e312cc82bf7279e1f7fd9b103b7e",
+              "new_code_sha256": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1",
+              "sources_sha256": "5d36f03e494b129b63b5c5267cf8ccc444098d308c7390bf437374da0026c70d",
+              "packages": {
+                "torch": "2.11.0+cu128",
+                "numpy": "2.4.6",
+                "opencv-python": "5.0.0.93"
+              },
+              "weak_origin": "AI approximate visible regions, not human ground truth",
+              "local_only": true,
+              "independent_accuracy": null
+            },
+            "common_checkpoint_sha256": "22d86b43d63479531b893a0fdb90abf6818c84a4ca0dcc275bb3b1b3b1a9d06a",
+            "intake_sha256": "b3c0451ef20f7d7d5b565860276aa98922293b348436b58338880466d0dbda75",
+            "labels_sha256": "74337254c01eace729eec1ecfcc263b3d38fd906218ae06c53e3859e34234262",
+            "training_code_sha256": "479e34dd6d6ad28b49aaf4e804d15cd0d2bee617bf71a1c7e4a53271185642aa",
+            "acquire_code_sha256": "3b4ce2c97655fa232e2a9b6e43e4b71bc52df8ff41d6bf87626584f75b06a9ff",
+            "packages": {
+              "torch": "2.11.0+cu128",
+              "numpy": "2.4.6",
+              "opencv-python": "5.0.0.93"
+            },
+            "new_independent_athlete_groups": 0,
+            "independent_accuracy": null
+          },
+          "code": {
+            "heatmap_focus_v1.py": "e29f5ef930319456591904ecf34ed4840076b6157b4ced5a39cd49c7dcccc5dc",
+            "open_guard_training_v1.py": "479e34dd6d6ad28b49aaf4e804d15cd0d2bee617bf71a1c7e4a53271185642aa",
+            "rotation_occlusion_v1.py": "757abfd160efd1e29e3d77e2df1ef20fde119abefd6a1b356d454b3ede084bf1",
+            "demo_acquire_v1.py": "e6e405dc6574eb27a85318dc82ba9a47b8f161bae5abbe2eb8e95074a512a1fe",
+            "demo_upper_probe_v1.py": "513fbc49e45e1109bc10e403dc325825b140254ca4491696a387d87cd67b945f",
+            "rotation_occlusion_review_v1.py": "63f4a59cc229b74eeafbb0dc40c12b0fda9edaf291c05e9c9556722802257b2e"
+          },
+          "prepared_sha256": "bc17c6bc26f4e910e2047446f897ed67f515b7e30af61b2e024023270aa2ce87",
+          "demo_intake_sha256": "5562b52fe8cb425566b7351fcfaf5c09707c02e8b36b8bdba52007e1b1884527",
+          "demo_upper_sha256": "7f142463e6fc13bf51a5350deeba23890ce64e6c47dd3fdb882122f359c5f4b1",
+          "packages": {
+            "torch": "2.11.0+cu128",
+            "numpy": "2.4.6",
+            "opencv-python": "5.0.0.93"
+          }
+        },
+        "common_checkpoint_sha256": "3aba537c1d89bc82343908748f34e0e274ba9171097f79132232485e25256fa0",
+        "code_sha256": "599513152809c58526834fd61de2b4d5d47b63c1a2155edd702466f7f11d5397",
+        "packages": {
+          "torch": "2.11.0+cu128",
+          "numpy": "2.4.6",
+          "opencv-python": "5.0.0.93"
+        }
+      },
+      "settings": {
+        "seed": 10031,
+        "steps": 80,
+        "learning_rate": 0.0001,
+        "weight_decay": 0.0,
+        "grad_clip": 1.0,
+        "checkpoints": [
+          20,
+          40,
+          80
+        ],
+        "trainable_parameters": 28034,
+        "inputs": "own48 + masked own48/control or aligned peer48/paired + crop coverage1",
+        "initialization": "previous adapter own block copied; added 49 input channels zero",
+        "backbone": "frozen upper_robust_v1/fusion_robust with no backbone backward",
+        "initial_legacy_map_max_tolerance": 1e-06,
+        "independent_accuracy": null,
+        "exclusive_spatial_assignment": false,
+        "automatic_deployment": false
+      },
+      "input_manifest_sha256": "8b17e8b0ba6d86f713d5305e3f3feb359415e312ca0ef4c7ee746bcd5c97188d",
+      "checkpoint_sha256": "a68d2b5149575f885313bbf930d43330cca0989b7eb3fd418ae5bf91e6a424d6",
+      "code": {
+        "paired_decoder_v1.py": "655435ca6059964c292113efa94785a42f8aa087abe0a23e96d9340614c18868",
+        "paired_decoder_experiment_v1.py": "2816a59f57cc28788ca88e8c1cdf2b550fb40f87a108d27a51740fa9ce457d0c"
+      },
+      "prompt_code_sha256": "396fb4c47614706d6a18abc6c76f5e709a71dd87674c0ff56542ae908ca63d3e",
+      "packages": {
+        "torch": "2.11.0+cu128",
+        "numpy": "2.4.6",
+        "opencv-python": "5.0.0.93"
+      }
+    },
+    "settings": {
+      "steps": 80,
+      "checkpoints": [
+        20,
+        40,
+        80
+      ],
+      "seed": 10031,
+      "learning_rate": 0.0001,
+      "grad_clip": 1.0,
+      "evidence_sigma": 0.05,
+      "point_spread_sigma_heatmap": 3.0,
+      "point_weight_floor": 0.25,
+      "views": [
+        "clean",
+        "noisy",
+        "stress"
+      ],
+      "initialization": "paired_decoder_v1/cache/initial.pt independent decoder",
+      "final_checkpoint_fixed": 80,
+      "trainable_parameters": 28034,
+      "temporal_training": false,
+      "new_negative_labels": false,
+      "automatic_deployment": false,
+      "independent_accuracy": null
+    },
+    "paired_cache_sha256": "f9351cccf9d33f2442ac11d2009e85e2143b6417997b6d3972be1b569f9158c7",
+    "previous_control_sha256": "98b8cc7dcda4a581994ed8f0be3a8e96dcd3d99b727cda465b0cd5b9f8128896",
+    "code": {
+      "supervision_trust_v1.py": "2c2ec643bc08147b54d47e0bb854c51515987a2ca2c4f35e3219ef901b51b9d2",
+      "supervision_trust_experiment_v1.py": "569e80ca2855b25ae3c799d95279c727adbfcd805e7e4234e334af7577bc5738"
+    }
+  },
+  "status": "complete",
+  "files": {
+    "000.pt": "349f299c763bbf33c84c23a9c70e1799da833fe563bd6bb7e95a49dfff18fc6e",
+    "001.pt": "9de4ce4306a724d1539efe69da533a0a64a878988eba65137a2366870d4a5ae7",
+    "002.pt": "292dc40c9d308a10dc79628e35e98f07ab188d616adb5645cfafa13477af0397",
+    "003.pt": "6cc799023e5949e88cc36a718fb112760061cd654c7ff0dbf76801fc615bc18c",
+    "004.pt": "c6756d18786faafa07e6ba0f841281677b6e35eb4ce676ed7e7a7f2503675429",
+    "005.pt": "cbff2c5bb74f217e873d90a21433e483089c593b9ce2dd215c875e33ba8b0d3c",
+    "006.pt": "6fd358762af8b835432e3cfd72b1425c26dc5e601c271bea8eef0817a86bf4d2",
+    "007.pt": "c25adc614664ebe5e44f5a59e8389b1f30b399dab5b715926be93c18ed894d79",
+    "008.pt": "049e549591d6f5494a31a994c26e9cd83975f8773d45fd6f57a55b9dfa7f493a",
+    "009.pt": "10461e6b327b66f4a66d8c88abc7d98e5d483325af9131cbb919e82f5146f8f0",
+    "010.pt": "4cf7f3c1ed820329087c64d83f58a9481cf6eed64c3c40e8e21415048ce81880",
+    "011.pt": "96292d7059dfab88582723fef5dc9b9e6b1ed4cfe2f1d3cb66b962b4f7ae05d1",
+    "012.pt": "1f4396d4d96fd9b225dea7c32de2f2bddb3dd5a51be1eadac775ddce7871b364",
+    "013.pt": "0e5f9d8569e1ab3cbfe416ff4087f00bec6383de170afb7eeec0acb995d54a43",
+    "014.pt": "5a4fddd424527522b14527c59008d10ea915cba4fe75ee4f926e7471f5a98658",
+    "015.pt": "36db870fb9e658ae837b0b6e1b6cd888f632af3f0799a8f3124df2ff26870232",
+    "016.pt": "0242c8f6427277f6fad88e3fb88ab0c3f61a5acb5d6375fd0e04814857b19293",
+    "017.pt": "cdf346a3a7c9128504b58d09fab2ea4777bd554ec5f591fc2f4da9a90b0ffc5e",
+    "018.pt": "e7b01928043b28724b051347bdbfa9d4384ccec1c2827607495194dcd4b91a2f",
+    "019.pt": "835c0ba888b1f6eefe424e0d2a06944f556fe2c4d0ff03a48100817682d22152",
+    "020.pt": "e7efccefc205139fd361cd45d96fd45148def286ef5783b038d2a97113a11d87",
+    "021.pt": "63f8ec379994d2472f66ca64c32df2bb760c9e7c70b9fbe86bc1da2a04862cf1",
+    "022.pt": "585094f4bd9bf24f542da0f997e110d3cb614bd04010aacb73f73d9add6149cc",
+    "023.pt": "86bd24ac65ea5b67cc51c94f32903f7eeff5c1adc9d9c0fecd8194d98b9a5141",
+    "024.pt": "bc7e8e67fafec112b5a29fc1e4878fc8d96ca5bd7c4d38284d5ea3a68a1f78e4",
+    "025.pt": "e9e802862acf0c6749b9ee5b9ccfdb489de10544f4649c5e760e6ed6d03f169e",
+    "026.pt": "4c21a0bdb6269c7f929a83fcadb9c11726125f0d5651a15fb157b79918ce2c81",
+    "027.pt": "785170c7b5241ac0e6071008896cbe90dc7e5431bf2ba84648a64ae35050bc5d",
+    "028.pt": "7a1567480561d9c9fb886e594c26fc71a6e7710d110dc240066af6827ce5b653",
+    "029.pt": "7a4b82f3d681a25aa690a897bbb73b7c0da7a02924585c4685b5583fe4a05b8c",
+    "030.pt": "edfa955912e587811cc158bc361b0b6cf6aac72bbe814191771304fe7eb647e7",
+    "031.pt": "7a83cad5acd94a29d6aae1cbef60e1e24a2db906d5ee1a3bdef016df2604b2da",
+    "032.pt": "b6aefe43e8e4db6287afa9c672d324983c15185df56dfdbae2695f110e99f71b",
+    "033.pt": "09b12c19ba03ac6d13309e9b954f13c71b935d5cda0bebf28fd25f3459703efa",
+    "034.pt": "32e37e599ad6e481fd409536120d0d8198e561819ffdb689c2306504709d75bc",
+    "035.pt": "659b8ccb2707a7e5fdabc2c130389b700a3260097d6d2a2ad6eb74d7aa946701"
+  },
+  "completed": [
+    "000.pt",
+    "001.pt",
+    "002.pt",
+    "003.pt",
+    "004.pt",
+    "005.pt",
+    "006.pt",
+    "007.pt",
+    "008.pt",
+    "009.pt",
+    "010.pt",
+    "011.pt",
+    "012.pt",
+    "013.pt",
+    "014.pt",
+    "015.pt",
+    "016.pt",
+    "017.pt",
+    "018.pt",
+    "019.pt",
+    "020.pt",
+    "021.pt",
+    "022.pt",
+    "023.pt",
+    "024.pt",
+    "025.pt",
+    "026.pt",
+    "027.pt",
+    "028.pt",
+    "029.pt",
+    "030.pt",
+    "031.pt",
+    "032.pt",
+    "033.pt",
+    "034.pt",
+    "035.pt"
+  ],
+  "full_RGB_forwards": 72,
+  "frozen_fingerprint": "6f36c368b2323524dcc7c9dc9074c9e37d474d09f9906b0495cfb1682ce4fd69"
+}

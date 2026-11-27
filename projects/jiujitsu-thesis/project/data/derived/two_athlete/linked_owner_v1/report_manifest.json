@@ -1,0 +1,210 @@
+{
+  "contract": {
+    "previous": {
+      "previous": {
+        "previous": {
+          "settings": {
+            "seed": 10031,
+            "steps": 80,
+            "checkpoint_every": 20,
+            "head_lr": 0.0001,
+            "feature_lr": 1e-05,
+            "grad_clip": 1.0,
+            "feature_scope": "stage4[-1].branches[0] convolution weights only",
+            "batch_norm": "all statistics and affine parameters frozen",
+            "external_indices": [
+              2,
+              11,
+              20,
+              23,
+              32,
+              41
+            ],
+            "independent_accuracy": null,
+            "automatic_deployment": false
+          },
+          "code": {
+            "contact_feature_v2.py": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+            "hard_contact_acquire.py": "b68b8a9a1fa1a20f87618bce49427cf5ea53e2c154c736cd0c7398a3f606438c",
+            "contact_feature_labels_v1.json": "6037e1216e7aa9f57e869abc5a4c7cc229cd7f45b019174b4795629211fbf69a",
+            "ai_owner_model.py": "b54818ac4119d55303978a9e7125c0b6376f2ec0a16481231891d2528a11c7aa",
+            "ai_owner_data.py": "7dff4e153847e9af037dface515c8a62def5feff50eae065f4e41619f6b05d4c",
+            "ai_owner_train.py": "856d8353311fab7e6cec7e849921cbbec25304d7ede089cdd718a24c16db9631",
+            "buctd_core.py": "4ea3c9303390b83f089f4d3358416a9981d5e0976b8e9a1311e0ff7e59bcef8b",
+            "buctd_domain.py": "46e7a25977b3d587dfbba3fc4e51ebd744c0113bab989d154ff94ccd2af5a0ef",
+            "buctd_domain_data.py": "480209d2ea510747a1671207b4c529e9cfbf6dc6308f463246d61c21e55cbf7f",
+            "bjj_head_train.py": "1f53f0080ceb41b6bce833f16ed1634e2cc13a12a15569d35c473b4475baff22",
+            "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+            "two_only_refine.py": "fc688214b44dcd52b494c0defc18aa63453c456d5d305f8372149987d3c0e6f5",
+            "public_bjj_prepare.py": "1dc1d1f3d480687b959a278c54f0996b3ed1020b69b76d44a032227b3da86a19"
+          },
+          "intake_sha256": "d626436b6767f1a1435335858adf926527810bac4cc1db0660f8155e20e4348f",
+          "previous_sha256": "99881c86ebeaeba0ea5e91071ae5f6414f5acadbfa726edf71d4a0af4e7f1bfb",
+          "domain_pairs_sha256": "881a86330de4e0de6f5f66016b609ab5cc677f08ce78c4d75b073af0a6d9147f",
+          "packet_sha256": "af81917a7d5e6f598daad1970d8bee909819a91117e2f7303d4ae84d645e5921",
+          "scope_sha256": "c79d3a95f349692eba5e6be67ad17cb732e54790e768ac40d25a4ceec4f639f1",
+          "official_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+          "vendor": {
+            "lib/models/pose_hrnet.py": "7fc6760014096970f63ea29bc5d83ddede975e851711a1599e2f3c1b6f77fbdc",
+            "lib/config/default.py": "64f9c450f4dd70784c0c6f9ee56ff24513bb8a236b603e0e8a31d83efb7253d1",
+            "lib/dataset/JointsDataset.py": "25d8cb1192167094c7eca81a910ca9437088e38d1a9a22367386ecf9bc496b2c",
+            "lib/utils/transforms.py": "8905da86a267e9ddd358c72d96797c9ecfa4acf3bf449aadaeedf15e14acc645",
+            "lib/core/inference.py": "d8e21ef46916ac8e20db900ba063121846e2473a4c605123571b49ec60959519",
+            "experiments/coco/hrnet/w48_384x288_adam_lr1e-3.yaml": "75f2ce37f43289fe4056dab4d58a053ddc280a50748f43534310f81e557d940c"
+          },
+          "independent_ground_truth": false,
+          "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+          "external_role": "previously used gym development; NOT blind evaluation"
+        },
+        "cache_sha256": "14881b2684703299b5c78cec28957de7211e7ee9f7cc9efce52e8e49c0d9baa5",
+        "settings": {
+          "steps": 80,
+          "checkpoint_every": 20,
+          "negative_cap": 0.05,
+          "negative_weight": 1.0,
+          "contrast_margin": 0.1,
+          "contrast_weight": 0.1,
+          "minimum_mask_radius_heatmap_px": 1.0,
+          "independent_accuracy": null,
+          "automatic_deployment": false
+        },
+        "code": {
+          "nonjoint_experiment_v1.py": "0c080aa5156c64f6c6ddaf26bb609431d056799d74b531bab1f276a377c3be5a",
+          "nonjoint_loss_v1.py": "0313aabe15b1f42ee883d09562349bc21360aad9f7e71b67c2460eaa90382da9",
+          "nonjoint_seed_v1.json": "bec67af44dd09d4806ba0ef3b8b7d755c46480d5c6e82d869c7287ece775fac7"
+        },
+        "frozen_previous_code_sha256": "dfa73831c7e6a5581f5dc858726c05ae37821ffa100b7d7ea1c8a396521360d6",
+        "prepared_source_sha256": "a632fea10ccb9f6d02f72aa4d5939f2c9d19e312cc82bf7279e1f7fd9b103b7e",
+        "independent_accuracy": null,
+        "all_training_pool": "ViCoS_BJJ:unresolved_subject_pool",
+        "default_pipeline_changed": false
+      },
+      "settings": {
+        "seed": 10031,
+        "steps": 100,
+        "checkpoint_every": 20,
+        "lr": 0.01,
+        "weight_decay": 0.0,
+        "patch_offsets": [
+          -1,
+          0,
+          1
+        ],
+        "margins": [
+          0.0,
+          0.5,
+          1.0,
+          2.0
+        ],
+        "display_margin": 0.5,
+        "fit_normalization": "licensed training samples only",
+        "inputs": "48 conditional feature channels; no xy, owner ID or image ID",
+        "automatic_deployment": false,
+        "independent_accuracy": null
+      },
+      "code": {
+        "candidate_validator_v1.py": "24ec64dd63f614ca24f99557b38a944c3854eade4c90dbb3384bd5985ed734fa",
+        "candidate_validator_experiment_v1.py": "3e23fd5e95f58bf93cf811b5902c6e8720dbd8cf46c7dde252a52624d6d2c652"
+      },
+      "negative_manifest_sha256": "c99a8ab4dc61b9e6cfa2453c20d5ef70fec115830e03501418187e7971fbf781",
+      "negative_head_sha256": "021ee6d24dd010462d4f437e6987e9ba22028feaa34e2e89fb3d7cff1a9ff9b5",
+      "domain_cache_sha256": "7bfc8cb1e3494e62134249e8526f9bfe760e6657d99333b19c010a842047e460",
+      "training_group": "ViCoS_BJJ:unresolved_subject_pool",
+      "external_role": "previously used development, not independent test",
+      "independent_ground_truth": false,
+      "default_pipeline_changed": false
+    },
+    "settings": {
+      "seed": 10031,
+      "steps": 100,
+      "lr": 0.01,
+      "checkpoint_every": 20,
+      "owner_margins": [
+        0.0,
+        0.5,
+        1.0,
+        2.0
+      ],
+      "display_margin": 0.5,
+      "path_samples": 9,
+      "duplicate_radius_px": 6.0,
+      "capacity_per_owner_kind": 2,
+      "confirmations": 3,
+      "max_gap_s": 0.25,
+      "motion_shoulder_scale": 0.45,
+      "minimum_shoulder_span_px": 4.0,
+      "no_future_frames": true,
+      "interpolation": false,
+      "measured_pelvis": false,
+      "identity_verified": false,
+      "automatic_deployment": false,
+      "independent_accuracy": null
+    },
+    "code": {
+      "linked_owner_v1.py": "99654518a3965fe144756f5ba0014d3127da29f6b6cbdde0b750d7aaebfb697d",
+      "linked_owner_experiment_v1.py": "c1bc22a2f92eaa81155e58c7446e999612a54bbe3436a7534464b19b832573ef"
+    },
+    "validator_manifest_sha256": "a16063c0cd7e6364f219b31b8b9036839c5bbaa9ef55885da418498a1fe1dc28",
+    "validator_model_sha256": "2f0ce72c8eb96fbbae786b59f749347a53e2f01cb62225cbf03beeb4054517fd",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.4.6"
+    },
+    "publisher_AI_weak_only": true,
+    "independent_accuracy": null,
+    "default_pipeline_changed": false
+  },
+  "files": {
+    "external_002.json": "38b757f35e3b521aa900e5ffd6499c75ff79f156551205f4d585b2a82d7d558e",
+    "comparison_002.jpg": "aafde55f361846b877f3ce37d6a55fff7767d2a5e0e1fd08912000b39602f5fe",
+    "causal_002.jpg": "448f1c1b8dc9ef9e2a30f46b9278ad08a06134329ad261a561cddc7c32521bce",
+    "external_003.json": "c9c4f5c9c337f0879228c0f626c77d175c2b22680789abcb2bf7eca1d9007ac0",
+    "external_004.json": "afb000cd2d0193061355d4dffb71b08197d6c7f9d801904647efd0a5f278415b",
+    "external_005.json": "570c7c89c4d6421b0e0ed04da45f0e6dcfb279c440ed2c6f750508cc9602951e",
+    "external_006.json": "878abadc3b5e4957dee26668590012ac0d6a09206aa7e72f1228f0fb0d659430",
+    "external_007.json": "f04868add711911366fd21a3ead3b80693d4f55e82171a7bf2ccf16d5ae094f9",
+    "external_008.json": "e121bd26bc2202c8ad13bb52b503ffa0b07c23e000077d370d63d6d2be82defe",
+    "external_009.json": "854b641cd62a840e067558e3257bcbef2bf854b8d857dcefeb9babbf622b4ee3",
+    "external_010.json": "5cb29be5dc00788c05a645a1cd35f19d2404ea15ed4de7966dbf9ad63d63b6af",
+    "external_011.json": "6e899b484b4e488ef089950ac13aea816c626001ff9439aa91d69528cc62c846",
+    "comparison_011.jpg": "fc070055f3b0b4ff70b8ca12bfe6ee796bc7f6d7aa59960e74dbfb851980bd66",
+    "causal_011.jpg": "7648ec13a468083423ea0a149a7603a3b3bb137623cd9ff49023b1205b8cb763",
+    "external_012.json": "cc6b7b8f83585183d02f0fa8328cd24d5509fc73ca8ed4a864fa4c5157b9411a",
+    "external_013.json": "c15f597532e623bc99a2441e087990842dd7009095754b6a0ed19ad16552e6a6",
+    "external_014.json": "dcfc3b0e6e67d4a7dc78263b1a5cb5f1c746b152e814086a14eab0954239db0d",
+    "external_015.json": "5be76c420aad4f91243c744e9b055532dc5db5446e24a8ed64b02c4f6e93c98c",
+    "external_016.json": "846e52a7ef149d9bbbe10d9d3a5a62759e024921cb859fb7d90f137d0a4eebae",
+    "external_017.json": "60a24a6de39c40461157cb70b025430f3f9abf3eaee404a59cb6998273e126aa",
+    "external_018.json": "b7518eaa1be45f39faa84daf8aa22370728d5b49ce7affa5e8fa512859c641cd",
+    "external_019.json": "8793e5cd7809e3b79b81b7a29b1afb17ffdab3abc9a5767c5ab98e9efb82db45",
+    "external_020.json": "5cb7b782d08bb7d45be742e369d95c19463545f47ce6fe2255fe74014489260e",
+    "comparison_020.jpg": "8a3b1a9029ecbec4f87bcc973b36ad0d62ae6c58744eb02d9ce449f1b8ea625a",
+    "causal_020.jpg": "71816ab8e76a226d44aa6709dca0ab62c4fa406428dd2dff6023c23d3bf260de",
+    "external_023.json": "d4d9129cd9db069eb1438ece0947f0eb1f9e5da41fe4b93a9ebafadbacb1f1cd",
+    "comparison_023.jpg": "d25081d4c12e6b171a854460e98332120b5612e8ebc5da835b6b1d3ed37c4d7b",
+    "causal_023.jpg": "62c7eaf556770f1fdd922d4779348196d4758be55a628a656895ce0756af6fec",
+    "external_024.json": "4c5fbb384f2a58fe5cd371fdad1538e29e50883b8ab07b9578c95486c752a39e",
+    "external_025.json": "691a990affcfe8d026457d259db9fa403d9eac794e629abf67a06ae15e267987",
+    "external_026.json": "02b4ef36b60fe1214cff1d1b3b46d973957b448abb430ba5e361ae36c14ee885",
+    "external_027.json": "6c20fe4232664db64b70b13b2f63cf9a898a7ec26a9a93dbbdfd480918cf57ad",
+    "external_028.json": "26bf2e391bdddfb138e5a94c2b4f532e081020dcc4e69b6b378673b761201302",
+    "external_029.json": "249ee5ee9b21be0fa4f140044053e031c05b71ba8cc6d9b16862c1df9d81cd16",
+    "external_030.json": "8846751bbf1237c3ddb1f9abf2345ffb5deff7bb6c64e98b2b85622d10258e74",
+    "external_031.json": "7094d55aa6a89348257c9541085376ea98db64dc7fdb526164071be823205e1b",
+    "external_032.json": "19b7b8d30d12dbf9ec1ac1b3ed96153084342401be3da154d29d1662f715c3bd",
+    "comparison_032.jpg": "13971930e33202dc6358696ed5e7839f5d46219e60e3975d69521d48bbc027d7",
+    "causal_032.jpg": "5521ad8b97b783f1651ffdef8f15220a2d22abea19bed9386bb878095d8d3a38",
+    "external_033.json": "0f15acb5125c4bbf31c3a1f9a1d49d434db2429fed77b9731b3a5ac62bd3de81",
+    "external_034.json": "4019115d2fcaf82c7baf4c6fff169b66bfbfb4cf4c37be1a70b62459c032729d",
+    "external_035.json": "d23595ba602950d0e15844974d62b61cbbee686525994dc3d5e8c1d86de07355",
+    "external_036.json": "a6082ec1a0c030abc54dd7a1ce7b4dbe2eb3f7b1e9d3fe61800e55c0a1523c0f",
+    "external_037.json": "5edef5ff0b8dc94f94fc42e3d20547e41f2ee60ef2d3986603ca26b5e8d37aff",
+    "external_038.json": "93259595216c1323a59d573db281aaf75d9d566ee72c63c6ad329d750e79418a",
+    "external_039.json": "6f1caa22ee76160de94dcef055162265d0e5410613b5c056d604029af80fc6c2",
+    "external_040.json": "554ec74ccadaf683d343ebfc61941ce6af77d5deaee4ab7f992ee2c20467dd11",
+    "external_041.json": "551e9793c1c936031e23a308981c322888cf88816c53dc19fb43139e52b7d152",
+    "comparison_041.jpg": "691de8c5b42afa62077cbd7c66f014cb1b557bdabc2c285409959ce61405920f",
+    "causal_041.jpg": "4eda4f0aca2c1ad86c4394868eda613aa8e585e434b1a3e6cda28c8c5b55ca5b",
+    "summary.json": "5accdb485364f28c4b1a6d98fb744890febd85bdd5ca923183d35254c78aee5d"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "label_summary": {
+    "images": 8,
+    "video_sequences": 5,
+    "visible_AI_regions": 34,
+    "owner_uncertain_excluded": 9,
+    "independent_subject_groups_verified": false,
+    "independent_ground_truth": false
+  },
+  "augmented_inputs": 16,
+  "optimizer_updates": {
+    "AI_regions": 120,
+    "AI_ownership": 120
+  },
+  "new_backbone_forwards": 0,
+  "reused_previous_feature_cache": true,
+  "report_head_component_calls": 184,
+  "training_fit_only": {
+    "frozen_grouped": {
+      "partial_region_mse": 0.0725429782178253,
+      "teacher_anchor": 0.0,
+      "weak_ownership_margin": 0.02380403151619248
+    },
+    "AI_regions": {
+      "partial_region_mse": 0.0648861238732934,
+      "teacher_anchor": 0.00016280764066323172,
+      "weak_ownership_margin": 0.02705022768350318
+    },
+    "AI_ownership": {
+      "partial_region_mse": 0.06503665540367365,
+      "teacher_anchor": 0.00016000098639779026,
+      "weak_ownership_margin": 0.026654081579181366
+    }
+  },
+  "external_development_pairs": 38,
+  "external_source_previously_used_and_AI_annotated": true,
+  "independent_accuracy": null,
+  "independent_athlete_groups_verified": false,
+  "default_pipeline_changed": false,
+  "clinical_angles": null,
+  "risk_warning": null,
+  "output_is_COCO17": false,
+  "output_is_sidefree_candidate_evidence": true
+}

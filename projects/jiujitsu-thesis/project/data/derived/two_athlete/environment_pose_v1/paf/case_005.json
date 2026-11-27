@@ -1,0 +1,198 @@
+{
+  "task": {
+    "index": 5,
+    "video_id": "goucySLD3Os",
+    "cohort": "existing",
+    "sample_slot": 5,
+    "frame": 359,
+    "pts_s": 14.973292,
+    "width": 720,
+    "height": 1280,
+    "image": "D:\\Assign\\JIUJITSU\\data\\derived\\video_batch_v1\\goucySLD3Os\\frames\\00359.png",
+    "image_sha256": "372be5cc217463b265d8246a0796a0428f52c892a72036074cd926188e04ef3d"
+  },
+  "mode": "paf",
+  "candidates": [
+    {
+      "xy": [
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          633.0434782608696,
+          966.9565217391305
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          598.2608695652175,
+          1050.4347826086957
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          445.21739130434787,
+          1106.0869565217392
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          347.82608695652175,
+          918.2608695652175
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0
+        ]
+      ],
+      "scores": [
+        -1.0,
+        -1.0,
+        -1.0,
+        0.12391244620084763,
+        -1.0,
+        0.12068714946508408,
+        -1.0,
+        0.5532073974609375,
+        -1.0,
+        0.4363462030887604,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "grouped_score": 2.0514129934296013,
+      "connection_audit": {
+        "shoulder_neck_supported": false,
+        "edges": {
+          "0": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "1": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "6": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "7": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "8": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "9": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "10": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "11": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          }
+        },
+        "legs": {
+          "right": {
+            "torso_and_chain_supported": false,
+            "chain_supported": false,
+            "edge_ids": [
+              6,
+              7,
+              8
+            ],
+            "measurement_eligible": false
+          },
+          "left": {
+            "torso_and_chain_supported": false,
+            "chain_supported": false,
+            "edge_ids": [
+              9,
+              10,
+              11
+            ],
+            "measurement_eligible": false
+          }
+        }
+      }
+    }
+  ],
+  "diagnostics": {
+    "all_person_candidates": 1,
+    "all_person_lower_available": 0,
+    "all_person_complete_leg_chains": 0,
+    "accuracy": null,
+    "athlete_detection_rate": null,
+    "identity_verified": false
+  },
+  "elapsed_seconds": 0.13535689999116585,
+  "timing_scope": "preprocess, forward, decode; excludes load and save",
+  "accuracy": null,
+  "automatic_tracking": false,
+  "verified_identity": false,
+  "training_steps": 0
+}

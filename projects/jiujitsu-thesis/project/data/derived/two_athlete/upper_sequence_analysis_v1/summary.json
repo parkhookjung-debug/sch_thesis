@@ -1,0 +1,146 @@
+{
+  "clips": {
+    "gym_seated": {
+      "raw": {
+        "candidate_groups": 93,
+        "observations": 21,
+        "shot_resets": 0,
+        "frames_exactly_two_groups": 0,
+        "frames_exactly_two_continued": 0,
+        "new_tentative": 22,
+        "lower_identity_tentative_or_withheld": 558,
+        "ambiguous_withheld": 71,
+        "unique_provisional_ids": 22
+      },
+      "grouped": {
+        "candidate_groups": 42,
+        "observations": 21,
+        "shot_resets": 0,
+        "frames_exactly_two_groups": 21,
+        "frames_exactly_two_continued": 19,
+        "new_tentative": 2,
+        "lower_identity_tentative_or_withheld": 16,
+        "lower_within_frame_conflict": 85,
+        "tentative": 2,
+        "continued": 38,
+        "lower_continuous_unverified": 151,
+        "unique_provisional_ids": 2
+      }
+    },
+    "gym_inverted": {
+      "raw": {
+        "candidate_groups": 80,
+        "observations": 21,
+        "shot_resets": 0,
+        "frames_exactly_two_groups": 3,
+        "frames_exactly_two_continued": 0,
+        "new_tentative": 16,
+        "lower_identity_tentative_or_withheld": 462,
+        "ambiguous_withheld": 55,
+        "tentative": 6,
+        "continued": 3,
+        "lower_continuous_unverified": 18,
+        "unique_provisional_ids": 16
+      },
+      "grouped": {
+        "candidate_groups": 44,
+        "observations": 21,
+        "shot_resets": 0,
+        "frames_exactly_two_groups": 19,
+        "frames_exactly_two_continued": 19,
+        "new_tentative": 3,
+        "lower_identity_tentative_or_withheld": 33,
+        "lower_within_frame_conflict": 17,
+        "tentative": 2,
+        "continued": 38,
+        "lower_continuous_unverified": 208,
+        "ambiguous_withheld": 1,
+        "lower_temporal_motion_outlier": 6,
+        "unique_provisional_ids": 3
+      }
+    },
+    "competition_referee": {
+      "raw": {
+        "candidate_groups": 108,
+        "observations": 21,
+        "shot_resets": 0,
+        "frames_exactly_two_groups": 4,
+        "frames_exactly_two_continued": 7,
+        "new_tentative": 45,
+        "lower_identity_tentative_or_withheld": 339,
+        "lower_missing": 236,
+        "ambiguous_withheld": 28,
+        "tentative": 13,
+        "continued": 20,
+        "lower_continuous_unverified": 63,
+        "upper_unavailable": 2,
+        "lower_no_previous_observation": 4,
+        "lower_temporal_motion_outlier": 6,
+        "unique_provisional_ids": 45
+      },
+      "grouped": {
+        "candidate_groups": 80,
+        "observations": 21,
+        "shot_resets": 0,
+        "frames_exactly_two_groups": 6,
+        "frames_exactly_two_continued": 9,
+        "new_tentative": 26,
+        "lower_identity_tentative_or_withheld": 140,
+        "lower_within_frame_conflict": 16,
+        "lower_missing": 202,
+        "tentative": 16,
+        "continued": 33,
+        "lower_continuous_unverified": 108,
+        "lower_temporal_motion_outlier": 8,
+        "ambiguous_withheld": 3,
+        "upper_unavailable": 2,
+        "lower_no_previous_observation": 6,
+        "unique_provisional_ids": 26
+      }
+    },
+    "competition_merged": {
+      "raw": {
+        "candidate_groups": 44,
+        "observations": 21,
+        "shot_resets": 1,
+        "frames_exactly_two_groups": 10,
+        "frames_exactly_two_continued": 0,
+        "upper_unavailable": 4,
+        "lower_identity_tentative_or_withheld": 178,
+        "lower_missing": 40,
+        "new_tentative": 8,
+        "tentative": 10,
+        "ambiguous_withheld": 13,
+        "continued": 9,
+        "lower_temporal_motion_outlier": 4,
+        "lower_continuous_unverified": 42,
+        "unique_provisional_ids": 8
+      },
+      "grouped": {
+        "candidate_groups": 36,
+        "observations": 21,
+        "shot_resets": 1,
+        "frames_exactly_two_groups": 15,
+        "frames_exactly_two_continued": 6,
+        "upper_unavailable": 4,
+        "lower_identity_tentative_or_withheld": 75,
+        "lower_missing": 36,
+        "new_tentative": 5,
+        "tentative": 6,
+        "continued": 20,
+        "lower_temporal_motion_outlier": 6,
+        "lower_continuous_unverified": 92,
+        "ambiguous_withheld": 1,
+        "lower_within_frame_conflict": 7,
+        "unique_provisional_ids": 5
+      }
+    }
+  },
+  "new_model_forwards": 80,
+  "reused_model_forwards": 4,
+  "training_steps": 0,
+  "identity_accuracy": null,
+  "keypoint_accuracy": null,
+  "selected_athlete_pairs": 0,
+  "note": "Continuity diagnostics only; fewer IDs or withheld points are not accuracy improvements."
+}

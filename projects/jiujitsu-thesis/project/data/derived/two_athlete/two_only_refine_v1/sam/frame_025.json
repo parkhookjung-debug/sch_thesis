@@ -1,0 +1,173 @@
+{
+  "index": 25,
+  "clip": "gym_inverted",
+  "frame": 11951,
+  "track_ids": [
+    1,
+    2
+  ],
+  "boxes": [
+    [
+      228.35633850097656,
+      72.21983337402344,
+      414.55926513671875,
+      291.874267578125
+    ],
+    [
+      194.38619995117188,
+      131.6004638671875,
+      435.9548034667969,
+      312.471923828125
+    ]
+  ],
+  "identity_verified": false,
+  "independent_accuracy": null,
+  "measurement_eligible": false,
+  "risk_warning": null,
+  "conditions": {
+    "upper_mask": {
+      "prompts": [
+        {
+          "xy": [
+            [
+              366.650390625,
+              159.41958618164062
+            ],
+            [
+              366.3323974609375,
+              123.36376953125
+            ],
+            [
+              317.44097900390625,
+              136.04969787597656
+            ]
+          ],
+          "joint_indices": [
+            0,
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        },
+        {
+          "xy": [
+            [
+              291.88128662109375,
+              285.89215087890625
+            ],
+            [
+              377.422607421875,
+              276.1907958984375
+            ]
+          ],
+          "joint_indices": [
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        }
+      ],
+      "scores": [
+        0.807235598564148,
+        0.8109309673309326
+      ],
+      "decoder_seconds": [
+        0.10318340000230819,
+        0.005224699998507276
+      ],
+      "diagnostics": {
+        "area_px": [
+          17017,
+          12222
+        ],
+        "intersection_px": 275,
+        "pair_mask_iou": 0.009494544952354647,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    },
+    "visibility_mask": {
+      "prompts": [
+        {
+          "joint_indices": [
+            17,
+            19,
+            20
+          ],
+          "xy": [
+            [
+              340.60133578185423,
+              129.90307843600334
+            ],
+            [
+              347.22587230112003,
+              130.81641592076215
+            ],
+            [
+              406.6596123212155,
+              146.57350523928676
+            ]
+          ],
+          "model_visibility": [
+            0.9969907999038696,
+            0.9965774416923523,
+            0.9955938458442688
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        },
+        {
+          "joint_indices": [
+            9,
+            10,
+            8
+          ],
+          "xy": [
+            [
+              243.5816320246717,
+              186.2720549477907
+            ],
+            [
+              354.1101537769353,
+              230.00097530969379
+            ],
+            [
+              395.05610214689,
+              245.57824307195068
+            ]
+          ],
+          "model_visibility": [
+            0.9637576341629028,
+            0.9618959426879883,
+            0.941128134727478
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        }
+      ],
+      "scores": [
+        0.7855137586593628,
+        0.8029966950416565
+      ],
+      "decoder_seconds": [
+        0.005162000001291744,
+        0.004687900000135414
+      ],
+      "diagnostics": {
+        "area_px": [
+          20856,
+          12245
+        ],
+        "intersection_px": 2374,
+        "pair_mask_iou": 0.07726104077846845,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    }
+  },
+  "image_encoder_seconds": 0.011495600003399886
+}

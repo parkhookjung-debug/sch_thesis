@@ -1,0 +1,358 @@
+{
+  "case": 3,
+  "task": {
+    "video_id": "msa-iDEgKUs",
+    "frame": 204,
+    "targets": [
+      "A",
+      "B"
+    ],
+    "boxes": [
+      [
+        128,
+        434,
+        330,
+        659
+      ],
+      [
+        160,
+        384,
+        466,
+        662
+      ]
+    ]
+  },
+  "condition": "pair_roi",
+  "crop": [
+    98,
+    354,
+    496,
+    692
+  ],
+  "inference_seconds": 0.7306733000004897,
+  "total_seconds": 1.1023131999972975,
+  "candidates": [
+    {
+      "index": 0,
+      "xy_openpose18": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        [
+          280.7771739130435,
+          418.29347826086956
+        ],
+        [
+          218.32065217391306,
+          486.2608695652174
+        ],
+        [
+          183.41847826086956,
+          471.5652173913044
+        ],
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "joint_ids": [
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        3,
+        4,
+        6,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "grouped_score": 3.1346542006493965,
+      "shared_keypoint": false,
+      "audit": {
+        "shoulder_neck_supported": false,
+        "edges": {
+          "0": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "1": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "6": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "7": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "8": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "9": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "10": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          },
+          "11": {
+            "supported": false,
+            "reason": "missing_endpoint",
+            "mean": null,
+            "fraction": 0.0
+          }
+        },
+        "legs": {
+          "right": {
+            "torso_and_chain_supported": false,
+            "chain_supported": false,
+            "edge_ids": [
+              6,
+              7,
+              8
+            ],
+            "measurement_eligible": false
+          },
+          "left": {
+            "torso_and_chain_supported": false,
+            "chain_supported": false,
+            "edge_ids": [
+              9,
+              10,
+              11
+            ],
+            "measurement_eligible": false
+          }
+        }
+      },
+      "identity_verified": false
+    }
+  ],
+  "upper_body_associations": [
+    {
+      "target": "A",
+      "candidate_index": null,
+      "decision": "abstain",
+      "reason": "no_unique_upper_match",
+      "identity_verified": false,
+      "supported_legs": [],
+      "measurement_eligible": false
+    },
+    {
+      "target": "B",
+      "candidate_index": null,
+      "decision": "abstain",
+      "reason": "no_unique_upper_match",
+      "identity_verified": false,
+      "supported_legs": [],
+      "measurement_eligible": false
+    }
+  ],
+  "upper_costs": [
+    [
+      null
+    ],
+    [
+      null
+    ]
+  ],
+  "baseline_chain_audits": [
+    {
+      "shoulder_neck_supported": false,
+      "edges": {
+        "0": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "1": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "6": {
+          "supported": true,
+          "reason": "field_support",
+          "mean": 0.1956313349454844,
+          "fraction": 0.9
+        },
+        "7": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.09614175642083375,
+          "fraction": 0.4
+        },
+        "8": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.17953076262175854,
+          "fraction": 0.4
+        },
+        "9": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.15257377566844726,
+          "fraction": 0.6
+        },
+        "10": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "11": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        }
+      },
+      "legs": {
+        "right": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            6,
+            7,
+            8
+          ],
+          "measurement_eligible": false
+        },
+        "left": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            9,
+            10,
+            11
+          ],
+          "measurement_eligible": false
+        }
+      }
+    },
+    {
+      "shoulder_neck_supported": false,
+      "edges": {
+        "0": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.0,
+          "fraction": 0.0
+        },
+        "1": {
+          "supported": true,
+          "reason": "field_support",
+          "mean": 0.17130863927252538,
+          "fraction": 1.0
+        },
+        "6": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.12312045577013334,
+          "fraction": 0.6
+        },
+        "7": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.18151901625869754,
+          "fraction": 0.8
+        },
+        "8": {
+          "supported": true,
+          "reason": "field_support",
+          "mean": 0.16314455313724696,
+          "fraction": 1.0
+        },
+        "9": {
+          "supported": false,
+          "reason": "weak_field",
+          "mean": 0.1746449896793002,
+          "fraction": 0.7
+        },
+        "10": {
+          "supported": true,
+          "reason": "field_support",
+          "mean": 0.4173335731016339,
+          "fraction": 1.0
+        },
+        "11": {
+          "supported": true,
+          "reason": "field_support",
+          "mean": 0.21485800563331078,
+          "fraction": 0.9
+        }
+      },
+      "legs": {
+        "right": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            6,
+            7,
+            8
+          ],
+          "measurement_eligible": false
+        },
+        "left": {
+          "torso_and_chain_supported": false,
+          "chain_supported": false,
+          "edge_ids": [
+            9,
+            10,
+            11
+          ],
+          "measurement_eligible": false
+        }
+      }
+    }
+  ],
+  "accuracy": null,
+  "independent_validation": false,
+  "automatic_identity_tracking": false,
+  "measurement_eligible": false,
+  "actual_input_shape": [
+    1,
+    3,
+    368,
+    440
+  ],
+  "weights_loaded": 250,
+  "training_only_extra_weights": 176
+}

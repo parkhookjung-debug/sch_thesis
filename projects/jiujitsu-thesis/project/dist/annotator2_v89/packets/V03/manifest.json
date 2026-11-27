@@ -1,0 +1,28 @@
+{
+ "schema_version": 2,
+ "source_sha256": "5d1bb6d342ad0b40d56b7cbd4784a332bcafdaedd4998444320b6e15dbae8039",
+ "dataset_role": "vicos_live_sparring_v82",
+ "source_group": "V03",
+ "license": "CC BY-NC-SA 4.0",
+ "citation": "Hudovernik V, Skočaj D. Video-Based Detection of Combat Positions and Automatic Scoring in Jiu-jitsu. MMSports'22 (ACM MM workshop), 2022.",
+ "selection": "label/frame-index only, seed 82 (vicos_select_v82.py); ViCoS auto poses not included",
+ "images": [
+  {
+   "source_frame_index": 600314,
+   "decoded_pts_s": 10.4667,
+   "width": 1215,
+   "height": 570,
+   "sha256": "4716eedbd79ab4c935b06004e28b58a9b9ebc477011abc9c7be10bb3909de322",
+   "vicos_image": "0600314",
+   "recording": "06",
+   "official_position": "side_control2",
+   "selection_condition": "comparison_mount_side"
+  }
+ ],
+ "annotator2_subset_v89": {
+  "frames": [
+   600314
+  ],
+  "parent_manifest_sha256": "234499ac60570a902a5f062dcbb3bd88bbaa8c2aaf4296757f186eeb6a78e873"
+ }
+}

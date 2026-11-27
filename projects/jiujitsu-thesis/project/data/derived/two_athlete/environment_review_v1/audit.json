@@ -1,0 +1,808 @@
+{
+  "historical_plan_sha256": "8cd73f8629f6f9150406b4372ef2c6375a8bb7373585d374840eb47de7b4f457",
+  "review_sha256": "14c5c5d5961ec2862fb2d5bd186a2d2d60cbf7fec1e2539a87f5c5bb10d735b6",
+  "prediction_checkpoints": {
+    "rtmo": "470f4e6f140188ec51bfcdcd6aad2058097e04c3a61b732e1d553842d055cbc6",
+    "paf": "49dcb4286442797a029e891d7cb133339921e0848b1b22ec59da68476edd74e7"
+  },
+  "artifact_hashes_verified": 172,
+  "source_videos_verified": 9,
+  "diagnostic_records_recomputed": 54,
+  "files": {
+    "comparison_000.jpg": "6f0aec79dec77bfe56e9c1f525e5e59105f9a64bd47544892bbbb29653ee2c65",
+    "comparison_001.jpg": "d353e5e5ff51ee48318f794704a911f6865aeb32709dee14a31d3c4af9115e60",
+    "comparison_002.jpg": "eff4b15bacf20b157dd8f90268d159f903be78c684c01ac598af51471e9457ee",
+    "comparison_003.jpg": "936a0d8a567dd6db79d68ca95a20b511d3fc4786ec0a906cbc42ac827c04944f",
+    "comparison_004.jpg": "a2c99b2d524af73895323643132ab47d4c78888b29cf759692dcd72eb97d9044",
+    "comparison_005.jpg": "e9f883abf5ca9e4550e9a710ada1717d8c9265d3940be516d58b2b96262f7504",
+    "comparison_006.jpg": "bb68def61afe3a3804d89b004c060e5692bfa0a400a65a37ad119eba8b347c27",
+    "comparison_007.jpg": "811f2b82f795aed4ddbad3573f9e5533e0e015354b2506e364f09c0325d87886",
+    "comparison_008.jpg": "bab3f0d63d9eb5869e01a6e34cc80baff1a2cb169715b09f2c0ee1f834df765f",
+    "comparison_009.jpg": "607118d80d4e7a6adadf66f8df91ff038b639b5769bf76454461b128ba19fd67",
+    "comparison_010.jpg": "b9ad46495c26fc08e23aada0b85f5261a78c846863fdee8a11a848a3015aae87",
+    "comparison_011.jpg": "243e6396171152b387e91f5946e40ad7cb0f56653e25c1976c32505003b48d69",
+    "comparison_012.jpg": "168ed96f2c84102b62f0b35a235b01d6383d2f99584b8c12b359143baf577b28",
+    "comparison_013.jpg": "52ba6e65875d14027d74993f8f785016f5bc8a4430841207910e290b884a8a99",
+    "comparison_014.jpg": "31b65fe7e0fdf608b453c868e64fca78d35382f26e5de97ebfd472324a44af49",
+    "comparison_015.jpg": "d53d5e5cdda9f27e5e6ba432d024f665c78d7bf52ad81733e016f4cd62647b44",
+    "comparison_016.jpg": "256752ee57d12d486ee156a67cd9942848ff5821c04248abda2d0edcee029c6d",
+    "comparison_017.jpg": "349214bddd809750f0a47d8ab844662b6bea96f8d33d95105b4ea19113c1b4e2",
+    "comparison_018.jpg": "55efa1ddef11a47102ef208e2d95b1c49a0a30b5048c8a28709970d8ed6c2de3",
+    "comparison_019.jpg": "d9242a57af6c3b14fc084148f17977a12ea65e2b08fbf54c56b4b8898540bb3f",
+    "comparison_020.jpg": "dd0c961cedfc4239170b4ee53852d217e981c364d6f6a9af1875f75eaddd0dd1",
+    "comparison_021.jpg": "828dc40033e2ec18342dac89bca8e63762c18c11dfe7dbc46fc4f1f797d54125",
+    "comparison_022.jpg": "81672aebe366c4e2d4fa97724eeb8207a37a8893abc7a82a26c2356441e4ae20",
+    "comparison_023.jpg": "443cb5cb9d7efdc77300fec204f7a8be1549e016d15ea9eed4d1e4f4701f5bdb",
+    "comparison_024.jpg": "8e23b98d156c1536b61839b09d66a97641e2f29155cf414b3bd27c11d431f213",
+    "comparison_025.jpg": "dedd9c3d71d662dcc928fa139ae45932dfdcced4673e2351d7601e46150fc82c",
+    "comparison_026.jpg": "d8b643dbd54e878e61316ce9eb4afdca6fb91b2aa02606b7d42d8ca439f74790",
+    "index.html": "6fe103d8c1c54a7c51b4f7a8fae613d94f189498c8e94cc8d313242240d3217b",
+    "portable_plan.json": "f199224bb25d7569759c58fccf935e515e94b3240d9ea1cbbbabcc4b9dd00511"
+  },
+  "cases": [
+    {
+      "index": 0,
+      "video_id": "msa-iDEgKUs",
+      "frame": 51,
+      "pts_s": 1.7017,
+      "cohort": "existing",
+      "image": "comparison_000.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 6,
+          "all_person_lower_available": 33,
+          "all_person_complete_leg_chains": 11,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 6,
+          "all_person_lower_available": 20,
+          "all_person_complete_leg_chains": 4,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait competition, red/dark clothing, oblique sideline, referee and background people",
+      "observation": "Both models produce body candidates near the athletes, but folded/entangled leg endpoints and ownership remain questionable. Background candidates persist."
+    },
+    {
+      "index": 1,
+      "video_id": "msa-iDEgKUs",
+      "frame": 204,
+      "pts_s": 6.8068,
+      "cohort": "existing",
+      "image": "comparison_001.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 5,
+          "all_person_lower_available": 24,
+          "all_person_complete_leg_chains": 7,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 17,
+          "all_person_complete_leg_chains": 5,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait competition, red/dark clothing, oblique sideline, referee and background people",
+      "observation": "Both models produce body candidates near the athletes, but folded/entangled leg endpoints and ownership remain questionable. Background candidates persist."
+    },
+    {
+      "index": 2,
+      "video_id": "msa-iDEgKUs",
+      "frame": 434,
+      "pts_s": 14.481133,
+      "cohort": "existing",
+      "image": "comparison_002.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 8,
+          "all_person_lower_available": 44,
+          "all_person_complete_leg_chains": 14,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 9,
+          "all_person_lower_available": 27,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait competition, red/dark clothing, oblique sideline, referee and background people",
+      "observation": "Both models produce body candidates near the athletes, but folded/entangled leg endpoints and ownership remain questionable. Background candidates persist."
+    },
+    {
+      "index": 3,
+      "video_id": "goucySLD3Os",
+      "frame": 42,
+      "pts_s": 1.75175,
+      "cohort": "existing",
+      "image": "comparison_003.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 17,
+          "all_person_complete_leg_chains": 5,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 9,
+          "all_person_complete_leg_chains": 1,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "tight portrait competition crop, inversion, dark background, body parts outside image",
+      "observation": "At frame359 the view cuts off much of both upper bodies. RTMO still draws multiple overlapping hypotheses; PAF leaves only a partial group. This is not evidence of recovery."
+    },
+    {
+      "index": 4,
+      "video_id": "goucySLD3Os",
+      "frame": 169,
+      "pts_s": 7.048708,
+      "cohort": "existing",
+      "image": "comparison_004.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 18,
+          "all_person_complete_leg_chains": 6,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 2,
+          "all_person_lower_available": 7,
+          "all_person_complete_leg_chains": 1,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "tight portrait competition crop, inversion, dark background, body parts outside image",
+      "observation": "At frame359 the view cuts off much of both upper bodies. RTMO still draws multiple overlapping hypotheses; PAF leaves only a partial group. This is not evidence of recovery."
+    },
+    {
+      "index": 5,
+      "video_id": "goucySLD3Os",
+      "frame": 359,
+      "pts_s": 14.973292,
+      "cohort": "existing",
+      "image": "comparison_005.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 15,
+          "all_person_complete_leg_chains": 4,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 1,
+          "all_person_lower_available": 0,
+          "all_person_complete_leg_chains": 0,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "tight portrait competition crop, inversion, dark background, body parts outside image",
+      "observation": "At frame359 the view cuts off much of both upper bodies. RTMO still draws multiple overlapping hypotheses; PAF leaves only a partial group. This is not evidence of recovery."
+    },
+    {
+      "index": 6,
+      "video_id": "7oqDK4kk4-I",
+      "frame": 86,
+      "pts_s": 2.869533,
+      "cohort": "existing",
+      "image": "comparison_006.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 18,
+          "all_person_lower_available": 99,
+          "all_person_complete_leg_chains": 33,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 14,
+          "all_person_lower_available": 50,
+          "all_person_complete_leg_chains": 14,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait crowded competition, nearby referee, other bout behind athletes",
+      "observation": "At frame733 other athletes and spectators are also visible. Pose count is dominated by non-target people; the foreground folded bodies remain difficult."
+    },
+    {
+      "index": 7,
+      "video_id": "7oqDK4kk4-I",
+      "frame": 345,
+      "pts_s": 11.5115,
+      "cohort": "existing",
+      "image": "comparison_007.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 9,
+          "all_person_lower_available": 54,
+          "all_person_complete_leg_chains": 18,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 11,
+          "all_person_lower_available": 38,
+          "all_person_complete_leg_chains": 10,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait crowded competition, nearby referee, other bout behind athletes",
+      "observation": "At frame733 other athletes and spectators are also visible. Pose count is dominated by non-target people; the foreground folded bodies remain difficult."
+    },
+    {
+      "index": 8,
+      "video_id": "7oqDK4kk4-I",
+      "frame": 733,
+      "pts_s": 24.457767,
+      "cohort": "existing",
+      "image": "comparison_008.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 18,
+          "all_person_lower_available": 90,
+          "all_person_complete_leg_chains": 29,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 10,
+          "all_person_lower_available": 38,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait crowded competition, nearby referee, other bout behind athletes",
+      "observation": "At frame733 other athletes and spectators are also visible. Pose count is dominated by non-target people; the foreground folded bodies remain difficult."
+    },
+    {
+      "index": 9,
+      "video_id": "Ob6Jm8cmB_Q",
+      "frame": 57,
+      "pts_s": 1.9,
+      "cohort": "existing",
+      "image": "comparison_009.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 6,
+          "all_person_lower_available": 36,
+          "all_person_complete_leg_chains": 12,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 6,
+          "all_person_lower_available": 24,
+          "all_person_complete_leg_chains": 6,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait distant competition, overlaid text, dark similar clothing, spectators",
+      "observation": "RTMO often retains more foreground limb candidates, while PAF fragments the ground pair. At frame229 PAF also forms many background groups. Technique title is not a frame-level technique label."
+    },
+    {
+      "index": 10,
+      "video_id": "Ob6Jm8cmB_Q",
+      "frame": 229,
+      "pts_s": 7.633333,
+      "cohort": "existing",
+      "image": "comparison_010.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 2,
+          "all_person_lower_available": 12,
+          "all_person_complete_leg_chains": 4,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 13,
+          "all_person_lower_available": 38,
+          "all_person_complete_leg_chains": 9,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait distant competition, overlaid text, dark similar clothing, spectators",
+      "observation": "RTMO often retains more foreground limb candidates, while PAF fragments the ground pair. At frame229 PAF also forms many background groups. Technique title is not a frame-level technique label."
+    },
+    {
+      "index": 11,
+      "video_id": "Ob6Jm8cmB_Q",
+      "frame": 487,
+      "pts_s": 16.233333,
+      "cohort": "existing",
+      "image": "comparison_011.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 22,
+          "all_person_complete_leg_chains": 6,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 8,
+          "all_person_lower_available": 33,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait distant competition, overlaid text, dark similar clothing, spectators",
+      "observation": "RTMO often retains more foreground limb candidates, while PAF fragments the ground pair. At frame229 PAF also forms many background groups. Technique title is not a frame-level technique label."
+    },
+    {
+      "index": 12,
+      "video_id": "hC6CdluNUy8",
+      "frame": 241,
+      "pts_s": 8.041367,
+      "cohort": "existing",
+      "image": "comparison_012.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 24,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 23,
+          "all_person_lower_available": 90,
+          "all_person_complete_leg_chains": 25,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape low mat-side camera, seated audience, standing-to-ground transition",
+      "observation": "At frame241 separated standing athletes have more plausible body structure. At frame966 the ground pair collapses into incomplete or mixed output while audience detections remain. No correctness percentage assigned."
+    },
+    {
+      "index": 13,
+      "video_id": "hC6CdluNUy8",
+      "frame": 966,
+      "pts_s": 32.2322,
+      "cohort": "existing",
+      "image": "comparison_013.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 5,
+          "all_person_lower_available": 24,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 17,
+          "all_person_lower_available": 34,
+          "all_person_complete_leg_chains": 7,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape low mat-side camera, seated audience, standing-to-ground transition",
+      "observation": "At frame241 separated standing athletes have more plausible body structure. At frame966 the ground pair collapses into incomplete or mixed output while audience detections remain. No correctness percentage assigned."
+    },
+    {
+      "index": 14,
+      "video_id": "hC6CdluNUy8",
+      "frame": 2054,
+      "pts_s": 68.535133,
+      "cohort": "existing",
+      "image": "comparison_014.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 11,
+          "all_person_lower_available": 66,
+          "all_person_complete_leg_chains": 22,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 15,
+          "all_person_lower_available": 55,
+          "all_person_complete_leg_chains": 16,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape low mat-side camera, seated audience, standing-to-ground transition",
+      "observation": "At frame241 separated standing athletes have more plausible body structure. At frame966 the ground pair collapses into incomplete or mixed output while audience detections remain. No correctness percentage assigned."
+    },
+    {
+      "index": 15,
+      "video_id": "vghk73Trxtk",
+      "frame": 70,
+      "pts_s": 1.166667,
+      "cohort": "existing",
+      "image": "comparison_015.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 13,
+          "all_person_lower_available": 71,
+          "all_person_complete_leg_chains": 21,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 17,
+          "all_person_lower_available": 32,
+          "all_person_complete_leg_chains": 5,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait gym rolling, distant mat, many onlookers, dark upper clothing",
+      "observation": "At frame281 PAF largely represents the upper athlete and leaves the lower body incomplete; RTMO has additional lower-body hypotheses. At frame597 the athletes overlap nearly vertically. More points do not resolve ownership."
+    },
+    {
+      "index": 16,
+      "video_id": "vghk73Trxtk",
+      "frame": 281,
+      "pts_s": 4.683333,
+      "cohort": "existing",
+      "image": "comparison_016.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 10,
+          "all_person_lower_available": 56,
+          "all_person_complete_leg_chains": 16,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 11,
+          "all_person_lower_available": 27,
+          "all_person_complete_leg_chains": 7,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait gym rolling, distant mat, many onlookers, dark upper clothing",
+      "observation": "At frame281 PAF largely represents the upper athlete and leaves the lower body incomplete; RTMO has additional lower-body hypotheses. At frame597 the athletes overlap nearly vertically. More points do not resolve ownership."
+    },
+    {
+      "index": 17,
+      "video_id": "vghk73Trxtk",
+      "frame": 597,
+      "pts_s": 9.95,
+      "cohort": "existing",
+      "image": "comparison_017.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 11,
+          "all_person_lower_available": 62,
+          "all_person_complete_leg_chains": 18,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 8,
+          "all_person_lower_available": 31,
+          "all_person_complete_leg_chains": 7,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "portrait gym rolling, distant mat, many onlookers, dark upper clothing",
+      "observation": "At frame281 PAF largely represents the upper athlete and leaves the lower body incomplete; RTMO has additional lower-body hypotheses. At frame597 the athletes overlap nearly vertically. More points do not resolve ownership."
+    },
+    {
+      "index": 18,
+      "video_id": "w-W0ug7Edag",
+      "frame": 1199,
+      "pts_s": 40.006633,
+      "cohort": "new",
+      "image": "comparison_018.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 5,
+          "all_person_lower_available": 30,
+          "all_person_complete_leg_chains": 10,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 4,
+          "all_person_complete_leg_chains": 0,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape close elevated-oblique instruction, two similar dark rashguards, no referee",
+      "observation": "RTMO returns 5/3/4 groups although the selected frames depict two practitioners, including duplicate upper bodies and mixed lower hypotheses. PAF returns 3/2/2 groups but omits much of the entangled lower body, especially frame4799. Background removal alone cannot solve this case."
+    },
+    {
+      "index": 19,
+      "video_id": "w-W0ug7Edag",
+      "frame": 4799,
+      "pts_s": 160.126633,
+      "cohort": "new",
+      "image": "comparison_019.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 18,
+          "all_person_complete_leg_chains": 6,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 2,
+          "all_person_lower_available": 0,
+          "all_person_complete_leg_chains": 0,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape close elevated-oblique instruction, two similar dark rashguards, no referee",
+      "observation": "RTMO returns 5/3/4 groups although the selected frames depict two practitioners, including duplicate upper bodies and mixed lower hypotheses. PAF returns 3/2/2 groups but omits much of the entangled lower body, especially frame4799. Background removal alone cannot solve this case."
+    },
+    {
+      "index": 20,
+      "video_id": "w-W0ug7Edag",
+      "frame": 10199,
+      "pts_s": 340.306633,
+      "cohort": "new",
+      "image": "comparison_020.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 24,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 2,
+          "all_person_lower_available": 6,
+          "all_person_complete_leg_chains": 1,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape close elevated-oblique instruction, two similar dark rashguards, no referee",
+      "observation": "RTMO returns 5/3/4 groups although the selected frames depict two practitioners, including duplicate upper bodies and mixed lower hypotheses. PAF returns 3/2/2 groups but omits much of the entangled lower body, especially frame4799. Background removal alone cannot solve this case."
+    },
+    {
+      "index": 21,
+      "video_id": "7k9gz9O2CWE",
+      "frame": 2984,
+      "pts_s": 99.466667,
+      "cohort": "new",
+      "image": "comparison_021.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 24,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 14,
+          "all_person_complete_leg_chains": 4,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape instruction, white versus dark rashguard, visible size difference, cleaner background",
+      "observation": "Frame2984 has separated seated bodies, yet duplicate/fragment groups still appear. At frame11939 the inverted lower practitioner is poorly represented by PAF; RTMO overlays several competing hypotheses. At25371 two RTMO groups still do not establish correct knee/ankle ownership."
+    },
+    {
+      "index": 22,
+      "video_id": "7k9gz9O2CWE",
+      "frame": 11939,
+      "pts_s": 397.966667,
+      "cohort": "new",
+      "image": "comparison_022.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 5,
+          "all_person_lower_available": 30,
+          "all_person_complete_leg_chains": 10,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 1,
+          "all_person_lower_available": 4,
+          "all_person_complete_leg_chains": 1,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape instruction, white versus dark rashguard, visible size difference, cleaner background",
+      "observation": "Frame2984 has separated seated bodies, yet duplicate/fragment groups still appear. At frame11939 the inverted lower practitioner is poorly represented by PAF; RTMO overlays several competing hypotheses. At25371 two RTMO groups still do not establish correct knee/ankle ownership."
+    },
+    {
+      "index": 23,
+      "video_id": "7k9gz9O2CWE",
+      "frame": 25371,
+      "pts_s": 845.7,
+      "cohort": "new",
+      "image": "comparison_023.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 2,
+          "all_person_lower_available": 12,
+          "all_person_complete_leg_chains": 4,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 10,
+          "all_person_complete_leg_chains": 2,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "landscape instruction, white versus dark rashguard, visible size difference, cleaner background",
+      "observation": "Frame2984 has separated seated bodies, yet duplicate/fragment groups still appear. At frame11939 the inverted lower practitioner is poorly represented by PAF; RTMO overlays several competing hypotheses. At25371 two RTMO groups still do not establish correct knee/ankle ownership."
+    },
+    {
+      "index": 24,
+      "video_id": "BUsPuOYclnQ",
+      "frame": 931,
+      "pts_s": 37.24,
+      "cohort": "new",
+      "image": "comparison_024.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 7,
+          "all_person_lower_available": 36,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 16,
+          "all_person_complete_leg_chains": 4,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "broadcast grappling in cage, blue versus dark clothing, foreground referee, changing camera view",
+      "observation": "At frame3726 RTMO's two candidates correspond visually to referee and a merged ground-pair region, not a verified two-athlete solution. PAF separates some upper fragments but has incomplete lower chains. At7918 entanglement and referee overlap remain. Do not link these separated samples as one continuous camera track."
+    },
+    {
+      "index": 25,
+      "video_id": "BUsPuOYclnQ",
+      "frame": 3726,
+      "pts_s": 149.04,
+      "cohort": "new",
+      "image": "comparison_025.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 2,
+          "all_person_lower_available": 10,
+          "all_person_complete_leg_chains": 2,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 3,
+          "all_person_lower_available": 3,
+          "all_person_complete_leg_chains": 0,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "broadcast grappling in cage, blue versus dark clothing, foreground referee, changing camera view",
+      "observation": "At frame3726 RTMO's two candidates correspond visually to referee and a merged ground-pair region, not a verified two-athlete solution. PAF separates some upper fragments but has incomplete lower chains. At7918 entanglement and referee overlap remain. Do not link these separated samples as one continuous camera track."
+    },
+    {
+      "index": 26,
+      "video_id": "BUsPuOYclnQ",
+      "frame": 7918,
+      "pts_s": 316.72,
+      "cohort": "new",
+      "image": "comparison_026.jpg",
+      "statistics": {
+        "rtmo": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 24,
+          "all_person_complete_leg_chains": 8,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        },
+        "paf": {
+          "all_person_candidates": 4,
+          "all_person_lower_available": 5,
+          "all_person_complete_leg_chains": 1,
+          "accuracy": null,
+          "athlete_detection_rate": null,
+          "identity_verified": false
+        }
+      },
+      "environment": "broadcast grappling in cage, blue versus dark clothing, foreground referee, changing camera view",
+      "observation": "At frame3726 RTMO's two candidates correspond visually to referee and a merged ground-pair region, not a verified two-athlete solution. PAF separates some upper fragments but has incomplete lower chains. At7918 entanglement and referee overlap remain. Do not link these separated samples as one continuous camera track."
+    }
+  ],
+  "inference_performed": false,
+  "accuracy": null,
+  "relocation": [
+    {
+      "from": "C:/Users/parkh/Documents/ChatGPT/\uc8fc\uc9d3\uc218 \ub17c\ubb38/output/environment_video_batch_v2",
+      "to": "D:/Assign/JIUJITSU/data/derived/environment_video_batch_v2"
+    }
+  ]
+}

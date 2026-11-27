@@ -1,0 +1,1016 @@
+{
+ "protocol": "v88 merged annotations, @0.05, hips+knees+ankles; eval keyframes exclude each group's first; LAMBDA=0.5, GATE=0.6, SMIN=0.3 (not tuned)",
+ "groups": 25,
+ "variants": {
+  "gt_box_iou": {
+   "n": 1062,
+   "correct": 688,
+   "rate": 0.647834274952919,
+   "opponent_swap": 208,
+   "position_drift": 158,
+   "missing": 8,
+   "group_ci": {
+    "lo": 0.5641677255400254,
+    "hi": 0.7306791569086651,
+    "groups": 25
+   }
+  },
+  "oracle": {
+   "n": 1062,
+   "correct": 827,
+   "rate": 0.7787193973634652,
+   "opponent_swap": 54,
+   "position_drift": 126,
+   "missing": 55,
+   "group_ci": {
+    "lo": 0.7077922077922078,
+    "hi": 0.8475665748393021,
+    "groups": 25
+   }
+  },
+  "reinit": {
+   "n": 1062,
+   "correct": 715,
+   "rate": 0.6732580037664784,
+   "opponent_swap": 129,
+   "position_drift": 186,
+   "missing": 32,
+   "group_ci": {
+    "lo": 0.5710549258936356,
+    "hi": 0.7694145758661888,
+    "groups": 25
+   }
+  },
+  "legs": {
+   "n": 1062,
+   "correct": 730,
+   "rate": 0.687382297551789,
+   "opponent_swap": 104,
+   "position_drift": 196,
+   "missing": 32,
+   "group_ci": {
+    "lo": 0.5823888404533566,
+    "hi": 0.7810304449648712,
+    "groups": 25
+   }
+  }
+ },
+ "by_occlusion": {
+  "gt_box_iou": {
+   "L0": {
+    "n": 787,
+    "correct": 547,
+    "rate": 0.6950444726810674,
+    "opponent_swap": 146,
+    "position_drift": 87,
+    "missing": 7
+   },
+   "L1": {
+    "n": 113,
+    "correct": 64,
+    "rate": 0.5663716814159292,
+    "opponent_swap": 20,
+    "position_drift": 29,
+    "missing": 0
+   },
+   "L2": {
+    "n": 162,
+    "correct": 77,
+    "rate": 0.47530864197530864,
+    "opponent_swap": 42,
+    "position_drift": 42,
+    "missing": 1
+   }
+  },
+  "oracle": {
+   "L0": {
+    "n": 787,
+    "correct": 653,
+    "rate": 0.829733163913596,
+    "opponent_swap": 37,
+    "position_drift": 64,
+    "missing": 33
+   },
+   "L1": {
+    "n": 113,
+    "correct": 78,
+    "rate": 0.6902654867256637,
+    "opponent_swap": 7,
+    "position_drift": 18,
+    "missing": 10
+   },
+   "L2": {
+    "n": 162,
+    "correct": 96,
+    "rate": 0.5925925925925926,
+    "opponent_swap": 10,
+    "position_drift": 44,
+    "missing": 12
+   }
+  },
+  "reinit": {
+   "L0": {
+    "n": 787,
+    "correct": 562,
+    "rate": 0.7141041931385006,
+    "opponent_swap": 95,
+    "position_drift": 104,
+    "missing": 26
+   },
+   "L1": {
+    "n": 113,
+    "correct": 66,
+    "rate": 0.584070796460177,
+    "opponent_swap": 15,
+    "position_drift": 30,
+    "missing": 2
+   },
+   "L2": {
+    "n": 162,
+    "correct": 87,
+    "rate": 0.5370370370370371,
+    "opponent_swap": 19,
+    "position_drift": 52,
+    "missing": 4
+   }
+  },
+  "legs": {
+   "L0": {
+    "n": 787,
+    "correct": 576,
+    "rate": 0.7318932655654383,
+    "opponent_swap": 75,
+    "position_drift": 110,
+    "missing": 26
+   },
+   "L1": {
+    "n": 113,
+    "correct": 66,
+    "rate": 0.584070796460177,
+    "opponent_swap": 13,
+    "position_drift": 32,
+    "missing": 2
+   },
+   "L2": {
+    "n": 162,
+    "correct": 88,
+    "rate": 0.5432098765432098,
+    "opponent_swap": 16,
+    "position_drift": 54,
+    "missing": 4
+   }
+  }
+ },
+ "per_group": {
+  "G01": {
+   "gt_box_iou": {
+    "n": 75,
+    "correct": 40,
+    "rate": 0.5333333333333333,
+    "opponent_swap": 25,
+    "position_drift": 10,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 75,
+    "correct": 60,
+    "rate": 0.8,
+    "opponent_swap": 1,
+    "position_drift": 11,
+    "missing": 3
+   },
+   "reinit": {
+    "n": 75,
+    "correct": 60,
+    "rate": 0.8,
+    "opponent_swap": 1,
+    "position_drift": 14,
+    "missing": 0
+   },
+   "legs": {
+    "n": 75,
+    "correct": 60,
+    "rate": 0.8,
+    "opponent_swap": 1,
+    "position_drift": 14,
+    "missing": 0
+   }
+  },
+  "G03": {
+   "gt_box_iou": {
+    "n": 108,
+    "correct": 100,
+    "rate": 0.9259259259259259,
+    "opponent_swap": 3,
+    "position_drift": 5,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 108,
+    "correct": 100,
+    "rate": 0.9259259259259259,
+    "opponent_swap": 3,
+    "position_drift": 5,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 108,
+    "correct": 100,
+    "rate": 0.9259259259259259,
+    "opponent_swap": 3,
+    "position_drift": 5,
+    "missing": 0
+   },
+   "legs": {
+    "n": 108,
+    "correct": 100,
+    "rate": 0.9259259259259259,
+    "opponent_swap": 3,
+    "position_drift": 5,
+    "missing": 0
+   }
+  },
+  "G04": {
+   "gt_box_iou": {
+    "n": 93,
+    "correct": 66,
+    "rate": 0.7096774193548387,
+    "opponent_swap": 8,
+    "position_drift": 19,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 93,
+    "correct": 73,
+    "rate": 0.7849462365591398,
+    "opponent_swap": 7,
+    "position_drift": 13,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 93,
+    "correct": 64,
+    "rate": 0.6881720430107527,
+    "opponent_swap": 16,
+    "position_drift": 13,
+    "missing": 0
+   },
+   "legs": {
+    "n": 93,
+    "correct": 72,
+    "rate": 0.7741935483870968,
+    "opponent_swap": 6,
+    "position_drift": 15,
+    "missing": 0
+   }
+  },
+  "G05": {
+   "gt_box_iou": {
+    "n": 93,
+    "correct": 53,
+    "rate": 0.5698924731182796,
+    "opponent_swap": 10,
+    "position_drift": 26,
+    "missing": 4
+   },
+   "oracle": {
+    "n": 93,
+    "correct": 53,
+    "rate": 0.5698924731182796,
+    "opponent_swap": 8,
+    "position_drift": 20,
+    "missing": 12
+   },
+   "reinit": {
+    "n": 93,
+    "correct": 45,
+    "rate": 0.4838709677419355,
+    "opponent_swap": 14,
+    "position_drift": 34,
+    "missing": 0
+   },
+   "legs": {
+    "n": 93,
+    "correct": 45,
+    "rate": 0.4838709677419355,
+    "opponent_swap": 13,
+    "position_drift": 35,
+    "missing": 0
+   }
+  },
+  "G08": {
+   "gt_box_iou": {
+    "n": 82,
+    "correct": 36,
+    "rate": 0.43902439024390244,
+    "opponent_swap": 22,
+    "position_drift": 24,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 82,
+    "correct": 42,
+    "rate": 0.5121951219512195,
+    "opponent_swap": 9,
+    "position_drift": 15,
+    "missing": 16
+   },
+   "reinit": {
+    "n": 82,
+    "correct": 22,
+    "rate": 0.2682926829268293,
+    "opponent_swap": 24,
+    "position_drift": 31,
+    "missing": 5
+   },
+   "legs": {
+    "n": 82,
+    "correct": 21,
+    "rate": 0.25609756097560976,
+    "opponent_swap": 20,
+    "position_drift": 36,
+    "missing": 5
+   }
+  },
+  "G09": {
+   "gt_box_iou": {
+    "n": 64,
+    "correct": 39,
+    "rate": 0.609375,
+    "opponent_swap": 18,
+    "position_drift": 7,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 64,
+    "correct": 50,
+    "rate": 0.78125,
+    "opponent_swap": 3,
+    "position_drift": 11,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 64,
+    "correct": 32,
+    "rate": 0.5,
+    "opponent_swap": 19,
+    "position_drift": 13,
+    "missing": 0
+   },
+   "legs": {
+    "n": 64,
+    "correct": 35,
+    "rate": 0.546875,
+    "opponent_swap": 17,
+    "position_drift": 12,
+    "missing": 0
+   }
+  },
+  "G10": {
+   "gt_box_iou": {
+    "n": 43,
+    "correct": 39,
+    "rate": 0.9069767441860465,
+    "opponent_swap": 2,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 43,
+    "correct": 39,
+    "rate": 0.9069767441860465,
+    "opponent_swap": 2,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 43,
+    "correct": 39,
+    "rate": 0.9069767441860465,
+    "opponent_swap": 2,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "legs": {
+    "n": 43,
+    "correct": 39,
+    "rate": 0.9069767441860465,
+    "opponent_swap": 2,
+    "position_drift": 2,
+    "missing": 0
+   }
+  },
+  "G11": {
+   "gt_box_iou": {
+    "n": 17,
+    "correct": 17,
+    "rate": 1.0,
+    "opponent_swap": 0,
+    "position_drift": 0,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 17,
+    "correct": 17,
+    "rate": 1.0,
+    "opponent_swap": 0,
+    "position_drift": 0,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 17,
+    "correct": 17,
+    "rate": 1.0,
+    "opponent_swap": 0,
+    "position_drift": 0,
+    "missing": 0
+   },
+   "legs": {
+    "n": 17,
+    "correct": 17,
+    "rate": 1.0,
+    "opponent_swap": 0,
+    "position_drift": 0,
+    "missing": 0
+   }
+  },
+  "G13": {
+   "gt_box_iou": {
+    "n": 31,
+    "correct": 25,
+    "rate": 0.8064516129032258,
+    "opponent_swap": 2,
+    "position_drift": 4,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 31,
+    "correct": 28,
+    "rate": 0.9032258064516129,
+    "opponent_swap": 0,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 31,
+    "correct": 28,
+    "rate": 0.9032258064516129,
+    "opponent_swap": 0,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "legs": {
+    "n": 31,
+    "correct": 28,
+    "rate": 0.9032258064516129,
+    "opponent_swap": 0,
+    "position_drift": 3,
+    "missing": 0
+   }
+  },
+  "G15": {
+   "gt_box_iou": {
+    "n": 62,
+    "correct": 54,
+    "rate": 0.8709677419354839,
+    "opponent_swap": 8,
+    "position_drift": 0,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 62,
+    "correct": 58,
+    "rate": 0.9354838709677419,
+    "opponent_swap": 4,
+    "position_drift": 0,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 62,
+    "correct": 43,
+    "rate": 0.6935483870967742,
+    "opponent_swap": 17,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "legs": {
+    "n": 62,
+    "correct": 48,
+    "rate": 0.7741935483870968,
+    "opponent_swap": 9,
+    "position_drift": 5,
+    "missing": 0
+   }
+  },
+  "G17": {
+   "gt_box_iou": {
+    "n": 29,
+    "correct": 27,
+    "rate": 0.9310344827586207,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 29,
+    "correct": 28,
+    "rate": 0.9655172413793104,
+    "opponent_swap": 0,
+    "position_drift": 1,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 29,
+    "correct": 26,
+    "rate": 0.896551724137931,
+    "opponent_swap": 2,
+    "position_drift": 1,
+    "missing": 0
+   },
+   "legs": {
+    "n": 29,
+    "correct": 26,
+    "rate": 0.896551724137931,
+    "opponent_swap": 2,
+    "position_drift": 1,
+    "missing": 0
+   }
+  },
+  "G19": {
+   "gt_box_iou": {
+    "n": 22,
+    "correct": 19,
+    "rate": 0.8636363636363636,
+    "opponent_swap": 0,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 22,
+    "correct": 20,
+    "rate": 0.9090909090909091,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 22,
+    "correct": 18,
+    "rate": 0.8181818181818182,
+    "opponent_swap": 1,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "legs": {
+    "n": 22,
+    "correct": 20,
+    "rate": 0.9090909090909091,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 0
+   }
+  },
+  "G20": {
+   "gt_box_iou": {
+    "n": 40,
+    "correct": 21,
+    "rate": 0.525,
+    "opponent_swap": 13,
+    "position_drift": 6,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 40,
+    "correct": 31,
+    "rate": 0.775,
+    "opponent_swap": 1,
+    "position_drift": 8,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 40,
+    "correct": 30,
+    "rate": 0.75,
+    "opponent_swap": 1,
+    "position_drift": 9,
+    "missing": 0
+   },
+   "legs": {
+    "n": 40,
+    "correct": 29,
+    "rate": 0.725,
+    "opponent_swap": 1,
+    "position_drift": 10,
+    "missing": 0
+   }
+  },
+  "G21": {
+   "gt_box_iou": {
+    "n": 8,
+    "correct": 5,
+    "rate": 0.625,
+    "opponent_swap": 0,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 8,
+    "correct": 5,
+    "rate": 0.625,
+    "opponent_swap": 0,
+    "position_drift": 1,
+    "missing": 2
+   },
+   "reinit": {
+    "n": 8,
+    "correct": 3,
+    "rate": 0.375,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 3
+   },
+   "legs": {
+    "n": 8,
+    "correct": 3,
+    "rate": 0.375,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 3
+   }
+  },
+  "G24": {
+   "gt_box_iou": {
+    "n": 27,
+    "correct": 9,
+    "rate": 0.3333333333333333,
+    "opponent_swap": 4,
+    "position_drift": 14,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 27,
+    "correct": 10,
+    "rate": 0.37037037037037035,
+    "opponent_swap": 1,
+    "position_drift": 8,
+    "missing": 8
+   },
+   "reinit": {
+    "n": 27,
+    "correct": 8,
+    "rate": 0.2962962962962963,
+    "opponent_swap": 4,
+    "position_drift": 15,
+    "missing": 0
+   },
+   "legs": {
+    "n": 27,
+    "correct": 9,
+    "rate": 0.3333333333333333,
+    "opponent_swap": 4,
+    "position_drift": 14,
+    "missing": 0
+   }
+  },
+  "G26": {
+   "gt_box_iou": {
+    "n": 23,
+    "correct": 14,
+    "rate": 0.6086956521739131,
+    "opponent_swap": 7,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 23,
+    "correct": 17,
+    "rate": 0.7391304347826086,
+    "opponent_swap": 4,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 23,
+    "correct": 15,
+    "rate": 0.6521739130434783,
+    "opponent_swap": 4,
+    "position_drift": 1,
+    "missing": 3
+   },
+   "legs": {
+    "n": 23,
+    "correct": 15,
+    "rate": 0.6521739130434783,
+    "opponent_swap": 4,
+    "position_drift": 1,
+    "missing": 3
+   }
+  },
+  "G27": {
+   "gt_box_iou": {
+    "n": 16,
+    "correct": 15,
+    "rate": 0.9375,
+    "opponent_swap": 0,
+    "position_drift": 1,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 16,
+    "correct": 15,
+    "rate": 0.9375,
+    "opponent_swap": 0,
+    "position_drift": 1,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 16,
+    "correct": 14,
+    "rate": 0.875,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "legs": {
+    "n": 16,
+    "correct": 13,
+    "rate": 0.8125,
+    "opponent_swap": 0,
+    "position_drift": 3,
+    "missing": 0
+   }
+  },
+  "G30": {
+   "gt_box_iou": {
+    "n": 32,
+    "correct": 24,
+    "rate": 0.75,
+    "opponent_swap": 3,
+    "position_drift": 5,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 32,
+    "correct": 30,
+    "rate": 0.9375,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 32,
+    "correct": 26,
+    "rate": 0.8125,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 4
+   },
+   "legs": {
+    "n": 32,
+    "correct": 26,
+    "rate": 0.8125,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 4
+   }
+  },
+  "G32": {
+   "gt_box_iou": {
+    "n": 29,
+    "correct": 12,
+    "rate": 0.41379310344827586,
+    "opponent_swap": 8,
+    "position_drift": 5,
+    "missing": 4
+   },
+   "oracle": {
+    "n": 29,
+    "correct": 14,
+    "rate": 0.4827586206896552,
+    "opponent_swap": 5,
+    "position_drift": 4,
+    "missing": 6
+   },
+   "reinit": {
+    "n": 29,
+    "correct": 9,
+    "rate": 0.3103448275862069,
+    "opponent_swap": 8,
+    "position_drift": 12,
+    "missing": 0
+   },
+   "legs": {
+    "n": 29,
+    "correct": 10,
+    "rate": 0.3448275862068966,
+    "opponent_swap": 6,
+    "position_drift": 13,
+    "missing": 0
+   }
+  },
+  "G33": {
+   "gt_box_iou": {
+    "n": 35,
+    "correct": 18,
+    "rate": 0.5142857142857142,
+    "opponent_swap": 14,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 35,
+    "correct": 27,
+    "rate": 0.7714285714285715,
+    "opponent_swap": 2,
+    "position_drift": 1,
+    "missing": 5
+   },
+   "reinit": {
+    "n": 35,
+    "correct": 27,
+    "rate": 0.7714285714285715,
+    "opponent_swap": 4,
+    "position_drift": 4,
+    "missing": 0
+   },
+   "legs": {
+    "n": 35,
+    "correct": 27,
+    "rate": 0.7714285714285715,
+    "opponent_swap": 4,
+    "position_drift": 4,
+    "missing": 0
+   }
+  },
+  "G36": {
+   "gt_box_iou": {
+    "n": 38,
+    "correct": 20,
+    "rate": 0.5263157894736842,
+    "opponent_swap": 16,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 38,
+    "correct": 33,
+    "rate": 0.868421052631579,
+    "opponent_swap": 3,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 38,
+    "correct": 23,
+    "rate": 0.6052631578947368,
+    "opponent_swap": 3,
+    "position_drift": 2,
+    "missing": 10
+   },
+   "legs": {
+    "n": 38,
+    "correct": 22,
+    "rate": 0.5789473684210527,
+    "opponent_swap": 5,
+    "position_drift": 1,
+    "missing": 10
+   }
+  },
+  "G37": {
+   "gt_box_iou": {
+    "n": 39,
+    "correct": 18,
+    "rate": 0.46153846153846156,
+    "opponent_swap": 17,
+    "position_drift": 4,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 39,
+    "correct": 36,
+    "rate": 0.9230769230769231,
+    "opponent_swap": 0,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 39,
+    "correct": 34,
+    "rate": 0.8717948717948718,
+    "opponent_swap": 1,
+    "position_drift": 4,
+    "missing": 0
+   },
+   "legs": {
+    "n": 39,
+    "correct": 35,
+    "rate": 0.8974358974358975,
+    "opponent_swap": 0,
+    "position_drift": 4,
+    "missing": 0
+   }
+  },
+  "G44": {
+   "gt_box_iou": {
+    "n": 15,
+    "correct": 5,
+    "rate": 0.3333333333333333,
+    "opponent_swap": 3,
+    "position_drift": 7,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 15,
+    "correct": 6,
+    "rate": 0.4,
+    "opponent_swap": 0,
+    "position_drift": 6,
+    "missing": 3
+   },
+   "reinit": {
+    "n": 15,
+    "correct": 1,
+    "rate": 0.06666666666666667,
+    "opponent_swap": 3,
+    "position_drift": 7,
+    "missing": 4
+   },
+   "legs": {
+    "n": 15,
+    "correct": 1,
+    "rate": 0.06666666666666667,
+    "opponent_swap": 3,
+    "position_drift": 7,
+    "missing": 4
+   }
+  },
+  "G45": {
+   "gt_box_iou": {
+    "n": 28,
+    "correct": 8,
+    "rate": 0.2857142857142857,
+    "opponent_swap": 18,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 28,
+    "correct": 24,
+    "rate": 0.8571428571428571,
+    "opponent_swap": 1,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 28,
+    "correct": 24,
+    "rate": 0.8571428571428571,
+    "opponent_swap": 1,
+    "position_drift": 3,
+    "missing": 0
+   },
+   "legs": {
+    "n": 28,
+    "correct": 24,
+    "rate": 0.8571428571428571,
+    "opponent_swap": 1,
+    "position_drift": 3,
+    "missing": 0
+   }
+  },
+  "G55": {
+   "gt_box_iou": {
+    "n": 13,
+    "correct": 4,
+    "rate": 0.3076923076923077,
+    "opponent_swap": 7,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "oracle": {
+    "n": 13,
+    "correct": 11,
+    "rate": 0.8461538461538461,
+    "opponent_swap": 0,
+    "position_drift": 2,
+    "missing": 0
+   },
+   "reinit": {
+    "n": 13,
+    "correct": 7,
+    "rate": 0.5384615384615384,
+    "opponent_swap": 1,
+    "position_drift": 2,
+    "missing": 3
+   },
+   "legs": {
+    "n": 13,
+    "correct": 5,
+    "rate": 0.38461538461538464,
+    "opponent_swap": 3,
+    "position_drift": 2,
+    "missing": 3
+   }
+  }
+ }
+}

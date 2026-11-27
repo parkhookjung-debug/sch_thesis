@@ -1,0 +1,756 @@
+{
+ "sample": {
+  "leg_entanglement": {
+   "groups": 17,
+   "frames": 103,
+   "joints": 1236,
+   "judgeable": 830,
+   "frames_per_group": {
+    "10": 3,
+    "5": 13,
+    "8": 1
+   }
+  },
+  "comparison": {
+   "groups": 8,
+   "frames": 56,
+   "joints": 672,
+   "judgeable": 437,
+   "frames_per_group": {
+    "10": 3,
+    "5": 4,
+    "6": 1
+   }
+  },
+  "vicos_live_sparring": {
+   "groups": 3,
+   "frames": 15,
+   "joints": 180,
+   "judgeable": 97,
+   "frames_per_group": {
+    "5": 3
+   }
+  },
+  "all": {
+   "groups": 28,
+   "frames": 174,
+   "joints": 2088,
+   "judgeable": 1364,
+   "frames_per_group": {
+    "10": 6,
+    "5": 20,
+    "8": 1,
+    "6": 1
+   }
+  }
+ },
+ "crosstab": [
+  {
+   "condition": "comparison",
+   "activity": "demo",
+   "attire": "gi",
+   "groups": 3,
+   "frames": 20
+  },
+  {
+   "condition": "comparison",
+   "activity": "demo",
+   "attire": "no_gi",
+   "groups": 1,
+   "frames": 10
+  },
+  {
+   "condition": "comparison",
+   "activity": "live",
+   "attire": "gi",
+   "groups": 2,
+   "frames": 10
+  },
+  {
+   "condition": "comparison",
+   "activity": "live",
+   "attire": "mixed",
+   "groups": 1,
+   "frames": 6
+  },
+  {
+   "condition": "comparison",
+   "activity": "live",
+   "attire": "no_gi",
+   "groups": 1,
+   "frames": 10
+  },
+  {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "gi",
+   "groups": 5,
+   "frames": 33
+  },
+  {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "groups": 9,
+   "frames": 55
+  },
+  {
+   "condition": "leg_entanglement",
+   "activity": "live",
+   "attire": "gi",
+   "groups": 1,
+   "frames": 5
+  },
+  {
+   "condition": "leg_entanglement",
+   "activity": "live",
+   "attire": "no_gi",
+   "groups": 2,
+   "frames": 10
+  },
+  {
+   "condition": "vicos_live_sparring",
+   "activity": "live",
+   "attire": "see_frames",
+   "groups": 3,
+   "frames": 15
+  }
+ ],
+ "occlusion_by_joint": {
+  "hip": {
+   "L0": 309,
+   "L1": 64,
+   "L2": 39,
+   "L3": 284
+  },
+  "knee": {
+   "L0": 388,
+   "L3": 211,
+   "L2": 69,
+   "L1": 28
+  },
+  "ankle": {
+   "L0": 328,
+   "L3": 229,
+   "L2": 86,
+   "L1": 53
+  }
+ },
+ "occlusion_by_condition": {
+  "leg_entanglement": {
+   "L0": 603,
+   "L3": 406,
+   "L1": 75,
+   "L2": 152
+  },
+  "comparison": {
+   "L1": 61,
+   "L0": 346,
+   "L2": 30,
+   "L3": 235
+  },
+  "vicos_live_sparring": {
+   "L0": 76,
+   "L3": 83,
+   "L1": 9,
+   "L2": 12
+  }
+ },
+ "occlusion_all": {
+  "L0": 1025,
+  "L3": 724,
+  "L1": 145,
+  "L2": 194
+ },
+ "per_group": {
+  "G01": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 10,
+   "joints": 120,
+   "L0": 0.5166666666666667,
+   "L1": 0.058333333333333334,
+   "L2": 0.125,
+   "L3": 0.3,
+   "l2_of_judgeable": 0.17857142857142858
+  },
+  "G03": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 10,
+   "joints": 120,
+   "L0": 0.75,
+   "L1": 0.016666666666666666,
+   "L2": 0.23333333333333334,
+   "L3": 0.0,
+   "l2_of_judgeable": 0.23333333333333334
+  },
+  "G04": {
+   "condition": "comparison",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 10,
+   "joints": 120,
+   "L0": 0.575,
+   "L1": 0.15833333333333333,
+   "L2": 0.13333333333333333,
+   "L3": 0.13333333333333333,
+   "l2_of_judgeable": 0.15384615384615385
+  },
+  "G05": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 10,
+   "joints": 120,
+   "L0": 0.4583333333333333,
+   "L1": 0.175,
+   "L2": 0.19166666666666668,
+   "L3": 0.175,
+   "l2_of_judgeable": 0.23232323232323232
+  },
+  "G08": {
+   "condition": "comparison",
+   "activity": "live",
+   "attire": "no_gi",
+   "frames": 10,
+   "joints": 120,
+   "L0": 0.6416666666666667,
+   "L1": 0.09166666666666666,
+   "L2": 0.025,
+   "L3": 0.24166666666666667,
+   "l2_of_judgeable": 0.03296703296703297
+  },
+  "G09": {
+   "condition": "comparison",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 10,
+   "joints": 120,
+   "L0": 0.45,
+   "L1": 0.09166666666666666,
+   "L2": 0.058333333333333334,
+   "L3": 0.4,
+   "l2_of_judgeable": 0.09722222222222222
+  },
+  "G10": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.6333333333333333,
+   "L1": 0.11666666666666667,
+   "L2": 0.13333333333333333,
+   "L3": 0.11666666666666667,
+   "l2_of_judgeable": 0.1509433962264151
+  },
+  "G11": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.3333333333333333,
+   "L1": 0.11666666666666667,
+   "L2": 0.0,
+   "L3": 0.55,
+   "l2_of_judgeable": 0.0
+  },
+  "G13": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.5,
+   "L1": 0.18333333333333332,
+   "L2": 0.0,
+   "L3": 0.31666666666666665,
+   "l2_of_judgeable": 0.0
+  },
+  "G15": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 8,
+   "joints": 96,
+   "L0": 0.6666666666666666,
+   "L1": 0.03125,
+   "L2": 0.0625,
+   "L3": 0.23958333333333334,
+   "l2_of_judgeable": 0.0821917808219178
+  },
+  "G17": {
+   "condition": "comparison",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.48333333333333334,
+   "L1": 0.13333333333333333,
+   "L2": 0.0,
+   "L3": 0.38333333333333336,
+   "l2_of_judgeable": 0.0
+  },
+  "G19": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.38333333333333336,
+   "L1": 0.03333333333333333,
+   "L2": 0.06666666666666667,
+   "L3": 0.5166666666666667,
+   "l2_of_judgeable": 0.13793103448275862
+  },
+  "G20": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.6333333333333333,
+   "L1": 0.08333333333333333,
+   "L2": 0.11666666666666667,
+   "L3": 0.16666666666666666,
+   "l2_of_judgeable": 0.14
+  },
+  "G21": {
+   "condition": "comparison",
+   "activity": "live",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.21666666666666667,
+   "L1": 0.0,
+   "L2": 0.016666666666666666,
+   "L3": 0.7666666666666667,
+   "l2_of_judgeable": 0.07142857142857142
+  },
+  "G24": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.4,
+   "L1": 0.1,
+   "L2": 0.1,
+   "L3": 0.4,
+   "l2_of_judgeable": 0.16666666666666666
+  },
+  "G26": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.36666666666666664,
+   "L1": 0.0,
+   "L2": 0.13333333333333333,
+   "L3": 0.5,
+   "l2_of_judgeable": 0.26666666666666666
+  },
+  "G27": {
+   "condition": "leg_entanglement",
+   "activity": "live",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.4,
+   "L1": 0.0,
+   "L2": 0.016666666666666666,
+   "L3": 0.5833333333333334,
+   "l2_of_judgeable": 0.04
+  },
+  "G30": {
+   "condition": "comparison",
+   "activity": "demo",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.5833333333333334,
+   "L1": 0.08333333333333333,
+   "L2": 0.016666666666666666,
+   "L3": 0.31666666666666665,
+   "l2_of_judgeable": 0.024390243902439025
+  },
+  "G32": {
+   "condition": "comparison",
+   "activity": "live",
+   "attire": "gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.48333333333333334,
+   "L1": 0.03333333333333333,
+   "L2": 0.016666666666666666,
+   "L3": 0.4666666666666667,
+   "l2_of_judgeable": 0.03125
+  },
+  "G33": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.55,
+   "L1": 0.0,
+   "L2": 0.21666666666666667,
+   "L3": 0.23333333333333334,
+   "l2_of_judgeable": 0.2826086956521739
+  },
+  "G36": {
+   "condition": "comparison",
+   "activity": "live",
+   "attire": "mixed",
+   "frames": 6,
+   "joints": 72,
+   "L0": 0.5555555555555556,
+   "L1": 0.06944444444444445,
+   "L2": 0.013888888888888888,
+   "L3": 0.3611111111111111,
+   "l2_of_judgeable": 0.021739130434782608
+  },
+  "G37": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.5166666666666667,
+   "L1": 0.05,
+   "L2": 0.21666666666666667,
+   "L3": 0.21666666666666667,
+   "l2_of_judgeable": 0.2765957446808511
+  },
+  "G44": {
+   "condition": "leg_entanglement",
+   "activity": "live",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.18333333333333332,
+   "L1": 0.0,
+   "L2": 0.13333333333333333,
+   "L3": 0.6833333333333333,
+   "l2_of_judgeable": 0.42105263157894735
+  },
+  "G45": {
+   "condition": "leg_entanglement",
+   "activity": "demo",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.4166666666666667,
+   "L1": 0.0,
+   "L2": 0.18333333333333332,
+   "L3": 0.4,
+   "l2_of_judgeable": 0.3055555555555556
+  },
+  "G55": {
+   "condition": "leg_entanglement",
+   "activity": "live",
+   "attire": "no_gi",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.21666666666666667,
+   "L1": 0.016666666666666666,
+   "L2": 0.016666666666666666,
+   "L3": 0.75,
+   "l2_of_judgeable": 0.06666666666666667
+  },
+  "V01": {
+   "condition": "vicos_live_sparring",
+   "activity": "live",
+   "attire": "see_frames",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.3,
+   "L1": 0.05,
+   "L2": 0.016666666666666666,
+   "L3": 0.6333333333333333,
+   "l2_of_judgeable": 0.045454545454545456
+  },
+  "V02": {
+   "condition": "vicos_live_sparring",
+   "activity": "live",
+   "attire": "see_frames",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.43333333333333335,
+   "L1": 0.016666666666666666,
+   "L2": 0.15,
+   "L3": 0.4,
+   "l2_of_judgeable": 0.25
+  },
+  "V03": {
+   "condition": "vicos_live_sparring",
+   "activity": "live",
+   "attire": "see_frames",
+   "frames": 5,
+   "joints": 60,
+   "L0": 0.5333333333333333,
+   "L1": 0.08333333333333333,
+   "L2": 0.03333333333333333,
+   "L3": 0.35,
+   "l2_of_judgeable": 0.05128205128205128
+  }
+ },
+ "resolution": {
+  "1280x720": 114,
+  "1920x1080": 25,
+  "480x360": 10,
+  "640x360": 5,
+  "360x640": 5,
+  "1030x568": 1,
+  "969x573": 1,
+  "947x655": 1,
+  "1001x583": 1,
+  "929x554": 1,
+  "1080x609": 1,
+  "926x602": 1,
+  "998x570": 1,
+  "984x583": 1,
+  "1004x583": 1,
+  "1215x570": 1,
+  "1047x581": 1,
+  "1145x538": 1,
+  "1176x604": 1,
+  "952x594": 1
+ },
+ "resolution_groups": {
+  "1280x720": 18,
+  "1920x1080": 3,
+  "480x360": 2,
+  "640x360": 1,
+  "360x640": 1,
+  "929x554": 1,
+  "1004x583": 1,
+  "952x594": 1
+ },
+ "box_rel_diag": {
+  "leg_entanglement": {
+   "n": 206,
+   "median": 0.5666610824180294,
+   "q1": 0.47640813733164267,
+   "q3": 0.6635628503547697,
+   "min": 0.05728041544948221,
+   "max": 0.8537780547675552
+  },
+  "comparison": {
+   "n": 110,
+   "median": 0.5084489570806374,
+   "q1": 0.4439386281014344,
+   "q3": 0.5876424036446306,
+   "min": 0.32677265812123096,
+   "max": 0.9032130250090472
+  },
+  "vicos_live_sparring": {
+   "n": 29,
+   "median": 0.4061369634783798,
+   "q1": 0.3199333251695875,
+   "q3": 0.49197633270134306,
+   "min": 0.24450511794123686,
+   "max": 0.6072316651312695
+  },
+  "all": {
+   "n": 345,
+   "median": 0.5306581927960807,
+   "q1": 0.44835446021596453,
+   "q3": 0.6279030685850927,
+   "min": 0.05728041544948221,
+   "max": 0.9032130250090472
+  }
+ },
+ "box_px_diag": {
+  "n": 345,
+  "median": 792.3400090870082,
+  "q1": 562.8316000368138,
+  "q3": 968.1986418085909,
+  "min": 84.12229193263815,
+  "max": 1632.5468814095354
+ },
+ "iou": {
+  "leg_entanglement": {
+   "n": 103,
+   "median": 0.5818315969085306,
+   "q1": 0.42121671193958754,
+   "q3": 0.6963332313997452,
+   "min": 0.0,
+   "max": 0.9598101028196284
+  },
+  "comparison": {
+   "n": 55,
+   "median": 0.5058356403041849,
+   "q1": 0.4288493880029237,
+   "q3": 0.6406254028298757,
+   "min": 0.18629221973706347,
+   "max": 0.7705580225340645
+  },
+  "vicos_live_sparring": {
+   "n": 14,
+   "median": 0.5779476559036061,
+   "q1": 0.46198247450941177,
+   "q3": 0.6949317269902776,
+   "min": 0.3482960708174641,
+   "max": 0.8524838647433702
+  },
+  "all": {
+   "n": 172,
+   "median": 0.5526740601471835,
+   "q1": 0.4213376819598865,
+   "q3": 0.6865744529205737,
+   "min": 0.0,
+   "max": 0.9598101028196284
+  }
+ },
+ "iou_bins": {
+  "leg_entanglement": {
+   ">=0.4": 85,
+   "0.2-0.4": 14,
+   "<0.2": 3,
+   "0": 1
+  },
+  "comparison": {
+   ">=0.4": 43,
+   "0.2-0.4": 10,
+   "<0.2": 2
+  },
+  "vicos_live_sparring": {
+   ">=0.4": 11,
+   "0.2-0.4": 3
+  }
+ },
+ "l2_per_frame": {
+  "leg_entanglement": {
+   "0": 29,
+   "1": 23,
+   "2": 29,
+   "3": 17,
+   "4": 5
+  },
+  "comparison": {
+   "0": 37,
+   "1": 11,
+   "2": 5,
+   "3": 3
+  },
+  "vicos_live_sparring": {
+   "0": 7,
+   "1": 6,
+   "2": 1,
+   "4": 1
+  }
+ },
+ "l2_per_frame_mean": {
+  "leg_entanglement": 1.4757281553398058,
+  "comparison": 0.5357142857142857,
+  "vicos_live_sparring": 0.8
+ },
+ "frames_with_any_l2": {
+  "leg_entanglement": 74,
+  "comparison": 19,
+  "vicos_live_sparring": 8
+ },
+ "positions": {
+  "other_entanglement": 97,
+  "fifty_fifty": 9,
+  "outside_ashi": 1,
+  "non_entanglement": 67
+ },
+ "transition_frames": 0,
+ "identity_uncertain_athletes": 3,
+ "annotation_time": {
+  "frames_with_time": 174,
+  "intervals": 155,
+  "median_s": 22.238833,
+  "mean_s": 45.83489007096774,
+  "q1": 17.496468,
+  "q3": 44.754412,
+  "total_active_h": 1.9734466558333323,
+  "first": "2026-10-08T09:38:27.516009+00:00",
+  "last": "2026-10-08T12:20:07.903496+00:00",
+  "sittings": 3
+ },
+ "agreement": {
+  "frames_compared": 35,
+  "groups": 16,
+  "ab_label_swaps": 1,
+  "identity_exact": 1.0,
+  "transition_exact": 1.0,
+  "occlusion": {
+   "n": 420,
+   "exact": 0.8071428571428572,
+   "kappa": 0.6938940776332128,
+   "kappa_linear": 0.7651353345501146
+  },
+  "position": {
+   "n": 35,
+   "exact": 0.8285714285714286,
+   "kappa": 0.6557377049180328,
+   "kappa_entangled_vs_not": 0.75
+  },
+  "coordinates": {
+   "n_annotator1_points": 264,
+   "n_matched": 244,
+   "within_005": 0.9549180327868853,
+   "within_005_ci": {
+    "lo": 0.8782051282051282,
+    "hi": 0.9883449883449883,
+    "groups": 16
+   },
+   "within_010": 0.9631147540983607,
+   "median": 0.012451763274140892,
+   "by_joint": {
+    "hip": 0.9565217391304348,
+    "knee": 0.9886363636363636,
+    "ankle": 0.9195402298850575
+   },
+   "by_occlusion": {
+    "L0": {
+     "n": 207,
+     "within_005": 0.964824120603015
+    },
+    "L1": {
+     "n": 31,
+     "within_005": 0.8695652173913043
+    },
+    "L2": {
+     "n": 26,
+     "within_005": 0.9545454545454546
+    }
+   }
+  },
+  "ownership": {
+   "n": 264,
+   "agree": 0.9848484848484849,
+   "ci": {
+    "lo": 0.9680851063829787,
+    "hi": 0.9953271028037384,
+    "groups": 16
+   },
+   "by_occlusion": {
+    "L0": {
+     "n": 207,
+     "agree": 0.9903381642512077
+    },
+    "L1": {
+     "n": 31,
+     "agree": 1.0
+    },
+    "L2": {
+     "n": 26,
+     "agree": 0.9230769230769231
+    }
+   }
+  },
+  "body_box_iou": {
+   "n": 70,
+   "median": 0.6543394775213196
+  }
+ }
+}

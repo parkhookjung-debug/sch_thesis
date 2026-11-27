@@ -1,0 +1,17 @@
+{
+  "phase": "supervision_trust_v1",
+  "type": "developer_visual_observations_not_expert_ground_truth",
+  "all_eight_six_panel_images_seen": true,
+  "cases": {
+    "old_002": "Face knee and wrist ankle candidates remain across all arms.",
+    "old_011": "Face and wrist candidates remain; small selected-label knee peak change is not verified ownership.",
+    "old_020": "Wrong upper candidate and distant low/background knee remain; loss changes do not fix them.",
+    "old_023": "Overlap owner confusion remains with only small changes.",
+    "old_032": "Near-identical candidates; hand/upper and owner confusion remain.",
+    "old_041": "Face/hand errors and distant background knee candidate remain.",
+    "demo_000300": "Waist/torso false candidates remain; selective-label knee candidate moves to other torso region.",
+    "demo_001379": "Near-identical upper-body and mixed-owner candidates across arms."
+  },
+  "no_independent_accuracy_score": true,
+  "automatic_deployment": false
+}

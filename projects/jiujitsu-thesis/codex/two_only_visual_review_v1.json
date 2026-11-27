@@ -1,0 +1,22 @@
+{
+  "reviewer": "codex_visual_developer",
+  "independent_ground_truth": false,
+  "raw_scope_images_reviewed": 42,
+  "prediction_frames_visually_reviewed": 6,
+  "prediction_frames_total": 38,
+  "examples": [
+    "compare_gym_seated_1205.jpg",
+    "compare_gym_seated_1229.jpg",
+    "compare_gym_seated_1253.jpg",
+    "compare_gym_inverted_11945.jpg",
+    "compare_gym_inverted_11969.jpg",
+    "compare_gym_inverted_11993.jpg"
+  ],
+  "failure_notes": [
+    "Seated f1205 T2 mask-conditioned knee13 falls on/near head; masks do not establish joint ownership.",
+    "Seated later T2 leg estimates vary across conditions; hidden leg region is not reliably recovered.",
+    "Inverted frames show substantial lower-chain/occluder ambiguity despite two-only scene."
+  ],
+  "risk_warning": null,
+  "deployment_approved": false
+}

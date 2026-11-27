@@ -1,0 +1,40 @@
+{
+ "schema_version": 2,
+ "source_sha256": "05040ab926d515fe7060900a3c2251791c77f0f0f89b20e421da04d8f5b73507",
+ "dataset_role": "holdout_v96_independent_test",
+ "source_group": "G74",
+ "video_id": "kkDkVjgCSQA",
+ "source_url": "https://www.youtube.com/watch?v=kkDkVjgCSQA",
+ "channel": "Everyday 24 Seven",
+ "license": "Creative Commons Attribution license (reuse allowed)",
+ "condition": "holdout_live",
+ "attire": "no_gi",
+ "note": "sub-only match, guard and leg entanglement",
+ "model_annotations_included": false,
+ "selection": "pick frame 14s + 5 evenly spaced test keyframes in 22-58s; chosen from thumbnail sheets, no model output",
+ "images": [
+  {
+   "source_frame_index": 1199,
+   "decoded_pts_s": 40.0066,
+   "width": 1280,
+   "height": 720,
+   "sha256": "04ecd1d11b5162d7113dab2af358eaec493e137da9907bd83fb26a6beadb1b17",
+   "role": "test"
+  },
+  {
+   "source_frame_index": 1469,
+   "decoded_pts_s": 49.0156,
+   "width": 1280,
+   "height": 720,
+   "sha256": "2d7fb6b31b2cd193ffcf4c1c6290acf62e96a59687c813eeb1ce11734c0e4b67",
+   "role": "test"
+  }
+ ],
+ "annotator2_subset_v89": {
+  "frames": [
+   1199,
+   1469
+  ],
+  "parent_manifest_sha256": "b3eb5aa7de9c6bc51b710be7b60126d5f2025f50995b38503315ad80e0660f0b"
+ }
+}

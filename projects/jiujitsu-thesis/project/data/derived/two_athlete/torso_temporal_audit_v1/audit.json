@@ -1,0 +1,59 @@
+{
+  "sources": {
+    "torso_temporal_observations_v1": "f247d034b43bbfe64561de2a833e47b3580f02eda1c3e52cb0d95492f6958260",
+    "torso_temporal_v1": "b473bec6122637bc6f0fb567b20e458230fb89c4810db87b85d81bc4924d8cb2",
+    "torso_temporal_recovery_v1": "e836dce01957d47942641690239cfd4d26ce607099bf547250c364b760358d68",
+    "torso_temporal_recovery_direct_v1": "e836dce01957d47942641690239cfd4d26ce607099bf547250c364b760358d68"
+  },
+  "code_hashes": {
+    "torso_temporal_audit.py": "1d846a48942f058ddacfa8526b15c2be800f070572c3ae053e0a04dd18799abe",
+    "torso_temporal.py": "ed500eed8d6941872be6ec47390c5bd928e92b65ac9769826bafa0249fda4fd8",
+    "torso_paf_probe.py": "a35dce07e425bb6c547a91be49ad6c9d5f294feb30d5342cb7ece942b1d8ae6a",
+    "temporal_flow_probe.py": "96cf08ebfd7018bcbdeddb6316273524c254f5a59642ee048ae5819fcc1ea726",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+  },
+  "files": {
+    "review_00.jpg": "07e0f68f29f5c27b4408857fb0595a36834090c9fcaaa70417efcce4ca876a92",
+    "review_01.jpg": "5d230967f3dfa3a026e9eb76ca9b27d7288f990211526797e4b25d80f33c8565",
+    "review_02.jpg": "730e6a3d000deb15ae7e7058a72d50a68f7b263a76beee8796efc7a99b98cd10",
+    "review_03.jpg": "3a932bebfe43550a8e998f0d00a5061cf7601d9d32e2f6077c6e42c1ac795780",
+    "review_04.jpg": "228eeacb874cbc7f94d2398c05ecde5f7767c55a4d1df9b06025d6386423f193",
+    "review_05.jpg": "88d6d481aafa71d8272a7cbe4168661ff0fc041425eaf1623c61247cf76450f2",
+    "review_06.jpg": "07ccc5daa350d4400f76a90034e899abdeb52e5466c501a14a08b9ea0fecdfc8",
+    "appearance_patches.jpg": "238377d1c34e46f6b0d400f47cfad4e958a1d8835e4263a8afc924b8525a6a63"
+  },
+  "split_direct_json_and_preview_exact": 42,
+  "frozen_reference_records_checked": 126,
+  "reference_updates": 0,
+  "identity_promotions": 0,
+  "new_inferences": 0,
+  "gate_diagnostic_counts": {
+    "torso_temporal_v1": {
+      "motion:eligible_candidate": 8,
+      "motion:missing_or_expired_upper_body": 285,
+      "motion:motion_gate": 11,
+      "motion_appearance:eligible_candidate": 8,
+      "motion_appearance:missing_or_expired_upper_body": 285,
+      "motion_appearance:motion_gate": 11
+    },
+    "torso_temporal_recovery_v1": {
+      "motion:eligible_candidate": 19,
+      "motion:missing_or_expired_upper_body": 249,
+      "motion:motion_gate": 36,
+      "motion_appearance:eligible_candidate": 10,
+      "motion_appearance:missing_or_expired_upper_body": 268,
+      "motion_appearance:motion_gate": 23,
+      "motion_appearance:appearance_gate": 3
+    },
+    "torso_temporal_recovery_direct_v1": {
+      "motion:eligible_candidate": 19,
+      "motion:missing_or_expired_upper_body": 249,
+      "motion:motion_gate": 36,
+      "motion_appearance:eligible_candidate": 10,
+      "motion_appearance:missing_or_expired_upper_body": 268,
+      "motion_appearance:motion_gate": 23,
+      "motion_appearance:appearance_gate": 3
+    }
+  },
+  "accuracy": null
+}

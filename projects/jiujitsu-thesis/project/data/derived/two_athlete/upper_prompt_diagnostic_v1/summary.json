@@ -1,0 +1,233 @@
+{
+  "settings": {
+    "core_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "minimum_core_per_owner": 2,
+    "fusion": "0.5 full + 0.5 head_shoulders, fixed before evaluation",
+    "zero": "negative control, no person-specific condition, NOT a detection mode",
+    "optimizer_updates": 0,
+    "new_labels": 0,
+    "independent_accuracy": null,
+    "operating_pipeline_changed": false,
+    "reference": "https://arxiv.org/abs/2306.07879"
+  },
+  "weak_training_fit_only": {
+    "common_start": {
+      "full": {
+        "old": {
+          "partial_region_mse": 0.05864038757447686,
+          "teacher_anchor": 4.058109223998534e-05,
+          "weak_ownership_margin": 0.01326005813773788,
+          "owner_map_RMS": 0.04595090714948518,
+          "difference_from_full_RMS": 0.0,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.23179163083633675,
+          "weak_positive_contrast_exposures": 67,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.06052117235958576,
+          "teacher_anchor": 2.6248874064549454e-05,
+          "weak_ownership_margin": 0.029180531040765345,
+          "owner_map_RMS": 0.038891293574124575,
+          "difference_from_full_RMS": 0.0,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.21467218964415438,
+          "weak_positive_contrast_exposures": 32,
+          "not_independent_accuracy": true
+        }
+      },
+      "head_shoulders": {
+        "old": {
+          "partial_region_mse": 0.06605647637375764,
+          "teacher_anchor": 0.00034515692199680155,
+          "weak_ownership_margin": 0.03790344281255135,
+          "owner_map_RMS": 0.029865284516875232,
+          "difference_from_full_RMS": 0.02164849407771336,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.1092685305214088,
+          "weak_positive_contrast_exposures": 58,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.07060297671705484,
+          "teacher_anchor": 0.00012187114407424815,
+          "weak_ownership_margin": 0.04251023044344038,
+          "owner_map_RMS": 0.02592732710763812,
+          "difference_from_full_RMS": 0.015233158133924007,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.11384787279016831,
+          "weak_positive_contrast_exposures": 29,
+          "not_independent_accuracy": true
+        }
+      },
+      "zero": {
+        "old": {
+          "partial_region_mse": 0.07949420676699706,
+          "teacher_anchor": 0.0006816668044068917,
+          "weak_ownership_margin": 0.07857142947614193,
+          "owner_map_RMS": 0.0,
+          "difference_from_full_RMS": 0.03548339315290962,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.0,
+          "weak_positive_contrast_exposures": 0,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.08199858758598566,
+          "teacher_anchor": 0.00029405480199784506,
+          "weak_ownership_margin": 0.10000000055879354,
+          "owner_map_RMS": 0.0,
+          "difference_from_full_RMS": 0.025921743363142014,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.0,
+          "weak_positive_contrast_exposures": 0,
+          "not_independent_accuracy": true
+        }
+      },
+      "average": {
+        "old": {
+          "partial_region_mse": 0.058024228151355474,
+          "teacher_anchor": 0.00012587069185039063,
+          "weak_ownership_margin": 0.018069881970794604,
+          "owner_map_RMS": 0.03562087452571307,
+          "difference_from_full_RMS": 0.01082424693907212,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.1705300815636292,
+          "weak_positive_contrast_exposures": 65,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.06395900761708617,
+          "teacher_anchor": 5.202802776693716e-05,
+          "weak_ownership_margin": 0.03136818442726508,
+          "owner_map_RMS": 0.031316091772168875,
+          "difference_from_full_RMS": 0.0076165791833773255,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.1642600282040589,
+          "weak_positive_contrast_exposures": 31,
+          "not_independent_accuracy": true
+        }
+      }
+    },
+    "fusion_robust": {
+      "full": {
+        "old": {
+          "partial_region_mse": 0.05778572455580745,
+          "teacher_anchor": 8.629524407816851e-05,
+          "weak_ownership_margin": 0.013295517642940726,
+          "owner_map_RMS": 0.04527476589594569,
+          "difference_from_full_RMS": 0.0,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.22742048211927926,
+          "weak_positive_contrast_exposures": 66,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.05953257717192173,
+          "teacher_anchor": 7.09706482666661e-05,
+          "weak_ownership_margin": 0.027374217112082988,
+          "owner_map_RMS": 0.03864286653697491,
+          "difference_from_full_RMS": 0.0,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.21170049894820242,
+          "weak_positive_contrast_exposures": 32,
+          "not_independent_accuracy": true
+        }
+      },
+      "head_shoulders": {
+        "old": {
+          "partial_region_mse": 0.06481764186173677,
+          "teacher_anchor": 0.0003897756601613115,
+          "weak_ownership_margin": 0.03748615336371586,
+          "owner_map_RMS": 0.02979704731010965,
+          "difference_from_full_RMS": 0.0212729401620371,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.10832838107432638,
+          "weak_positive_contrast_exposures": 58,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.06901896558701992,
+          "teacher_anchor": 0.0001785169788490748,
+          "weak_ownership_margin": 0.041093735257163644,
+          "owner_map_RMS": 0.0259416033513844,
+          "difference_from_full_RMS": 0.015073270886205137,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.11308703281204491,
+          "weak_positive_contrast_exposures": 29,
+          "not_independent_accuracy": true
+        }
+      },
+      "zero": {
+        "old": {
+          "partial_region_mse": 0.07751143989818436,
+          "teacher_anchor": 0.000741938419066303,
+          "weak_ownership_margin": 0.07857142921004977,
+          "owner_map_RMS": 0.0,
+          "difference_from_full_RMS": 0.035004250572196076,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.0,
+          "weak_positive_contrast_exposures": 0,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.07999008055776358,
+          "teacher_anchor": 0.00036172454929328524,
+          "weak_ownership_margin": 0.10000000055879354,
+          "owner_map_RMS": 0.0,
+          "difference_from_full_RMS": 0.025780545081943274,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.0,
+          "weak_positive_contrast_exposures": 0,
+          "not_independent_accuracy": true
+        }
+      },
+      "average": {
+        "old": {
+          "partial_region_mse": 0.05725471994706562,
+          "teacher_anchor": 0.00017200875455663272,
+          "weak_ownership_margin": 0.01795534002095727,
+          "owner_map_RMS": 0.03526076162233949,
+          "difference_from_full_RMS": 0.01063647011428007,
+          "eligible_weak_point_exposures": 70,
+          "weak_signed_contrast_mean": 0.16787442913545028,
+          "weak_positive_contrast_exposures": 65,
+          "not_independent_accuracy": true
+        },
+        "new": {
+          "partial_region_mse": 0.062773406971246,
+          "teacher_anchor": 0.00010187059160671197,
+          "weak_ownership_margin": 0.02950498106656596,
+          "owner_map_RMS": 0.03119684918783605,
+          "difference_from_full_RMS": 0.007536635443102568,
+          "eligible_weak_point_exposures": 34,
+          "weak_signed_contrast_mean": 0.16239376541446238,
+          "weak_positive_contrast_exposures": 31,
+          "not_independent_accuracy": true
+        }
+      }
+    }
+  },
+  "same_RGB_crop_pairs": 36,
+  "swapped_input_output_exact": {
+    "common_start": true,
+    "fusion_robust": true
+  },
+  "swap_loss_duplicates_existing_ownership_on_common_crop": true,
+  "zero_prompt_maps_identical_on_all_common_training_crops": true,
+  "model_forwards": 314,
+  "evidence_fingerprint": "e3a3b0d37a0b1d43d7f22f676f1aff3d3f61b3b5ff91c456f68911eaf60eecce",
+  "optimizer_updates": 0,
+  "new_video_frames": 0,
+  "independent_accuracy": null,
+  "risk_warning": null,
+  "operating_pipeline_changed": false
+}

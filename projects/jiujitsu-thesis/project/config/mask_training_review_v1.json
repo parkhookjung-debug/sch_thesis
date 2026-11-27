@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "source_progress_sha256": "2f1d93f0f7c72e63b794e2cbb51f0fa3331c1039265da5669944450a0a7494b5",
+  "reviewer_kind": "AI_developer_nonblind_exclusion_only_not_expert_GT",
+  "all_24_previews_inspected": true,
+  "independent_ground_truth": false,
+  "coordinates_edited": false,
+  "excluded_images": {
+    "0303966": "Previous v2 source ownership hold.",
+    "0406388": "Previous v2 source ownership hold.",
+    "0401994": "Previous v2 source ownership hold.",
+    "0504409": "Previous v2 source ownership hold.",
+    "0502246": "Previous v2 source ownership hold.",
+    "0503106": "Previous v2 source ownership hold.",
+    "0404316": "Previous v2 source ownership hold.",
+    "0403685": "Previous v2 source ownership hold.",
+    "0004976": "Upper prompts lose wrapped legs; distributed prompts merge athletes. Exclude from BOTH training arms.",
+    "0008130": "Both automatic mask conditions merge athletes. Exclude from BOTH training arms.",
+    "0106471": "Both automatic mask conditions mix limbs/athletes. Exclude from BOTH training arms.",
+    "0206439": "Wrong wrapped-leg association or merged mask. Exclude from BOTH training arms.",
+    "0206961": "Wrong wrapped-leg association or merged mask. Exclude from BOTH training arms.",
+    "0301625": "Intertwined limbs remain mixed in automatic masks. Exclude from BOTH training arms."
+  },
+  "retained_policy": "Same 10 images in both arms. Automatic distributed masks are noisy auxiliary inputs, never segmentation GT. Easier-pose selection bias explicitly retained in report.",
+  "mask_policy": "distributed",
+  "review_scope": "All 16 upper and all 16 distributed mask previews inspected; nonblind developer judgement, not independent mask annotation."
+}

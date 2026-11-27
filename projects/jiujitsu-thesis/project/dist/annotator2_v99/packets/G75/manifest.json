@@ -1,0 +1,40 @@
+{
+ "schema_version": 2,
+ "source_sha256": "189a4ca2750ac28416d03dd9a146d6e1fe4a1c4c5136e92a6f11a9e365be5dd9",
+ "dataset_role": "holdout_v96_independent_test",
+ "source_group": "G75",
+ "video_id": "I1O5dSosQYk",
+ "source_url": "https://www.youtube.com/watch?v=I1O5dSosQYk",
+ "channel": "Dmitrii Vostrikov",
+ "license": "Creative Commons Attribution license (reuse allowed)",
+ "condition": "holdout_live",
+ "attire": "no_gi",
+ "note": "no-gi final, open guard",
+ "model_annotations_included": false,
+ "selection": "pick frame 284s + 5 evenly spaced test keyframes in 296-336s; chosen from thumbnail sheets, no model output",
+ "images": [
+  {
+   "source_frame_index": 17742,
+   "decoded_pts_s": 295.9957,
+   "width": 1280,
+   "height": 720,
+   "sha256": "76eef197d659cafdf126ccbab418b4cec31dd478914e3e2c38e4e51d2961e59b",
+   "role": "test"
+  },
+  {
+   "source_frame_index": 20140,
+   "decoded_pts_s": 336.0023,
+   "width": 1280,
+   "height": 720,
+   "sha256": "abe40676736a6bd788e9acdf737f0d71461fed29385559c8d12410fb83d026ad",
+   "role": "test"
+  }
+ ],
+ "annotator2_subset_v89": {
+  "frames": [
+   17742,
+   20140
+  ],
+  "parent_manifest_sha256": "59421d6c59657b316596b9f823e95d931d08dbc1a13c64f3c2bbfc5508f351b6"
+ }
+}

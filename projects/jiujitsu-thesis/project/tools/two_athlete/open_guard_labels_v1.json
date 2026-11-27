@@ -1,0 +1,30 @@
+{
+  "independent_ground_truth": false,
+  "label_origin": "AI visual approximate regions; no expert validation",
+  "side": "unknown",
+  "local_noncommercial_only": true,
+  "no_multicamera_fusion": true,
+  "screened_raw_frames": 6,
+  "excluded": [
+    {"image_id": "0001436", "reason": "knees and feet overlap with opponent; insufficient confident visible-only weak regions"},
+    {"image_id": "0101326", "reason": "blur and overlap make lower-joint ownership/position uncertain"}
+  ],
+  "frames": [
+    {"image_id": "0004012", "two_athletes_only": true, "upper_owner_reviewed": true,
+      "box": [180,85,455,280],
+      "points": [[0,"knee",407,184,8],[0,"ankle",414,244,8],[1,"knee",247,205,8],[1,"ankle",215,183,8],[1,"ankle",243,177,8]],
+      "uncertain": "second bottom knee omitted"},
+    {"image_id": "0103762", "two_athletes_only": true, "upper_owner_reviewed": true,
+      "box": [242,92,402,271],
+      "points": [[0,"knee",332,200,8],[0,"ankle",334,246,8],[1,"knee",348,207,8],[1,"ankle",369,194,8]],
+      "uncertain": "other legs partly hidden; omitted"},
+    {"image_id": "0200900", "two_athletes_only": true, "upper_owner_reviewed": true,
+      "box": [224,51,424,309],
+      "points": [[0,"knee",292,203,8],[0,"knee",328,235,8],[0,"ankle",332,178,8],[1,"knee",374,221,8],[1,"knee",346,235,8],[1,"ankle",392,280,8],[1,"ankle",359,272,8]],
+      "uncertain": "second bottom ankle omitted; trouser knee positions remain approximate"},
+    {"image_id": "0203515", "two_athletes_only": true, "upper_owner_reviewed": true,
+      "box": [224,45,434,316],
+      "points": [[0,"knee",303,218,8],[0,"knee",273,224,8],[0,"ankle",294,282,8],[0,"ankle",257,280,8],[1,"knee",356,226,8]],
+      "uncertain": "seated ankles overlap with hands; omitted rather than invented"}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "current_phase": 2,
+  "phase_status": "preparation_ready_waiting_for_video_and_annotations",
+  "phase_complete": false,
+  "user_confirmed": {
+    "existing_video_available": false,
+    "expert_collaboration_available": true,
+    "potential_expert_count_min": 2
+  },
+  "actual_dataset": {
+    "registered_video_count": 0,
+    "registered_clip_count": 0,
+    "registered_annotator_count": 0,
+    "annotation_interval_count": 0
+  },
+  "verification": {
+    "unit_and_cli_tests_passed": 49,
+    "media_integration_tests_passed": 4,
+    "total_tests_passed": 53,
+    "python_version": "3.11.9",
+    "ffprobe_available": true,
+    "ffprobe_version": "9.0.1",
+    "synthetic_encoded_media_decode_tested": true,
+    "actual_bjj_video_decode_tested": false,
+    "actual_expert_agreement_measured": false,
+    "model_training_started": false
+  },
+  "next_phase_requires_user_instruction": true
+}

@@ -1,5 +1,11 @@
 # sch_thesis
 
+## 주짓수 졸업논문 연구 자료
+
+[논문·코드·방법·실험 결과·업데이트 이력 보기](projects/jiujitsu-thesis/README.md)
+
+2026-11-27 정리: 최종 한글/PDF 원고, 연구 코드, 구조화된 실험 산출물, Codex 검토 및 Claude 작업 기록을 `projects/jiujitsu-thesis/`에 모았습니다.
+
 GitHub 계정 `parkhookjung-debug`의 프로젝트 파일들을 한 저장소 안에 정리한 모음입니다.
 
 이 저장소는 기존 프로젝트의 Git 히스토리를 합친 것이 아니라, 각 저장소의 현재 파일 스냅샷을 `projects/` 아래에 폴더별로 정리한 형태입니다.

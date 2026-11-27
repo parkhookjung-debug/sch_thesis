@@ -1,0 +1,35 @@
+{
+  "schema": "causal_leg_developer_visual_review_v1",
+  "date": "2026-10-03",
+  "ground_truth": false,
+  "expert_review": false,
+  "reviewed_unique_frames": 25,
+  "total_frames": 84,
+  "all_outputs_visually_reviewed": false,
+  "gifs_fully_played": false,
+  "reviewed_files": [
+    "gym_seated_example.png",
+    "gym_inverted_example.png",
+    "competition_referee_example.png",
+    "competition_merged_example.png",
+    "gym_seated_2.jpg",
+    "gym_inverted_0.jpg",
+    "competition_merged_2.jpg"
+  ],
+  "reviewed_indices": {
+    "gym_seated": [10, 14, 15, 16, 17, 18, 19, 20],
+    "gym_inverted": [0, 1, 2, 3, 4, 5, 6, 10],
+    "competition_referee": [10],
+    "competition_merged": [10, 14, 15, 16, 17, 18, 19, 20]
+  },
+  "observations": {
+    "gym_seated": "Past-guided candidates persist in the late samples, but both-athlete ownership is not verified or recovered.",
+    "gym_inverted": "Suspected arm-as-leg connections also persist in some temporal samples; withholding other candidates is not proof of accuracy.",
+    "competition_referee": "Middle example has suspected duplicate/ownership-confused frame outputs and temporal withholding, not verified athlete recovery.",
+    "competition_merged": "Middle example and post-cut late samples are withheld by temporal arms; no verified pair recovery."
+  },
+  "identity_verified": false,
+  "measurement_eligible": false,
+  "risk_validation": null,
+  "automatic_deployment": false
+}

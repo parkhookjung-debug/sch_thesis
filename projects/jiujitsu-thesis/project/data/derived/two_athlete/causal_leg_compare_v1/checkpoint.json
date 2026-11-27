@@ -1,0 +1,79 @@
+{
+  "contract": {
+    "plan_sha256": "06b9f5ef6ebbee581ba5c7c972a9be08b948f1d3e137945f2eaa722875121e0c",
+    "review_sha256": "0337f57e778b8a9b91c9c9a54fd90939397bb09498296df687abf64034631bbc",
+    "raw_sha256": "08a1b80b0038a851acb0366845b3e1539909033ff141b772a5379ba6c2ba9fd1",
+    "baseline_sha256": "d25fe63769b32e42d7afb53edf995f9550116b64a488fa35f590859971563981",
+    "flow_sha256": "d630adeed81b7056e94ad4468d784729fc05405ba8a644062c16811e21b2856d",
+    "protected": {
+      "data/derived/two_athlete/models/MaskPose-s-1.1.0.pth": "2ace4a217ca9182d88278c5e5dbd4e66688cac0c6a28030c0e2c9fd1ba804100",
+      "data/annotations/landmark_review_v1/reviewer_1/head.json": "d83aa4cbf8c27eeb26bb7f28309a807294c6ea0a7407fa385b76c0a2e958a863",
+      "data/annotations/landmark_review_v1/reviewer_2/head.json": "44fa758fbf404d2859585b8a7eca3e0476831d6fba94f480e5a0c1c2d0b4b9cb",
+      "data/annotations/identity_feedback_v1/head.json": "87da71ec527c500819a69584e5fd755a5bf5cba58c299dbda74f2eb9fc3400d5"
+    },
+    "settings": {
+      "max_gap_s": 0.25,
+      "confirmations": 3,
+      "merge_px": 6.0,
+      "match_shoulder_scales": 0.45,
+      "appearance_weight": 0.25,
+      "max_appearance_distance": 0.65,
+      "patch_radius": 5,
+      "interpolation": false,
+      "future_frames": false,
+      "measurement_eligible": false,
+      "athlete_identity_verified": false,
+      "automatic_deployment": false
+    },
+    "numpy": "1.26.4",
+    "opencv": "4.9.0",
+    "code": {
+      "causal_leg_memory.py": "b16a87e5c458fc59f893d5daabcb449a40b5b873dff156363bf5b04c89e7d5a4",
+      "causal_leg_experiment.py": "2d27176a46145b1128aed70174c62c3ebf9c7e034482ed353c0a806c48bc8a2d",
+      "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6",
+      "upper_sequence_tracker.py": "21db92c19ea286b5c353c48fddfc168d7c067c0877c070379d6ac37b6e037c8b",
+      "raft_flow_prior.py": "9055a6d0fc40932d7b1ee5422a0efe0870149a49f757579de7b24b23127df079",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    }
+  },
+  "files": {
+    "causal_leg_memory.py": "b16a87e5c458fc59f893d5daabcb449a40b5b873dff156363bf5b04c89e7d5a4",
+    "causal_leg_experiment.py": "2d27176a46145b1128aed70174c62c3ebf9c7e034482ed353c0a806c48bc8a2d",
+    "upper_hypothesis_groups.py": "3a0c644a7a828185ae5f9ebe628058b5bfbcb23dab767c20a2fc5034576763e6",
+    "upper_sequence_tracker.py": "21db92c19ea286b5c353c48fddfc168d7c067c0877c070379d6ac37b6e037c8b",
+    "raft_flow_prior.py": "9055a6d0fc40932d7b1ee5422a0efe0870149a49f757579de7b24b23127df079",
+    "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae",
+    "gym_seated.json": "ad7a83bf434fdc16b941dfdbd6584efe61aeaa75781473808c79e8daa9f69c3f",
+    "gym_seated_example.png": "d42362962e9fbb7e0bd3df1957404780ea17dd02683bbe49e11cccc4f78153f7",
+    "gym_seated.gif": "f359121dd3401967e9e4cf76731332e369831e2bb285c9167182414f1c59c138",
+    "gym_seated_0.jpg": "50bf4f5c47435008e2d5056d3ca8100f2511b89934fae2391ba10d22e496950e",
+    "gym_seated_1.jpg": "a844ca0c6555635c0f6fdcb6aa97da9dc770a5b8d410f13a674e961f4a3107be",
+    "gym_seated_2.jpg": "d384a4b5e16cb79aaeff5651e7a5ef00c483c376f262c2fe56af30b717da30f5",
+    "gym_inverted.json": "56d3cf7218fbac8fb8eded751927779fda549638108ec5ea1f7202860dffbf79",
+    "gym_inverted_example.png": "e9bf1c99d4f1e18031a617d4132e2ee61982dfcd3107bd293a0f4cf5ac4283cb",
+    "gym_inverted.gif": "2dc60b89fde2cfa0b8f7efc6d8814294da132e8ca96565856899d9b0a133f996",
+    "gym_inverted_0.jpg": "b89bdcc9e5146f122c7a44a4356999f2be1cdcefc40265acacef3a25a1e45feb",
+    "gym_inverted_1.jpg": "b3ef40380e5dcf32f0681edbf37ea98dcc3d77879a26632049504c36cf35c9cf",
+    "gym_inverted_2.jpg": "99e15309fde5d3e6dd2f039b2a5a59bcd91a77c1385222004c5040d408eebd31",
+    "competition_referee.json": "8f479e3005c32d11b023f1c7a47f92eaf1d2c664a5ade7fe7a1d1ee721dabd5d",
+    "competition_referee_example.png": "fecccc2a051bd6bdc012b3d61a08df06a24d353eb418219b2e327f19910ae7b0",
+    "competition_referee.gif": "502c3cc03ab5bb4319ec999201642808a300abad551f439317bdca8ea4d3fbfb",
+    "competition_referee_0.jpg": "8f5cd89b0142f74bd31b4e41c6f8b1c822940b8e1a6ef7884b53ad5bbd65ff20",
+    "competition_referee_1.jpg": "4a7674e8e79b836b75a42a110f5531a655b5304ef7ec05f92c4fc2cb41693cfe",
+    "competition_referee_2.jpg": "b78db0e7e1d5c0ae638a47b4a54e1e5b9f5156f585f78e5650cfe7ec2110d2e2",
+    "competition_merged.json": "b4d8f03981f12758a17f6d5a205f524d8f49d3320e951208966309fb3e784f54",
+    "competition_merged_example.png": "953fe0abb123ad041bd6138346a8b65471219f62f128d69147aa3fed695398f6",
+    "competition_merged.gif": "d523a4f99c1635136f3ef9b68c1f86d3529dc1051d6fe554ad7994da0db9059c",
+    "competition_merged_0.jpg": "d4061a5dcc8a4f2c677dd6cabd9be5a4b8f5ac88c245ddd1bb78c602b8ff616d",
+    "competition_merged_1.jpg": "573a743bbcc18685dd78d4a5f6c15596ca3cc070fb0c0cf0b8692d700cb33ec8",
+    "competition_merged_2.jpg": "5fea7e599ef717d97af55defe436281ba5fb8adffaafab652fec766888cce53c",
+    "summary.json": "ac609efae5a56da19da45edd6007e73fb2822e2721e135f90aebeb820be44547"
+  },
+  "completed": [
+    "gym_seated",
+    "gym_inverted",
+    "competition_referee",
+    "competition_merged"
+  ],
+  "status": "complete"
+}

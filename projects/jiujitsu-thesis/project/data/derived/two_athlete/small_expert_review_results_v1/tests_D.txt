@@ -1,0 +1,92 @@
+test_empty_group (test_small_expert_review_result_v1.ResultTests.test_empty_group) ... ok
+test_missing_candidates (test_small_expert_review_result_v1.ResultTests.test_missing_candidates) ... ok
+test_noneligible_no_result (test_small_expert_review_result_v1.ResultTests.test_noneligible_no_result) ... ok
+test_owner_failure (test_small_expert_review_result_v1.ResultTests.test_owner_failure) ... ok
+test_rectangular_one_prediction (test_small_expert_review_result_v1.ResultTests.test_rectangular_one_prediction) ... ok
+test_rectangular_one_reference (test_small_expert_review_result_v1.ResultTests.test_rectangular_one_reference) ... ok
+test_report_denominator_not_hardcoded (test_small_expert_review_result_v1.ResultTests.test_report_denominator_not_hardcoded) ... ok
+test_swapped_points (test_small_expert_review_result_v1.ResultTests.test_swapped_points) ... ok
+test_verify_perfect (test_small_expert_review_result_v1.ResultTests.test_verify_perfect) ... ok
+test_wrong_error_sum_detected (test_small_expert_review_result_v1.ResultTests.test_wrong_error_sum_detected) ... ok
+test_wrong_metrics_detected (test_small_expert_review_result_v1.ResultTests.test_wrong_metrics_detected) ... ok
+test_blank_pending (test_small_expert_review_v1.CoreTests.test_blank_pending) ... ok
+test_blank_progress (test_small_expert_review_v1.CoreTests.test_blank_progress) ... ok
+test_bool_prediction_owner_invalid (test_small_expert_review_v1.CoreTests.test_bool_prediction_owner_invalid) ... ok
+test_buctd_named_metric_unavailable (test_small_expert_review_v1.CoreTests.test_buctd_named_metric_unavailable) ... ok
+test_candidates_budget (test_small_expert_review_v1.CoreTests.test_candidates_budget) ... ok
+test_completed (test_small_expert_review_v1.CoreTests.test_completed) ... ok
+test_consensus_average (test_small_expert_review_v1.CoreTests.test_consensus_average) ... ok
+test_coordinate_disagreement_excluded (test_small_expert_review_v1.CoreTests.test_coordinate_disagreement_excluded) ... ok
+test_expert_attestation_required (test_small_expert_review_v1.CoreTests.test_expert_attestation_required) ... ok
+test_extra_not_false_positive (test_small_expert_review_v1.CoreTests.test_extra_not_false_positive) ... ok
+test_failed_model_owner_mapping_keeps_denominator (test_small_expert_review_v1.CoreTests.test_failed_model_owner_mapping_keeps_denominator) ... ok
+test_hidden_coordinate_rejected (test_small_expert_review_v1.CoreTests.test_hidden_coordinate_rejected) ... ok
+test_immutable (test_small_expert_review_v1.CoreTests.test_immutable) ... ok
+test_invalid_coordinate (test_small_expert_review_v1.CoreTests.test_invalid_coordinate) ... ok
+test_invalid_slot (test_small_expert_review_v1.CoreTests.test_invalid_slot) ... ok
+test_mapping_ambiguous (test_small_expert_review_v1.CoreTests.test_mapping_ambiguous) ... ok
+test_missing_prediction_penalty (test_small_expert_review_v1.CoreTests.test_missing_prediction_penalty) ... ok
+test_owner_reference_unavailable_excludes_frame (test_small_expert_review_v1.CoreTests.test_owner_reference_unavailable_excludes_frame) ... ok
+test_perfect_synthetic_points (test_small_expert_review_v1.CoreTests.test_perfect_synthetic_points) ... ok
+test_prediction_exposure_excluded (test_small_expert_review_v1.CoreTests.test_prediction_exposure_excluded) ... ok
+test_same_reviewer_excluded (test_small_expert_review_v1.CoreTests.test_same_reviewer_excluded) ... ok
+test_side_free_not_named (test_small_expert_review_v1.CoreTests.test_side_free_not_named) ... ok
+test_swapped_target_rows_map_to_owner (test_small_expert_review_v1.CoreTests.test_swapped_target_rows_map_to_owner) ... ok
+test_uncertain_owner_visible_rejected (test_small_expert_review_v1.CoreTests.test_uncertain_owner_visible_rejected) ... ok
+test_unknown_all_no_accuracy (test_small_expert_review_v1.CoreTests.test_unknown_all_no_accuracy) ... ok
+test_unreviewed_submission_rejected (test_small_expert_review_v1.CoreTests.test_unreviewed_submission_rejected) ... ok
+test_unseen_points_not_gt (test_small_expert_review_v1.CoreTests.test_unseen_points_not_gt) ... ok
+test_visibility_disagreement_not_gt (test_small_expert_review_v1.CoreTests.test_visibility_disagreement_not_gt) ... ok
+test_wrong_lower_owner_not_hidden (test_small_expert_review_v1.CoreTests.test_wrong_lower_owner_not_hidden) ... ok
+test_http_access_boundaries (test_small_expert_review_v1.StoreTests.test_http_access_boundaries) ... 127.0.0.1 - - [04/Oct/2026 20:19:20] "GET /api/session HTTP/1.1" 403 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "GET /api/session HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "GET /api/evaluation HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "GET /api/session HTTP/1.1" 403 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "GET /predictions.json HTTP/1.1" 404 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "GET /video HTTP/1.1" 206 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "GET /video HTTP/1.1" 416 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "POST /api/save HTTP/1.1" 403 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "POST /api/save HTTP/1.1" 400 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "POST /api/save HTTP/1.1" 200 -
+127.0.0.1 - - [04/Oct/2026 20:19:20] "POST /api/save HTTP/1.1" 409 -
+ok
+test_optimistic_conflict (test_small_expert_review_v1.StoreTests.test_optimistic_conflict) ... ok
+test_packet_mutation_rejected (test_small_expert_review_v1.StoreTests.test_packet_mutation_rejected) ... ok
+test_save_and_reload (test_small_expert_review_v1.StoreTests.test_save_and_reload) ... ok
+test_separate_blank_heads (test_small_expert_review_v1.StoreTests.test_separate_blank_heads) ... ok
+test_tamper_rejected (test_small_expert_review_v1.StoreTests.test_tamper_rejected) ... ok
+test_accepted_coordinate_is_current_pm (test_cross_model_temporal_v1.EvidenceTests.test_accepted_coordinate_is_current_pm) ... ok
+test_duplicate_upper_abstains (test_cross_model_temporal_v1.EvidenceTests.test_duplicate_upper_abstains) ... ok
+test_fb_failure_abstains (test_cross_model_temporal_v1.EvidenceTests.test_fb_failure_abstains) ... ok
+test_flow_only_never_fills (test_cross_model_temporal_v1.EvidenceTests.test_flow_only_never_fills) ... ok
+test_future_and_gap_and_cut_and_source_reset (test_cross_model_temporal_v1.EvidenceTests.test_future_and_gap_and_cut_and_source_reset) ... ok
+test_identity_match (test_cross_model_temporal_v1.EvidenceTests.test_identity_match) ... ok
+test_invalid_shape (test_cross_model_temporal_v1.EvidenceTests.test_invalid_shape) ... ok
+test_lower_disagreement_not_averaged (test_cross_model_temporal_v1.EvidenceTests.test_lower_disagreement_not_averaged) ... ok
+test_missing_prior_abstains (test_cross_model_temporal_v1.EvidenceTests.test_missing_prior_abstains) ... ok
+test_named_duplicate_withheld (test_cross_model_temporal_v1.EvidenceTests.test_named_duplicate_withheld) ... ok
+test_no_accuracy_claim (test_cross_model_temporal_v1.EvidenceTests.test_no_accuracy_claim) ... ok
+test_nonfinite_unavailable (test_cross_model_temporal_v1.EvidenceTests.test_nonfinite_unavailable) ... ok
+test_one_upper_point_insufficient (test_cross_model_temporal_v1.EvidenceTests.test_one_upper_point_insufficient) ... ok
+test_outside_unavailable (test_cross_model_temporal_v1.EvidenceTests.test_outside_unavailable) ... ok
+test_swapped_current_rows (test_cross_model_temporal_v1.EvidenceTests.test_swapped_current_rows) ... ok
+test_swapped_model_rows (test_cross_model_temporal_v1.EvidenceTests.test_swapped_model_rows) ... ok
+test_visibility_not_presence (test_cross_model_temporal_v1.EvidenceTests.test_visibility_not_presence) ... ok
+test_zero_flow_support (test_cross_model_temporal_v1.EvidenceTests.test_zero_flow_support) ... ok
+test_distinct_people_not_removed (test_upper_duplicate_v1.DuplicateTests.test_distinct_people_not_removed) ... ok
+test_empty_safe (test_upper_duplicate_v1.DuplicateTests.test_empty_safe) ... ok
+test_far_offset_retained (test_upper_duplicate_v1.DuplicateTests.test_far_offset_retained) ... ok
+test_input_unchanged (test_upper_duplicate_v1.DuplicateTests.test_input_unchanged) ... ok
+test_lower_overlap_not_upper_duplicate (test_upper_duplicate_v1.DuplicateTests.test_lower_overlap_not_upper_duplicate) ... ok
+test_max_anchor_limit (test_upper_duplicate_v1.DuplicateTests.test_max_anchor_limit) ... ok
+test_nan_score_rejected (test_upper_duplicate_v1.DuplicateTests.test_nan_score_rejected) ... ok
+test_original_order_restored (test_upper_duplicate_v1.DuplicateTests.test_original_order_restored) ... ok
+test_same_upper_keeps_high_score (test_upper_duplicate_v1.DuplicateTests.test_same_upper_keeps_high_score) ... ok
+test_small_offset_duplicate (test_upper_duplicate_v1.DuplicateTests.test_small_offset_duplicate) ... ok
+test_third_distinct_person_not_forced_out (test_upper_duplicate_v1.DuplicateTests.test_third_distinct_person_not_forced_out) ... ok
+test_two_anchors_required (test_upper_duplicate_v1.DuplicateTests.test_two_anchors_required) ... ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 0.894s
+
+OK

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "purpose": "development environment stress comparison; not independent evaluation or training",
+  "created": "2026-09-29",
+  "selection_before_model_outputs": true,
+  "fractions": [0.10, 0.25, 0.40, 0.55, 0.70, 0.85],
+  "sources": [
+    {
+      "video_id": "w-W0ug7Edag",
+      "url": "https://www.youtube.com/watch?v=w-W0ug7Edag",
+      "title": "Inside Heel Hook: Setup and Safety (Lachlan Giles)",
+      "channel": "Absolute MMA St Kilda - Melbourne",
+      "duration_s": 400,
+      "candidate_environment": "gym instruction",
+      "known_participants": ["Lachlan Giles"],
+      "leakage_group": "giles_instruction_unresolved",
+      "permission": "unverified; public access is not training or republication permission"
+    },
+    {
+      "video_id": "7k9gz9O2CWE",
+      "url": "https://www.youtube.com/watch?v=7k9gz9O2CWE",
+      "title": "How To Do The Heel Hook Against Bigger And Stronger Opponents by Lachlan Giles (ADCC 2019 Breakdown)",
+      "channel": "Bernardo Faria BJJ Fanatics",
+      "duration_s": 995,
+      "candidate_environment": "instruction with size difference",
+      "known_participants": ["Lachlan Giles", "Bernardo Faria"],
+      "leakage_group": "giles_instruction_unresolved",
+      "permission": "unverified; public access is not training or republication permission"
+    },
+    {
+      "video_id": "BUsPuOYclnQ",
+      "url": "https://www.youtube.com/watch?v=BUsPuOYclnQ",
+      "title": "Kade Ruotolo vs. Uali Kurzhev | ONE Championship Full Fight",
+      "channel": "ONE Championship",
+      "duration_s": 373,
+      "candidate_environment": "broadcast submission grappling competition",
+      "known_participants": ["Kade Ruotolo", "Uali Kurzhev"],
+      "leakage_group": "ruotolo_kurzhev_one_bout",
+      "known_duplicate_url": "https://www.youtube.com/watch?v=jAX2dw5z0IY",
+      "permission": "unverified; public access is not training or republication permission"
+    }
+  ],
+  "selection_limitations": [
+    "Search/title selection, not representative random sampling.",
+    "Two new instructional videos share an athlete; never split these as athlete-independent test.",
+    "Broadcast may switch cameras or include replay; no fusion or cross-cut tracking.",
+    "Technique, visibility, camera angle, speed and shot boundaries require visual review."
+  ]
+}

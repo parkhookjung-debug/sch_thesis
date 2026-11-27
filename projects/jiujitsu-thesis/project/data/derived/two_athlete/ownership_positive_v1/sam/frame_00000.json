@@ -1,0 +1,92 @@
+{
+  "prompts": [
+    {
+      "xy": [
+        [
+          230,
+          540
+        ],
+        [
+          273,
+          626
+        ],
+        [
+          264,
+          474
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1
+      ],
+      "joint_indices": [
+        1,
+        2,
+        3
+      ],
+      "owner_verified": false,
+      "selected_by": "codex_visual_developer",
+      "not_anatomical_landmarks": true,
+      "policy": "positive"
+    },
+    {
+      "xy": [
+        [
+          484,
+          431
+        ],
+        [
+          552,
+          453
+        ],
+        [
+          382,
+          443
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1
+      ],
+      "joint_indices": [
+        1,
+        2,
+        3
+      ],
+      "owner_verified": false,
+      "selected_by": "codex_visual_developer",
+      "not_anatomical_landmarks": true,
+      "policy": "positive"
+    }
+  ],
+  "sam_model_scores": [
+    0.8772375583648682,
+    0.8417579531669617
+  ],
+  "mask_diagnostics": {
+    "area_px": [
+      23653,
+      40863
+    ],
+    "intersection_px": 146,
+    "pair_mask_iou": 0.0022681373310548393,
+    "identity_verified": false,
+    "not_ground_truth_metric": true
+  },
+  "identity_verified": false,
+  "automatic_masks_from_box_assisted_pose": false,
+  "developer_assisted": true,
+  "prompt_condition": "positive",
+  "video_id": "msa-iDEgKUs",
+  "source_frame_index": 51,
+  "not_ground_truth": true,
+  "elapsed_seconds": 1.3978893000166863,
+  "files": {
+    "mask_00000_A.png": "d0d8531a18a8c42f26c194e5e305b5c50064c788459d055cd19fecfc96b7731a",
+    "mask_00000_B.png": "ca93f40b56ef05c9257dc3124f942b3adeb2cc1d18a5dcce30cc8e13c6ce4dc0",
+    "frame_00000.jpg": "bb21d2cd0256f001bd206c3618e4af7678aa82f755687d48d348ff9ceb2da9cf"
+  },
+  "preview_sha256": "bb21d2cd0256f001bd206c3618e4af7678aa82f755687d48d348ff9ceb2da9cf"
+}

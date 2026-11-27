@@ -1,0 +1,178 @@
+{
+  "index": 2,
+  "clip": "gym_seated",
+  "frame": 1205,
+  "track_ids": [
+    1,
+    2
+  ],
+  "boxes": [
+    [
+      239.0419464111328,
+      12.5394287109375,
+      607.06494140625,
+      303.77154541015625
+    ],
+    [
+      22.652252197265625,
+      64.10879516601562,
+      362.0716857910156,
+      359.3002624511719
+    ]
+  ],
+  "identity_verified": false,
+  "independent_accuracy": null,
+  "measurement_eligible": false,
+  "risk_warning": null,
+  "conditions": {
+    "upper_mask": {
+      "prompts": [
+        {
+          "xy": [
+            [
+              436.77752685546875,
+              85.552978515625
+            ],
+            [
+              523.8492431640625,
+              135.8368682861328
+            ],
+            [
+              454.833984375,
+              99.64006042480469
+            ]
+          ],
+          "joint_indices": [
+            0,
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        },
+        {
+          "xy": [
+            [
+              200.114501953125,
+              132.5023651123047
+            ],
+            [
+              98.02047729492188,
+              150.07107543945312
+            ],
+            [
+              164.22042846679688,
+              224.7379150390625
+            ]
+          ],
+          "joint_indices": [
+            0,
+            5,
+            6
+          ],
+          "owner_verified": false,
+          "policy": "current RTMO nose/shoulders; scores are NOT visibility"
+        }
+      ],
+      "scores": [
+        0.9139549136161804,
+        0.903503954410553
+      ],
+      "decoder_seconds": [
+        0.34149400000751484,
+        0.005612599998130463
+      ],
+      "diagnostics": {
+        "area_px": [
+          37500,
+          40974
+        ],
+        "intersection_px": 28,
+        "pair_mask_iou": 0.00035693343191494785,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    },
+    "visibility_mask": {
+      "prompts": [
+        {
+          "joint_indices": [
+            7,
+            5,
+            18
+          ],
+          "xy": [
+            [
+              546.2364897124638,
+              198.3186197404284
+            ],
+            [
+              525.7394913641458,
+              134.62178434170454
+            ],
+            [
+              394.95284582796864,
+              210.10388331095282
+            ]
+          ],
+          "model_visibility": [
+            0.9975666999816895,
+            0.9966124892234802,
+            0.9953931570053101
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        },
+        {
+          "joint_indices": [
+            19,
+            17,
+            20
+          ],
+          "xy": [
+            [
+              146.40232523803184,
+              180.1457849647074
+            ],
+            [
+              145.19270234319202,
+              183.9931381995945
+            ],
+            [
+              153.32076763787722,
+              71.27456863754196
+            ]
+          ],
+          "model_visibility": [
+            0.9924081563949585,
+            0.9883579015731812,
+            0.9882736206054688
+          ],
+          "owner_verified": false,
+          "policy": "Top three predicted visible in-image points; no score threshold, box or negative prompts"
+        }
+      ],
+      "scores": [
+        0.9186244010925293,
+        0.8936032056808472
+      ],
+      "decoder_seconds": [
+        0.005527100001927465,
+        0.005582600002526306
+      ],
+      "diagnostics": {
+        "area_px": [
+          37973,
+          40397
+        ],
+        "intersection_px": 3,
+        "pair_mask_iou": 3.828141947503414e-05,
+        "identity_verified": false,
+        "not_ground_truth_metric": true
+      },
+      "valid_pair": true
+    }
+  },
+  "image_encoder_seconds": 0.5915403999970295
+}

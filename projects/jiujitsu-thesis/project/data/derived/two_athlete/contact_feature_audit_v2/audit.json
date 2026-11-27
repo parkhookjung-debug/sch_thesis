@@ -1,0 +1,51 @@
+{
+  "cache_pair_inputs": 40,
+  "actual_main_optimizer_updates": 160,
+  "additional_disposable_resume_verification_updates": 40,
+  "actual_additional_fresh_full_model_forwards": 4,
+  "original_last_module_replay_max_feature_delta": 0.0,
+  "original_grouped_map_max_delta": 0.0,
+  "augmented_AI_regions": 108,
+  "augmented_ranking_eligible_regions": 70,
+  "arms": {
+    "head_only": {
+      "trainable_parameters": 13922,
+      "actual_main_updates": 80,
+      "branch_changed": false,
+      "resume_20_to_40_parameter_delta": {
+        "head": 0.0,
+        "branch": 0.0
+      },
+      "optimizer_delta": 0.0,
+      "frozen_BN_and_base_unchanged": true
+    },
+    "feature_branch": {
+      "trainable_parameters": 179810,
+      "actual_main_updates": 80,
+      "branch_changed": true,
+      "resume_20_to_40_parameter_delta": {
+        "head": 0.0,
+        "branch": 0.0
+      },
+      "optimizer_delta": 0.0,
+      "frozen_BN_and_base_unchanged": true
+    }
+  },
+  "fresh_RGB_probes": {
+    "head_only": {
+      "full_model_forwards": 2,
+      "max_raw_flip_map_delta": 0.0
+    },
+    "feature_branch": {
+      "full_model_forwards": 2,
+      "max_raw_flip_map_delta": 0.0
+    }
+  },
+  "all_frozen_statistics_preserved": true,
+  "all_data_train_pool": "ViCoS_BJJ:unresolved_subject_pool",
+  "independent_accuracy": null,
+  "original_model_sha256": "951016c40de7a7e888d432034285eb511a556d4fdaeda270f46f9d8ae2bd76aa",
+  "summary_sha256": "563177dbfa04ab4fa04aca4002e94833a761718b82a5d28b789add2b080e1c86",
+  "audit_code_sha256": "d0186ad5cd25945a0074c08e925a7a0b9f8d5b9f00154dfd21b59f419d80a626",
+  "default_pipeline_changed": false
+}

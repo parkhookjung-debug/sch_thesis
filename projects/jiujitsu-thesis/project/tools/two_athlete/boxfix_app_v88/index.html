@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BJJ 박스 수정 v88</title>
+<style>
+:root{font-family:"Segoe UI","Malgun Gothic",sans-serif;font-size:14px;color:#222;background:#f5f6f7}body{margin:0}
+header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:#fff;border-bottom:1px solid #ddd}h1{font-size:17px;margin:0}
+.tag{font-size:12px;color:#666}main{display:grid;grid-template-columns:minmax(0,1fr) 320px}.work{padding:12px 16px}
+#vp{width:100%;aspect-ratio:16/9;background:#222}canvas{width:100%;height:100%;display:block;cursor:crosshair}
+aside{background:#fff;border-left:1px solid #ddd;padding:12px 14px;max-height:calc(100vh - 60px);overflow:auto}
+button{font:inherit;border:1px solid #c8cdd2;background:#fff;border-radius:5px;padding:5px 9px;cursor:pointer}button[aria-pressed=true]{background:#fde8c8;border-color:#c77d00;font-weight:600}
+.big{font-size:15px;padding:7px 12px}.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}
+.guide{background:#eef7f5;border:1px solid #b9ddd6;border-radius:6px;padding:8px 10px;font-size:13px;line-height:1.5}
+#notice{background:#fff3cd;padding:6px 16px;font-size:13px}#notice:empty{display:none}.A{color:#c2186b;font-weight:600}.B{color:#00897b;font-weight:600}
+#list{font-size:12px}#list div{padding:2px 4px;cursor:pointer;border-radius:3px}#list div.cur{background:#fff4e5}#list .done{color:#2e7d32}#list .ok{color:#888}
+</style></head><body>
+<header><h1>박스 수정 v88</h1><span class="tag">찍은 점·가림·자세는 그대로 · 몸 박스만 다시 그림</span><span id="prog" class="tag"></span><span id="save" class="tag"></span></header>
+<div id="notice"></div>
+<main><section class="work">
+<div class="guide"><b>몸 영역 박스 = 머리부터 발끝까지 보이는 몸 전체.</b> 가려진 부분은 늘리지 않습니다. 상체만 감싸면 안 됩니다.
+예) 누운 선수: 머리 끝 ~ 보이는 발끝까지 가로로 긴 박스 · 서 있는 선수: 머리 ~ 발바닥까지 세로로 긴 박스.
+분홍 점 = 선수 A 관절, 청록 점 = 선수 B 관절, 점선 = 저장돼 있던 박스, 실선 = 새 박스.</div>
+<div class="row"><strong id="flabel"></strong><span id="cls" class="tag"></span></div>
+<div id="vp"><canvas id="cv"></canvas></div>
+<div class="row"><button id="drawA" class="big">1  A 박스 그리기</button><button id="drawB" class="big">2  B 박스 그리기</button>
+<button id="swap">S  A/B 박스 바꾸기</button><button id="keep">K  기존 박스 그대로(맞음)</button><button id="next" class="big">Enter  저장 후 다음</button><button id="prev">← 이전</button></div>
+<p class="tag">순서: 1 누르고 A 몸 전체를 드래그 → 2 누르고 B 몸 전체를 드래그 → Enter. 기존 박스가 맞으면 K. 박스 밖에 찍은 점이 남으면 저장 전에 경고합니다.</p>
+</section>
+<aside><div id="side"></div><h3>목록 (문제 있는 프레임 먼저)</h3><div id="list"></div></aside></main>
+<script src="/app.js"></script></body></html>

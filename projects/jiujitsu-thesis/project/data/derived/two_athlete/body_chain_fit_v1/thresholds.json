@@ -1,0 +1,114 @@
+{
+  "hip_nodes": {
+    "threshold": 0.5,
+    "table": [
+      {
+        "threshold": 0.2,
+        "support": 298,
+        "weak_true_positive": 174,
+        "weak_precision": 0.5838926174496645
+      },
+      {
+        "threshold": 0.3,
+        "support": 239,
+        "weak_true_positive": 163,
+        "weak_precision": 0.6820083682008368
+      },
+      {
+        "threshold": 0.4,
+        "support": 204,
+        "weak_true_positive": 153,
+        "weak_precision": 0.75
+      },
+      {
+        "threshold": 0.5,
+        "support": 172,
+        "weak_true_positive": 139,
+        "weak_precision": 0.8081395348837209
+      },
+      {
+        "threshold": 0.6,
+        "support": 149,
+        "weak_true_positive": 126,
+        "weak_precision": 0.8456375838926175
+      },
+      {
+        "threshold": 0.7,
+        "support": 115,
+        "weak_true_positive": 104,
+        "weak_precision": 0.9043478260869565
+      },
+      {
+        "threshold": 0.8,
+        "support": 87,
+        "weak_true_positive": 81,
+        "weak_precision": 0.9310344827586207
+      },
+      {
+        "threshold": 0.9,
+        "support": 52,
+        "weak_true_positive": 49,
+        "weak_precision": 0.9423076923076923
+      }
+    ],
+    "fallback": false,
+    "scope": "scorer-only image-crossfit on pose-training weak images; not independent",
+    "weak_oof_brier": 0.03507607567822584
+  },
+  "chain_edges": {
+    "threshold": 0.6,
+    "table": [
+      {
+        "threshold": 0.2,
+        "support": 287,
+        "weak_true_positive": 175,
+        "weak_precision": 0.6097560975609756
+      },
+      {
+        "threshold": 0.3,
+        "support": 244,
+        "weak_true_positive": 164,
+        "weak_precision": 0.6721311475409836
+      },
+      {
+        "threshold": 0.4,
+        "support": 216,
+        "weak_true_positive": 158,
+        "weak_precision": 0.7314814814814815
+      },
+      {
+        "threshold": 0.5,
+        "support": 185,
+        "weak_true_positive": 144,
+        "weak_precision": 0.7783783783783784
+      },
+      {
+        "threshold": 0.6,
+        "support": 156,
+        "weak_true_positive": 131,
+        "weak_precision": 0.8397435897435898
+      },
+      {
+        "threshold": 0.7,
+        "support": 121,
+        "weak_true_positive": 106,
+        "weak_precision": 0.8760330578512396
+      },
+      {
+        "threshold": 0.8,
+        "support": 91,
+        "weak_true_positive": 85,
+        "weak_precision": 0.9340659340659341
+      },
+      {
+        "threshold": 0.9,
+        "support": 62,
+        "weak_true_positive": 60,
+        "weak_precision": 0.967741935483871
+      }
+    ],
+    "fallback": false,
+    "scope": "scorer-only image-crossfit on pose-training weak images; not independent",
+    "weak_oof_brier": 0.034681143539522494
+  }
+}

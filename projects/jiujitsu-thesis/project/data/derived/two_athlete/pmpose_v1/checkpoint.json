@@ -1,0 +1,122 @@
+{
+  "provenance": {
+    "model_sha256": "7255986ab80a4e2c7b60f135fd4b0ffb9438991f21ac1c23a7c54cd1ecf79bee",
+    "model_url": "https://huggingface.co/vrg-prague/BBoxMaskPose/resolve/cfc89052cf16655a52889f1f4e1b866e74a6c19c/PMPose/PMPose-s-1.0.0.pth",
+    "vendor_commit": "49a070a6f8396147323b1c4959474077dbe2ce8e",
+    "baseline_checkpoints": {
+      "no_mask": "2be3740b919bf416d76a2b45f53f2efa5b8baea8f9483dc8fff029fcdaf94768",
+      "developer_coarse": "4a4e9e1950c06595d9a518bf97b4b2841a58b7784886b5de64dd2f0d80e1c4c5"
+    },
+    "planned_frames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "conditions": [
+      "no_mask",
+      "developer_coarse"
+    ],
+    "input_wh": [
+      192,
+      256
+    ],
+    "mask_alpha": 0.25,
+    "flip_test": true,
+    "device": "cpu",
+    "rules": {
+      "presence_threshold": 0.5,
+      "visibility_threshold": 0.5,
+      "same_joint_distance_fraction_of_smaller_box_diagonal": 0.025,
+      "purpose": "Uncalibrated developer review flags, NEVER correctness approval"
+    },
+    "packages": {
+      "addict": "2.4.0",
+      "certifi": "2026.7.22",
+      "charset-normalizer": "2.1.1",
+      "click": "8.5.0",
+      "colorama": "0.4.6",
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "Cython": "3.3.0",
+      "einops": "0.8.2",
+      "filelock": "3.32.3",
+      "fonttools": "4.65.0",
+      "fsspec": "2026.7.0",
+      "idna": "3.4",
+      "importlib_metadata": "9.0.1",
+      "Jinja2": "3.1.6",
+      "json-tricks": "3.17.3",
+      "kiwisolver": "1.5.1",
+      "Markdown": "3.10.3",
+      "markdown-it-py": "4.2.0",
+      "MarkupSafe": "3.0.3",
+      "mat4py": "0.6.0",
+      "matplotlib": "3.11.2",
+      "mdurl": "0.1.2",
+      "mmcv": "2.1.0",
+      "mmdet": "3.3.0",
+      "mmengine": "0.10.7",
+      "mmpretrain": "1.2.0",
+      "modelindex": "0.0.2",
+      "model-index": "0.1.11",
+      "mpmath": "1.3.0",
+      "munkres": "1.1.4",
+      "networkx": "3.6.1",
+      "numpy": "1.26.4",
+      "opencv-python": "4.9.0.80",
+      "ordered-set": "4.1.0",
+      "packaging": "26.3",
+      "pillow": "12.3.0",
+      "pip": "24.0",
+      "platformdirs": "4.11.8",
+      "pycocotools": "2.0.11",
+      "Pygments": "2.21.0",
+      "pyparsing": "3.3.2",
+      "python-dateutil": "2.9.0.post0",
+      "PyYAML": "6.0.3",
+      "regex": "2026.9.10",
+      "requests": "2.34.2",
+      "rich": "15.0.0",
+      "scipy": "1.17.1",
+      "setuptools": "65.5.0",
+      "shapely": "2.1.2",
+      "six": "1.17.0",
+      "sparsemax": "0.1.9",
+      "sympy": "1.14.0",
+      "termcolor": "3.3.0",
+      "terminaltables": "3.1.10",
+      "torch": "2.1.2+cpu",
+      "torchvision": "0.16.2+cpu",
+      "tqdm": "4.70.1",
+      "typing_extensions": "4.16.0",
+      "urllib3": "1.26.13",
+      "xtcocotools": "1.14.3",
+      "yapf": "0.43.0",
+      "zipp": "4.1.0"
+    },
+    "split": "development_only",
+    "code_hashes": {
+      "pmpose_probe.py": "eaadc89e4b5fcc448fe18f3a6dc9dd589ae7ebe7d2903a1ee9c6a7c98174ee64",
+      "cross_video_pose_probe.py": "f813d70740063651f13c6e02c5f63f56c58074c77da7457d92ce0fc87fa55dc0",
+      "cross_video_mask_probe.py": "3f6a8eecc40e8dd3c0a48b36240cf2d549c45adf2eabb8e1293e17870691f92c",
+      "maskpose_probe.py": "895d4bfcec6a7157228070874c1bab127687ae359ea9639be6d300be5f2d8e38",
+      "topdown_pose_probe.py": "ab21b396619eab5e57b5623a3b457e6681a39df3339919c38c7477f33aaf8f4f",
+      "recovery_probe.py": "d89040c26136c3e55880f9197a71205712f4152bddbfaac52befb53702f8a2ae"
+    }
+  },
+  "completed": {
+    "0": "9061d962d0d982c4366fcf8026600c7205701e4527f650fbea2bdc53cbaba24f",
+    "1": "1ca60d91c9e7c5eaeebd343bb7589003bf07a2eb032ddc6214522c8408139ea9",
+    "2": "8632cc9668706cdb3ca9c186bb2dacadc8053b137c50cf3cfce06ba0ba466477",
+    "3": "4cb749c920214cd88b0d12904a6787f98648bd9a00ed766ef10c30db2b2f9053",
+    "4": "52e24059cc20b8843506eb7bcb433dc7d2d36a0b920b5fd191aaf1dfb0f4c7c9",
+    "5": "7a24d7e260452aa5065b1e5f143ff942712db55b11e76c57d7fc49f860a401fb"
+  },
+  "status": "complete",
+  "artifacts": {
+    "summary.json": "ecf8afc11df3120c705c8a6c327e0fc0ecc1bec092e72493c45d7d70b7b1be8c"
+  }
+}

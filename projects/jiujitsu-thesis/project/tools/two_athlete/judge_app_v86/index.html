@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BJJ 정답 판정 v86</title>
+<style>
+:root{font-family:"Segoe UI","Malgun Gothic",sans-serif;font-size:14px;color:#222;background:#f5f6f7}body{margin:0}
+header{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:10px 16px;background:#fff;border-bottom:1px solid #ddd}
+header h1{font-size:17px;margin:0 8px 0 0}.tag{font-size:12px;color:#666}
+main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:0}
+.work{padding:12px 16px}#vp{width:100%;aspect-ratio:16/9;background:#222;position:relative}canvas{width:100%;height:100%;display:block}
+aside{background:#fff;border-left:1px solid #ddd;padding:12px 14px}
+button,select,input{font:inherit}button{border:1px solid #c8cdd2;background:#fff;border-radius:5px;padding:5px 9px;cursor:pointer}
+button[aria-pressed=true]{background:#d5eee9;border-color:#087f77;font-weight:600}
+.row{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:6px 0}.joints{display:grid;grid-template-columns:1fr;gap:3px;margin:8px 0}
+.j{display:flex;justify-content:space-between;border:1px solid #e1e4e8;border-radius:4px;padding:4px 7px;cursor:pointer;font-size:13px}
+.j.cur{border-color:#e07b00;background:#fff4e5}.j .v{color:#555}.A{color:#c2186b}.B{color:#00897b}
+.hint{font-size:12px;color:#555;line-height:1.5}#notice{background:#fff3cd;padding:6px 16px;font-size:13px}#notice:empty{display:none}
+.film{display:flex;gap:6px;overflow-x:auto;margin-top:8px}.film button{min-width:54px;font-size:12px}.film button.done{background:#d7eee5}.film button.cur{outline:2px solid #e07b00}
+</style></head><body>
+<header><h1>정답 판정 v86</h1><span class="tag">모델(RTMW) 출력을 보고 맞음/틀림만 판정 · 점 찍기 없음</span>
+<label>그룹 <select id="group"></select></label><button id="nextGroup">다음 그룹 ›</button><span id="overall" class="tag"></span>
+<label>판정자 ID <input id="reviewer" size="10"></label><span id="save" class="tag">-</span></header>
+<div id="notice"></div>
+<main><section class="work"><div class="row"><strong id="flabel"></strong><span id="fprog" class="tag"></span>
+<button id="prev">‹ 이전(P)</button><button id="next">다음(N) ›</button></div>
+<div id="vp"><canvas id="cv"></canvas></div><div class="film" id="film"></div>
+<div class="row"><label>장면 전환 <select id="trans"><option value="">미검토</option><option value="false">없음</option><option value="true">있음(판단 불가)</option></select></label>
+<label>자세 <select id="pos"><option value="">미검토</option><option value="ashi_garami">애시 가라미</option><option value="outside_ashi">아웃사이드 애시</option><option value="saddle">새들</option><option value="fifty_fifty">50/50</option><option value="other_entanglement">기타 다리 얽힘</option><option value="non_entanglement">다리 얽힘 아님</option></select></label>
+<label>메모 <input id="notes" size="30"></label><button id="done">완료 후 다음 (Enter)</button></div>
+<p class="hint">단축키 — 가림: <b>Q</b> L0 보임 · <b>W</b> L1 자기 가림 · <b>E</b> L2 상대 가림 · <b>R</b> L3 판단 불가(바로 다음 관절) ·
+판정: <b>1</b> 맞음 · <b>2</b> 상대 선수 관절 · <b>3</b> 위치 틀림 · <b>4</b> 모델이 못 찾음 · <b>5</b> 판단 불가 · <b>J/K</b> 이전/다음 관절 · <b>S</b> A/B 바꾸기 · <b>N/P</b> 프레임 · <b>Enter</b> 완료</p></section>
+<aside><div class="row"><b class="A">A</b> 모델 인스턴스 <select id="instA"></select></div>
+<div class="row"><b class="B">B</b> 모델 인스턴스 <select id="instB"></select> <button id="swap">A/B 바꾸기 (S)</button></div>
+<p class="hint">A = 그룹 첫 프레임에서 화면 위쪽(머리 기준) 선수. 모델이 그 선수를 못 잡았으면 "없음"을 고르세요. 회색 박스 = 다른 인스턴스.</p>
+<div class="joints" id="joints"></div>
+<div class="row"><b>가림</b><button data-occ="L0">Q L0</button><button data-occ="L1">W L1</button><button data-occ="L2">E L2</button><button data-occ="L3">R L3</button></div>
+<div class="row"><b>판정</b><button data-v="correct">1 맞음</button><button data-v="opponent">2 상대 관절</button><button data-v="wrong_position">3 위치 틀림</button><button data-v="missing">4 못 찾음</button><button data-v="undecidable">5 판단 불가</button></div>
+<p class="hint">판정 기준: 점이 그 선수의 그 관절 위치에 있으면 "맞음"(대략 무릎뼈·복사뼈 크기 안). 상대 선수 다리에 찍혔으면 "상대 관절". 같은 선수지만 엉뚱한 곳이면 "위치 틀림". 흐린 x(점수 낮음)나 인스턴스 없음은 자동으로 "못 찾음".</p>
+</aside></main><script src="/app.js"></script></body></html>

@@ -1,0 +1,28 @@
+<section id="trust" data-transition="fade" style="background:#ECE9E1;color:#15213A;font-family:'Noto Sans KR', Arial, sans-serif;padding:120px 128px 160px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:16px">
+<p style="font-size:26px;color:#B5501F;font-weight:700;letter-spacing:2px">결과는 믿을 만한가</p>
+<h2 style="font-family:'IBM Plex Sans KR', Arial, sans-serif;font-size:64px;font-weight:700;line-height:1.2">사람끼리의 차이는 AI 오류보다 훨씬 작다</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:40px">
+<div style="background:#FFFFFF;border-radius:16px;padding:44px;display:flex;flex-direction:column;gap:24px">
+<h3 style="font-size:34px;font-weight:700">독립 2차 검토 (35장, 16그룹)</h3>
+<p style="font-size:26px;line-height:1.45;color:#3F4A5C">다른 검토자가 내 정답과 AI 출력을 보지 않고 같은 장면을 다시 표시</p>
+<div style="display:flex;gap:20px">
+<div style="flex:1;display:flex;flex-direction:column;gap:4px"><p style="font-size:64px;font-weight:700;color:#2D6CB0;font-family:'IBM Plex Sans KR', Arial, sans-serif">98.5%</p><p style="font-size:24px;color:#3F4A5C">선수(소유권) 일치</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:4px"><p style="font-size:64px;font-weight:700;color:#2D6CB0;font-family:'IBM Plex Sans KR', Arial, sans-serif">95.5%</p><p style="font-size:24px;color:#3F4A5C">위치 일치(5% 이내)</p></div>
+</div>
+<p style="font-size:26px;line-height:1.45;color:#3F4A5C">가림 수준 판단은 κ 0.69로 중간–상당 수준 일치(고관절이 가장 애매)</p>
+</div>
+<div style="background:#FFFFFF;border-radius:16px;padding:44px;display:flex;flex-direction:column;gap:24px">
+<h3 style="font-size:34px;font-weight:700">외부 공개 자료 Harmony4D</h3>
+<p style="font-size:26px;line-height:1.45;color:#3F4A5C">다시점 카메라로 만든 정답, 서서 하는 그래플링·MMA 위주</p>
+<div style="display:flex;gap:20px">
+<div style="flex:1;display:flex;flex-direction:column;gap:4px"><p style="font-size:64px;font-weight:700;color:#4A5262;font-family:'IBM Plex Sans KR', Arial, sans-serif">0.80</p><p style="font-size:24px;color:#3F4A5C">주 모델 정확도</p></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:4px"><p style="font-size:64px;font-weight:700;color:#B5501F;font-family:'IBM Plex Sans KR', Arial, sans-serif">0.63</p><p style="font-size:24px;color:#3F4A5C">우리 BJJ 자료</p></div>
+</div>
+<p style="font-size:26px;line-height:1.45;color:#3F4A5C">모든 모델에서 그래플링이 MMA보다 낮아, 밀착할수록 어려워지는 방향은 같다</p>
+</div>
+</div>
+<p style="position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:#6B7280">2차 검토자 1명·35장(전체의 20%) · Harmony4D는 정답 정의와 장면이 달라 방향 확인용 · 11 / 12</p>
+<aside>정답은 제가 표시했기 때문에 믿을 만한지 확인했습니다. 다른 검토자가 제 정답과 AI 출력을 보지 않고 35장면을 다시 표시했는데, 누구의 관절인지는 98.5%, 위치는 95.5%가 일치했습니다. AI의 63%와 비교하면, 사람 사이의 차이는 AI 오류보다 훨씬 작습니다. 외부 공개 자료인 Harmony4D에서도 주 모델은 0.80이었고, 모든 모델에서 그래플링이 MMA보다 낮았습니다. 밀착할수록 어려워진다는 방향은 같습니다.</aside>
+</section>

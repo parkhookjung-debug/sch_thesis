@@ -1,0 +1,27 @@
+{
+  "not_ground_truth": true,
+  "annotator": "codex_visual_developer",
+  "selection": "Non-blind visual region interiors, not joint centers. Previous automatic results already viewed. Frozen before assisted inference; no result-driven retries.",
+  "independent_expert_review": false,
+  "split": "development_only",
+  "effort": {
+    "selection_started_utc": "2026-09-17 01:29:17 UTC",
+    "selection_finished_utc": "2026-09-17 01:30:19 UTC",
+    "selection_wall_seconds": 62,
+    "timing_scope": "AI raw-image viewing and coordinate selection, including tool latency; NOT human annotation time or total implementation time",
+    "human_clicks": 0,
+    "unique_ai_selected_points": 36,
+    "selection_rounds": 1,
+    "positive_condition_points_per_target": 3,
+    "positive_negative_condition_points_per_target": 6,
+    "negative_policy": "Reuse all three opposing athlete points; no additional selection"
+  },
+  "frames": [
+    {"video_id":"msa-iDEgKUs","frame":51,"points":{"A":[[230,540],[273,626],[264,474]],"B":[[484,431],[552,453],[382,443]]},"rationale":"A red clothing and head; B dark back/shorts and head"},
+    {"video_id":"msa-iDEgKUs","frame":204,"points":{"A":[[175,595],[222,616],[226,548]],"B":[[295,424],[406,478],[372,605]]},"rationale":"A red clothing; B dark back/shorts and visible calf connected to standing body"},
+    {"video_id":"msa-iDEgKUs","frame":434,"points":{"A":[[154,611],[242,546],[107,613]],"B":[[426,528],[528,560],[565,626]]},"rationale":"A red clothing and head; B dark back/sleeve and head"},
+    {"video_id":"goucySLD3Os","frame":42,"points":{"A":[[120,1000],[190,898],[510,895]],"B":[[480,510],[258,448],[343,584]]},"rationale":"A head, green sleeve and burgundy shorts; B dark back, head and white sleeve"},
+    {"video_id":"goucySLD3Os","frame":169,"points":{"A":[[190,987],[280,980],[207,1120]],"B":[[435,588],[475,675],[286,494]]},"rationale":"A green sleeve/torso and head below; B dark back and head above"},
+    {"video_id":"goucySLD3Os","frame":359,"points":{"A":[[40,935],[195,950],[281,720]],"B":[[540,1080],[610,1040],[665,930]]},"rationale":"A green torso, burgundy shorts and exposed thigh; B white sleeve and head at right"}
+  ]
+}

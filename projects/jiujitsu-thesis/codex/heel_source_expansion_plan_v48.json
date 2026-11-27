@@ -1,0 +1,58 @@
+{
+  "schema": "heel-next-source-acquisition-v48",
+  "status": "planning_only_not_acquired_not_trained",
+  "purpose": "Break source/class coupling before further grip-state model adaptation",
+  "target_new_original_source_groups": 6,
+  "target_is_not_achieved": true,
+  "target_per_group": {
+    "observable_heel_control_intervals": 2,
+    "observable_non_target_intervals": 2,
+    "count_unit": "events/intervals, NOT overlapping window centers",
+    "same_environment_both_classes": true
+  },
+  "task": "Observable heel control; not torque, injury probability or tap prediction",
+  "include": [
+    "single camera with two target athletes",
+    "visible relation of attacker arm to controlled heel",
+    "heel catch/release transitions and non-target control in the same original session",
+    "different athletes, gyms, clothing and viewpoints across sources"
+  ],
+  "non_target_strata": ["entanglement without visible heel catch", "other foot control", "other movement"],
+  "unassessable": "Do not fill hidden grip/limbs with model guesses",
+  "source_audit": [
+    "publisher and original upload identity",
+    "possible reupload, athlete/gym/session duplicates",
+    "single camera and editing boundaries",
+    "research use/access permissions; public URL alone is not a license",
+    "visible heel catch rather than relying on video title"
+  ],
+  "split_before_model_runs": {
+    "development_new_groups_target": 4,
+    "sealed_evaluation_new_groups_target": 2,
+    "old_three_groups": "development_only",
+    "do_not_peek": "No gate/architecture tuning using sealed evaluation answers",
+    "source_deduplication_required": true
+  },
+  "review": {
+    "workflow": "AI-draft then human corrections; existing workflow retained",
+    "AI_draft_is_truth": false,
+    "one_reviewer_is_limited_reference": true,
+    "independent_second_reviewer": "preferred when available; not yet obtained",
+    "boundary_uncertainty": "record uncertain catch/release boundaries rather than invent precision"
+  },
+  "future_comparison_not_implemented": [
+    "frozen full-scene reference",
+    "localized hand/heel contact visual evidence plus full-body context"
+  ],
+  "report_required": [
+    "per-source confusion and class coverage",
+    "balanced accuracy and positive recall on common non-abstaining scope",
+    "error and coverage together for abstaining models",
+    "unknown human labels separate from model abstentions",
+    "interval-level timing and frame ownership only if separately annotated",
+    "no clinical injury claims without suitable independent outcomes"
+  ],
+  "new_videos_used": 0,
+  "new_annotations": 0,
+  "production_model_modified": false
+}

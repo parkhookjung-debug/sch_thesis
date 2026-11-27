@@ -1,0 +1,29 @@
+{
+  "status": "preparation_only_not_executable_training_config",
+  "date": "2026-09-16",
+  "objective": "Athlete-specific 2D body keypoint localization under BJJ contact; no injury-risk training at this stage",
+  "baseline_model": "MaskPose-s-1.1.0, preserved .venv-maskpose configuration and weights",
+  "youtube_batch": "data/derived/video_batch_v1/inventory.json",
+  "youtube_samples": 36,
+  "youtube_policy": "Development screening only; use permission, shot/speed continuity and bout/athlete/replay groups unresolved. No train/test frame randomization.",
+  "public_candidates": "data/external/vicos_bjj_v1/subset_v1/candidates.json",
+  "public_images": 12,
+  "public_pose_candidates": 24,
+  "public_policy": "Publisher automatic pose candidates with raw scores, not manually verified landmark ground truth for this project.",
+  "keypoint_mapping": {"source": "COCO body17", "destination": "MaskPose merged-body23", "known_indices": [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16], "missing_indices": [17,18,19,20,21,22], "missing_target_loss_weight": 0, "missing_targets": null, "toe_heel_support": false},
+  "stages": [
+    {"name": "schema_and_images", "status": "prepared", "scope": "12 actual decoded images and publisher coordinate candidates; no optimization steps"},
+    {"name": "label_and_group_review", "status": "pending", "scope": "Check athlete ownership, anatomical side, image dimensions, label availability, source permissions and bout/athlete/camera groups"},
+    {"name": "body_pose_adaptation", "status": "pending", "scope": "Use reviewed body keypoints; compare against frozen baseline on separate verified groups. Keep missing targets out of loss."},
+    {"name": "mask_conditioned_adaptation", "status": "pending", "scope": "Requires training masks and their quality control; Vicos pose JSON alone does not provide them"},
+    {"name": "foot_and_temporal_extension", "status": "pending", "scope": "Additional toe/heel labels and temporal identity evaluation; no invented mappings from body23"}
+  ],
+  "evaluation_axes": ["visible_labeled_body_point_error", "wrong_athlete_assignment", "left_right_confusion", "abstention_and_observed_coverage"],
+  "group_constraints": ["all views of a synchronized sequence stay together", "replays and duplicate exports stay together", "athlete overlap across splits must be checked", "these inspected examples are not held-out tests"],
+  "guard_tool": "tools/two_athlete/training_readiness.py",
+  "guard_limit": "Validates readiness metadata and group separation, not correctness of human labels or legal rights",
+  "harmony4d": {"revision": "3fedb23fd9d1a92541d98ccbce025c695bd752e4", "file_inventory": "data/external/vicos_bjj_v1/subset_v1/harmony_train_files.json", "train_grappling_bytes": 44070674836, "train_grappling2_bytes": 16950485012, "archives_downloaded": false, "license": "Hugging Face card declares MIT; minimal card and component/data terms require review", "monocular_policy": "One view per inference input; multi-camera dataset is only a possible training/reference source"},
+  "training_started": false,
+  "optimizer_steps": 0,
+  "accuracy_measured": false
+}

@@ -1,0 +1,299 @@
+{
+  "settings": {
+    "seed": 10031,
+    "steps": 100,
+    "lr": 0.01,
+    "checkpoint_every": 20,
+    "owner_margins": [
+      0.0,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "display_margin": 0.5,
+    "path_samples": 9,
+    "duplicate_radius_px": 6.0,
+    "capacity_per_owner_kind": 2,
+    "confirmations": 3,
+    "max_gap_s": 0.25,
+    "motion_shoulder_scale": 0.45,
+    "minimum_shoulder_span_px": 4.0,
+    "no_future_frames": true,
+    "interpolation": false,
+    "measured_pelvis": false,
+    "identity_verified": false,
+    "automatic_deployment": false,
+    "independent_accuracy": null
+  },
+  "training": {
+    "samples_sha256": "c447a33dcc0e9ef663715a947fe64f6242f92f5dba5dbcc6feb0ba3ad8f8d444",
+    "proposed_AI_owned_variants": 70,
+    "shared_supported_AI_owned_variants": 50,
+    "distinct_AI_owned_locations": 25,
+    "training_frames": 7,
+    "source_frames_considered": 14,
+    "target_owner_counts": [
+      26,
+      24
+    ],
+    "new_full_backbone_forwards": 0,
+    "independent_accuracy": null,
+    "default_pipeline_changed": false
+  },
+  "weak_owner_training_fit_only": {
+    "local": {
+      "role": "AI_weak_training_fit_only_not_identity_accuracy",
+      "variants": 50,
+      "correct_sign_against_AI_weak_owner": 48,
+      "curves": [
+        {
+          "margin": 0.0,
+          "retained": 50,
+          "retained_AI_sign_agreement": 48,
+          "retained_AI_sign_disagreement": 2
+        },
+        {
+          "margin": 0.5,
+          "retained": 48,
+          "retained_AI_sign_agreement": 46,
+          "retained_AI_sign_disagreement": 2
+        },
+        {
+          "margin": 1.0,
+          "retained": 45,
+          "retained_AI_sign_agreement": 45,
+          "retained_AI_sign_disagreement": 0
+        },
+        {
+          "margin": 2.0,
+          "retained": 37,
+          "retained_AI_sign_agreement": 37,
+          "retained_AI_sign_disagreement": 0
+        }
+      ],
+      "independent_accuracy": null
+    },
+    "upper_path": {
+      "role": "AI_weak_training_fit_only_not_identity_accuracy",
+      "variants": 50,
+      "correct_sign_against_AI_weak_owner": 50,
+      "curves": [
+        {
+          "margin": 0.0,
+          "retained": 50,
+          "retained_AI_sign_agreement": 50,
+          "retained_AI_sign_disagreement": 0
+        },
+        {
+          "margin": 0.5,
+          "retained": 50,
+          "retained_AI_sign_agreement": 50,
+          "retained_AI_sign_disagreement": 0
+        },
+        {
+          "margin": 1.0,
+          "retained": 50,
+          "retained_AI_sign_agreement": 50,
+          "retained_AI_sign_disagreement": 0
+        },
+        {
+          "margin": 2.0,
+          "retained": 46,
+          "retained_AI_sign_agreement": 46,
+          "retained_AI_sign_disagreement": 0
+        }
+      ],
+      "independent_accuracy": null
+    },
+    "pelvis_path": {
+      "role": "AI_weak_training_fit_only_not_identity_accuracy",
+      "variants": 50,
+      "correct_sign_against_AI_weak_owner": 50,
+      "curves": [
+        {
+          "margin": 0.0,
+          "retained": 50,
+          "retained_AI_sign_agreement": 50,
+          "retained_AI_sign_disagreement": 0
+        },
+        {
+          "margin": 0.5,
+          "retained": 49,
+          "retained_AI_sign_agreement": 49,
+          "retained_AI_sign_disagreement": 0
+        },
+        {
+          "margin": 1.0,
+          "retained": 48,
+          "retained_AI_sign_agreement": 48,
+          "retained_AI_sign_disagreement": 0
+        },
+        {
+          "margin": 2.0,
+          "retained": 43,
+          "retained_AI_sign_agreement": 43,
+          "retained_AI_sign_disagreement": 0
+        }
+      ],
+      "independent_accuracy": null
+    }
+  },
+  "development_frames": 38,
+  "development_clips": 2,
+  "development_retained": {
+    "anatomy_only": 216,
+    "local": 157,
+    "local_causal": 66,
+    "upper_path": 153,
+    "upper_path_causal": 48,
+    "pelvis_path": 159,
+    "pelvis_path_causal": 68
+  },
+  "development_reasons": {
+    "local": {
+      "source_owner_contrast_consistent_unverified": 129,
+      "prior_anatomy_incomplete_feature_patch": 28,
+      "prior_anatomy_nonjoint_feature": 35,
+      "reassigned_owner_unverified": 28,
+      "prior_anatomy_joint_kind_disagreement": 20,
+      "duplicate_or_owner_kind_capacity": 23,
+      "prior_anatomy_insufficient_logit_margin": 3,
+      "owner_logit_margin_insufficient": 9,
+      "assigned_owner_anatomy_disagreement": 25,
+      "nearby_opposite_owner_conflict": 2
+    },
+    "upper_path": {
+      "source_owner_contrast_consistent_unverified": 121,
+      "prior_anatomy_incomplete_feature_patch": 28,
+      "prior_anatomy_nonjoint_feature": 35,
+      "reassigned_owner_unverified": 32,
+      "prior_anatomy_joint_kind_disagreement": 20,
+      "duplicate_or_owner_kind_capacity": 20,
+      "owner_logit_margin_insufficient": 15,
+      "prior_anatomy_insufficient_logit_margin": 3,
+      "assigned_owner_anatomy_disagreement": 28
+    },
+    "pelvis_path": {
+      "source_owner_contrast_consistent_unverified": 126,
+      "prior_anatomy_incomplete_feature_patch": 28,
+      "prior_anatomy_nonjoint_feature": 35,
+      "reassigned_owner_unverified": 33,
+      "prior_anatomy_joint_kind_disagreement": 20,
+      "duplicate_or_owner_kind_capacity": 25,
+      "prior_anatomy_insufficient_logit_margin": 3,
+      "assigned_owner_anatomy_disagreement": 28,
+      "owner_logit_margin_insufficient": 4
+    },
+    "local_causal": {
+      "causal_bootstrap_or_unmatched": 91,
+      "prior_anatomy_incomplete_feature_patch": 28,
+      "prior_anatomy_nonjoint_feature": 35,
+      "prior_anatomy_joint_kind_disagreement": 20,
+      "duplicate_or_owner_kind_capacity": 23,
+      "causally_confirmed_unverified_owner": 66,
+      "prior_anatomy_insufficient_logit_margin": 3,
+      "owner_logit_margin_insufficient": 9,
+      "assigned_owner_anatomy_disagreement": 25,
+      "nearby_opposite_owner_conflict": 2
+    },
+    "upper_path_causal": {
+      "causal_bootstrap_or_unmatched": 105,
+      "prior_anatomy_incomplete_feature_patch": 28,
+      "prior_anatomy_nonjoint_feature": 35,
+      "prior_anatomy_joint_kind_disagreement": 20,
+      "duplicate_or_owner_kind_capacity": 20,
+      "causally_confirmed_unverified_owner": 48,
+      "owner_logit_margin_insufficient": 15,
+      "prior_anatomy_insufficient_logit_margin": 3,
+      "assigned_owner_anatomy_disagreement": 28
+    },
+    "pelvis_path_causal": {
+      "causal_bootstrap_or_unmatched": 91,
+      "prior_anatomy_incomplete_feature_patch": 28,
+      "prior_anatomy_nonjoint_feature": 35,
+      "prior_anatomy_joint_kind_disagreement": 20,
+      "duplicate_or_owner_kind_capacity": 25,
+      "causally_confirmed_unverified_owner": 68,
+      "prior_anatomy_insufficient_logit_margin": 3,
+      "assigned_owner_anatomy_disagreement": 28,
+      "owner_logit_margin_insufficient": 4
+    }
+  },
+  "development_owner_margin_sweeps": {
+    "local": {
+      "0.0": {
+        "retained": 162,
+        "reassigned": 30
+      },
+      "0.5": {
+        "retained": 157,
+        "reassigned": 28
+      },
+      "1.0": {
+        "retained": 153,
+        "reassigned": 28
+      },
+      "2.0": {
+        "retained": 138,
+        "reassigned": 22
+      }
+    },
+    "upper_path": {
+      "0.0": {
+        "retained": 159,
+        "reassigned": 35
+      },
+      "0.5": {
+        "retained": 153,
+        "reassigned": 32
+      },
+      "1.0": {
+        "retained": 147,
+        "reassigned": 29
+      },
+      "2.0": {
+        "retained": 130,
+        "reassigned": 23
+      }
+    },
+    "pelvis_path": {
+      "0.0": {
+        "retained": 160,
+        "reassigned": 33
+      },
+      "0.5": {
+        "retained": 159,
+        "reassigned": 33
+      },
+      "1.0": {
+        "retained": 156,
+        "reassigned": 32
+      },
+      "2.0": {
+        "retained": 151,
+        "reassigned": 31
+      }
+    }
+  },
+  "actual_main_optimizer_updates": {
+    "local": 100,
+    "upper_path": 100,
+    "pelvis_path": 100
+  },
+  "trainable_parameters": {
+    "local": 48,
+    "upper_path": 144,
+    "pelvis_path": 144
+  },
+  "new_training_videos": 0,
+  "new_independent_athlete_groups": 0,
+  "new_user_annotations": 0,
+  "new_full_backbone_forwards": 0,
+  "new_cached_heatmap_head_forwards": 0,
+  "independent_accuracy": null,
+  "identity_verified": false,
+  "clinical_angles": null,
+  "risk_warning": null,
+  "default_pipeline_changed": false,
+  "body_routes_are_predicted_feature_sampling_not_observed_anatomy": true
+}
